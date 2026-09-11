@@ -1,0 +1,113 @@
+{
+  "condition_key": "students_dropout_and_academic_success--s41--groupediid",
+  "cohort": "natural",
+  "dataset": "students_dropout_and_academic_success",
+  "seed": 41,
+  "order": "groupediid",
+  "source_cache": "results/review_revision/cache/tabarena_classification/train_only_frames_v1_b38ad8a85e6be606/students_dropout_and_academic_success.pkl",
+  "source_cache_sha256": "0703219ac313bdd72d0aff0ad269f360ba6378fa5cd38655671d2a66a51f1691",
+  "raw_train_fingerprint": "f7be1a99872899fa5a1e937bdfb80cdf6ca295f1d758e7fb63eeaa8dd008ecbb",
+  "raw_test_fingerprint": "8133ab02cdd6944dab59134621755ad3a9c5e6d2fc34cc5216914053acdceb8a",
+  "training_labels_sha256": "471c559cc4d2bc7d4952fa271b25167f52c12790c402f8fd7b5d65df4a304dc6",
+  "test_labels_sha256": "0d5c7d9c4dfe5e79c2dd9c00d2e6dd5ff51cecb13a16766510de38d9f1710d9b",
+  "array_sha256": {
+    "calibration": "ee51814236a3b85539c02333e3a7d3782373cd812602f68d57421ed626b0fe4a",
+    "quarantine": "6dfaf39c33ba1ae53c33baa07fac8682f1dea68ce05e0a0daf28ec9e452bb818",
+    "test": "76c550e9874510c990c0efd0617fd0dd8a77102aa77306fdfd821af2dcaf9286",
+    "shard_0": "a2a1792c0690be49723cf8a2df0c67c8b12c047ec08d7d0822b06ecf6df5d2c8",
+    "initial_0": "6730ce59860ac9515e9bdd2cff70ab5113feebb0804d5b98b483d4420a9b846c",
+    "initial_global_0": "5bf275825706f78759dd80fa78fa143f74c911126809f2f0866fb94fa4ebb0cb",
+    "shard_1": "a6be376587906281ae2cb57cebe745dc79f994b7651c5a44908ce18f1eae00f3",
+    "initial_1": "c226007fa059e4e7a2ad76b9f27359a01b8f823d73c06ec2d74efe6d0a441a11",
+    "initial_global_1": "244ba19ff2d56061e4f091e77f0ecb66ebe5f614a2dc3cd5aaf7f3f5b414244d",
+    "shard_2": "8b6bf9324f499243bc754f5ad114fa595933b0cd0ee27eb5be46653df30a9867",
+    "initial_2": "57b26588aff25744f8f6df76df28f0265ea5c97bf5419548126175bedbd8f73f",
+    "initial_global_2": "b6500fa64fe4ceafcb4f5a65e3e8baee3523a55cac4105322ad8006187f33094",
+    "shard_3": "b12de8f0a7d25eafaa0f21ed07a1f0638f732ce605fa0361c39c222f877872f1",
+    "initial_3": "4ac78f4c5d85eb527ff3a1b4b479612dabb71409d521c9626425480296090b75",
+    "initial_global_3": "c2fab6ac3a04c9dbcbc56f3d8ac6763488c83686472c1edd2a26b95954b454ca"
+  },
+  "partition_provenance": {
+    "version": "locked_natural_group_partition_v1",
+    "dataset": "students_dropout_and_academic_success",
+    "seed": 41,
+    "order": "iid",
+    "manifest_path": "./results/review_revision/learned_merge_confirmation_candidates.json",
+    "manifest_sha256": "b646bf549d3f6a6ce83184e4ac3a65cdeceae994f10f97c2d056711e9952ff87",
+    "source_cache_path": "./results/review_revision/cache/tabarena_classification/train_only_frames_v1_b38ad8a85e6be606/students_dropout_and_academic_success.pkl",
+    "source_cache_sha256": "0703219ac313bdd72d0aff0ad269f360ba6378fa5cd38655671d2a66a51f1691",
+    "raw_fingerprints": {
+      "raw_X_train": "f7be1a99872899fa5a1e937bdfb80cdf6ca295f1d758e7fb63eeaa8dd008ecbb",
+      "raw_X_test": "8133ab02cdd6944dab59134621755ad3a9c5e6d2fc34cc5216914053acdceb8a",
+      "y_train": "6a432a97ece0c281de71e5cdc96282ab217b72e3d4b5342a513ee2c2743872be"
+    },
+    "field_metadata": {
+      "field": "Course",
+      "openml_dataset_id": 46960,
+      "features_path": "./.cache/openml/org/openml/www/datasets/46960/features.xml",
+      "features_sha256": "04b5b7dd62e966e9dd8caa5f647a1bc4fe56c709b3ccf9fa128592fc22859854",
+      "description_path": "./.cache/openml/org/openml/www/datasets/46960/description.xml",
+      "description_sha256": "914d1822aa2017209cdf2ef5e60281e0b656adc5c21b12e1032b954faf924999",
+      "feature_record": {
+        "index": "3",
+        "name": "Course",
+        "data_type": "nominal",
+        "nominal_value": "Veterinary Nursing",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      "interpretation": "Retained natural group field; block aggregation does not create actual clients or chronology."
+    },
+    "class_vocabulary": [
+      0,
+      1,
+      2
+    ],
+    "calibration_positions_sha256": "6709486435a3129b6e3f3b18f3b840780e5d25cd7a51c417058f10561f97f00f",
+    "calibration_rows": 512,
+    "quarantine_rows": 0,
+    "quarantine_positions_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retained_pool_positions_sha256": "ec896db267e11b5a158512fc42264606e2e524522f23164f9b583219bec635f9",
+    "reference_block_order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "reference_block_sizes": [
+      619,
+      575,
+      575,
+      668
+    ],
+    "block_sizes": [
+      619,
+      575,
+      575,
+      668
+    ],
+    "block_position_sha256": [
+      "4176c64ad283ff2fda7f67a38d0294ec7b1cf9c4c22c0cd3c996022e3048525e",
+      "bed3fb523a7b864a6ebe9cdd8a1b4be7a37ff2e4db8f2d1556bbddda5e8fc74a",
+      "356cf5cc479e4eaddf270941c8bf396911c7de9872c2bae6ad7914f0a4c8a26e",
+      "f77329a7e81cdeec9acc5c45745a29076de9df3cf8b0392bbb4dee3c9e5fb04e"
+    ],
+    "grouped_reference_position_sha256": [
+      "0704ecf1fa7e17f44034085b443ce19c97043e17f00f923f123653f7002f04ff",
+      "997359e2e2494df0e77d7cf207859fef364a7a5ea256738cb2c992e594056ef0",
+      "9be89012df38faf259dee59463db7ac98be80aac8dc1c48872a2524a3cbea9b3",
+      "d3b8f5a80ed0a6a62bcc4c5decf67d8238fb509596f2805ec435c3a5ab3a1df2"
+    ],
+    "groups_intact_across_blocks": false,
+    "test_labels_accessed": false,
+    "test_rows_used_for_fitting": false,
+    "fit_or_model_inference_performed": false,
+    "test_scope": "Only raw test-frame identity is checked. No test labels are read and no train/test data are fitted.",
+    "workload_scope": "Constructed arrival blocks of real groups; historical static exposure; no unseen-client or chronology claim.",
+    "rng_rule": "default_rng(seed): first permutation(4); IID then permutation(sorted retained positions); split at grouped block sizes."
+  },
+  "source_row_position_scope": "positions address the exact pinned capped raw training/test frames",
+  "original_surviving_initial_labels_exact": true
+}

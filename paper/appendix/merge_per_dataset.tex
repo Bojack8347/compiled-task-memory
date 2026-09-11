@@ -1,0 +1,31 @@
+\subsection{Per-dataset merge diagnostic}
+\label{app:merge-per-dataset}
+Each difference below averages the three seeds within one dataset. Positive values favor the 2,048-slot union. The union retains all four independently compiled leaves and uses four times the context budget of the 512-slot merged root or joint compilation. All references are freshly evaluated; these differences are descriptive, with no per-dataset confidence intervals.
+
+\begin{table}[t]
+\centering\small
+\caption{Per-dataset union differences in AUC percentage points, averaged over three seeds.}
+\label{tab:merge-per-dataset}
+\begin{tabular}{@{}p{0.39\linewidth}rrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{IID} & \multicolumn{2}{c}{Class-sorted} \\
+Dataset & Union--root & Union--joint & Union--root & Union--joint \\
+\midrule
+APS Failure & +0.22 & +0.05 & +1.75 & -0.71 \\
+Amazon employee access & +5.86 & +2.64 & +5.06 & -6.85 \\
+Bank Customer Churn & +1.46 & -0.95 & +1.69 & -3.65 \\
+Diabetes130US & -0.75 & -2.90 & +2.50 & -0.69 \\
+E-Commerce Shipping Data & +0.55 & -1.33 & +0.14 & -1.26 \\
+GiveMeSomeCredit & +0.58 & -0.21 & +1.12 & -1.96 \\
+HR Analytics (job change) & +1.58 & -0.24 & +1.72 & -3.27 \\
+NATICUSdroid & +0.37 & -0.02 & +0.57 & -0.13 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Of 96 evaluated leaves under IID arrival, 0 omit at least one class from the fixed global vocabulary; the corresponding class-sorted count is 72 of 96. All such leaves remain in the union with all 512 slots. Per-leaf AUC is measured on the common held-out task, not a within-shard test. These class-coverage counts describe the shift in shard composition; they do not isolate class coverage from the other consequences of independent shard learning.
+
+The union gains $+1.23$ AUC points over the root under IID arrival ($[+0.18,+2.72]$) and $+1.82$ under class sorting ($[+0.98,+2.89]$), while trailing joint compilation by $0.37$ ($[-1.35,+0.68]$) and $2.31$ ($[-3.92,-1.03]$). Preserving slots recovers only part of the loss, without isolating its remaining cause. Appendix~\ref{app:mechanism} tests support and peer-context explanations.
+
+
+Aggregate serving measurements for these saved artifacts remain in Supplement~\ref{app:root-union-serving}.

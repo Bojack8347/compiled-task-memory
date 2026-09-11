@@ -1,0 +1,46 @@
+{
+  "version": "anchored_composition_artifact_verification_v1",
+  "protocol_id": "6d06cf1977479278",
+  "experiment_protocol_id": "6d06cf1977479278",
+  "source_directory": "./results/review_revision/merge_diagnostic",
+  "paired_source_directory": "./results/review_revision/learned_merge_pilot/composition_smoke/sources",
+  "smoke": true,
+  "datasets": [
+    "APSFailure"
+  ],
+  "seeds": [
+    41
+  ],
+  "orders": [
+    "iid"
+  ],
+  "states": [
+    "fourth_arrival",
+    "after_removal"
+  ],
+  "expected_conditions": 1,
+  "expected_artifacts": 2,
+  "expected_source_leaves": 8,
+  "prefixes": [
+    128,
+    256,
+    512
+  ],
+  "tolerance": 1e-06,
+  "merger_precision": "cuda_bfloat16_rebuild_cpu_full_precision_v1",
+  "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+  "backbone_sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+  "experiment_protocol_sha256": "b245056dff2468682f32c48baacd384e63c649f0a852b7ae6d4990bb2fcff4a4",
+  "results_sha256": "b3268ce58f68cd64542b137194169efe62a8da639cc7c496b6497634e99d892a",
+  "expected_grid_sha256": "9588687138638d61f08d1139f041047c94482841c454ce8bf89964e98aca770a",
+  "source_sha256": {
+    "verify_composition_variant_revision.py": "7e1646b79a6c5be1beab225e0f2e73374cce7cf3f9ee0abb408c520fecd507c9",
+    "verify_learned_merge_revision.py": "75e5059a0b6980b7b5c22235ac73e89c601329fea158196f6c55e1029a38af2b",
+    "learned_deployment_memory_bf16_revision.py": "c55f1900249b452c0a102df4c16b9e1639959c4487e828af27b2e3d77b184a67",
+    "learned_deployment_memory_revision.py": "d42fdf3cb6f59c190a077b379b2f03c6d26d4964637ece94be93ce74c32aba36",
+    "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74"
+  },
+  "loaded_training_dataset": false,
+  "heldout_probe_only": true,
+  "scope": "Saved paired ordinary/mapped leaf artifacts, fitted fixed calibration, immutable manifests, shared weights and held-out probes only; no leaf optimizer or training dataset access."
+}

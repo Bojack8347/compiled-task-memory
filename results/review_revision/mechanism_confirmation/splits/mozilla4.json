@@ -1,0 +1,32 @@
+{
+  "openml_id": 1046,
+  "name": "mozilla4",
+  "source_parquet_sha256": "bd563a95e880c320b582fa2c907b20f0c0304df2128f7a3e647ab128e9f07a1a",
+  "source_parquet": "results/review_revision/mechanism_confirmation/raw/openml_1046.parquet",
+  "official_ignored_features": [],
+  "feature_names": [
+    "id",
+    "start",
+    "end",
+    "event",
+    "size"
+  ],
+  "raw_rows": 15545,
+  "missing_target_rows_removed": 0,
+  "train_rows": 12436,
+  "test_rows": 2000,
+  "label_mapping": {
+    "1": 0,
+    "0": 1
+  },
+  "training_class_counts": [
+    8350,
+    4086
+  ],
+  "split_seed": 2027,
+  "train_cap": 16000,
+  "test_cap": 2000,
+  "training_positions_sha256": "574a43df663e5eb32a2dec2f73887189be786821b9b8a6191be6723ebc9a0453",
+  "test_positions_sha256": "cf10a94157f02c0085b857d2ee4f464e533321e17f0d9a416f3cee96176e8498",
+  "mapping_rule": "Majority class in fixed capped training pool maps to0; lexical tie break."
+}

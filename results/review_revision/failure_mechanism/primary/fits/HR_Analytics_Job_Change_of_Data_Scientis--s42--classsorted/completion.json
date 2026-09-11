@@ -1,0 +1,50 @@
+{
+  "immutable_smoke": null,
+  "condition_key": "HR_Analytics_Job_Change_of_Data_Scientis--s42--classsorted",
+  "dataset": "HR_Analytics_Job_Change_of_Data_Scientis",
+  "order": "classsorted",
+  "seed": 42,
+  "fixture": {
+    "file": "results/review_revision/failure_mechanism/prepared/HR_Analytics_Job_Change_of_Data_Scientis--s42--classsorted.npz",
+    "sha256": "1dfa3b1cce070b5ef425bc8a6c42d055b34ae333bc6c04961d3527d465542d99",
+    "metadata_sha256": "316e05c0579eefe75f249aea0d3e187ae8dae1ee5cb31a9628ea18254acde8e1"
+  },
+  "teacher": {
+    "mean_correct_probability": 0.9980179667472839,
+    "entropy": 0.014122990891337395,
+    "mean_mixed_target_correct_probability": 0.9990089535713196,
+    "shard_n_classes_present": 1,
+    "local_panel_n_classes_present": 1,
+    "shard_class_counts": [
+      3065,
+      0
+    ],
+    "local_initialization_overlap": 75,
+    "sample_sha256": "f613cd4bb2528e5d113b62e61d9adbe694212404a5c4a79c0a6bd1f52c07ec8d",
+    "sampled_prefix_sha256": "939bfdb12be65129527586bab7fc2881b099c21c7b2454bc450f964eb4d2d616"
+  },
+  "initial_prediction_max_error": 0.0,
+  "arms": [
+    "kl_nested",
+    "ce2_nested",
+    "kl_fixed512",
+    "ce2_fixed512",
+    "kl_nested_lr003",
+    "kl_nested_replay"
+  ],
+  "files": {
+    "kl_nested_replay.npz": "f4f9ae6a135c4ff087cb884777c05f43e340813089cc404aae5c2838543acbf2",
+    "kl_nested.npz": "082006480f6c779c4d5c69ab35ee62a3ad75620aeb65e4efd093cc130ee3bde4",
+    "kl_nested.json": "9ffdc601699a1ab7ca66a86c1b7e984bfe03f054d8c344209dc213051778d086",
+    "kl_nested_lr003.npz": "34391a925f5314eef87be06a9b4a6fbf0007b5cd37b84985277942aae778988a",
+    "ce2_fixed512.npz": "5e1b88e2503874ce41cadb853f4ea351fa5a277b5d415f78653fbbd174bae7e2",
+    "kl_nested_lr003.json": "66ff956a95a22a7856858211fad97fa10ff45a1d814376d11c895ff960bd3eee",
+    "kl_fixed512.json": "e1c3e690653386650467c3f9ca5e5fd84caff6db7447ba023d9c6958eb6c6fc9",
+    "kl_fixed512.npz": "ce70126ab41754f8ffa7f198b7e9fc455ec1ebaeaa8692e88784496aaffee965",
+    "ce2_nested.json": "3a2e94c238b3112244aefdb1c89670d9098c741e0211e161042eb82046fabe11",
+    "kl_nested_replay.json": "c46e4a05c5d1c6c7a613e621083a8af1fc88f0533d086f48057c540fd582193e",
+    "inputs.npz": "d3970b06d634ae59e5d1e22ded60fa575f2e6d11229c6237797018c97b3a164d",
+    "ce2_nested.npz": "5dec0c97333d355ec3af7d5f6830bcb85b54086cab0851edb2b4f90a272ca720",
+    "ce2_fixed512.json": "fc5ce3734b122ad223dd79f8d715ff0a62dc3ef8ef45ad60f8c0a4a3d3fa2b31"
+  }
+}

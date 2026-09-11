@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-09-10T12:32:47Z",
+  "source_sha256": {
+    "paper/regression_support_2026_09_10/prepare_regression.py": "29bc4c81f47df42bb2c90231e686addb5dea1ddd629a45007e485b117736900f",
+    "paper/regression_support_2026_09_10/regression_runtime.py": "5a5a79c7517b56ec38d0f2d7226fa63ab310ed2dd08cd7ea785289e336148295",
+    "paper/regression_support_2026_09_10/PREFLIGHT_PROTOCOL.md": "096d771893d9e01381bfdd7aa87842ce37facdb8b4e5777f598c67b9423969da",
+    "paper/regression_support_2026_09_10/dataset_feasibility_metadata.json": "2254a5ff6b4fbe26c2bd73c88ee7a4a41f5944babb939df477cb5ec2e6b9b9b6",
+    "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+    "paper/revision_mechanism_2026_09_09/prepare_confirmation.py": "98d2a148656416438b968516a4caa89bb5e2b1eab1614ad7888e36c079c01510",
+    ".venv/lib/python3.12/site-packages/tabdpt/utils.py": "a7061c98094691e224f6592fb5b2fe192715b5ae4d18fcc5364be57406216525"
+  },
+  "datasets": [
+    "Food_Delivery_Time",
+    "QSAR-TID-11",
+    "diamonds",
+    "houses",
+    "miami_housing",
+    "physiochemical_protein",
+    "superconductivity",
+    "wine_quality"
+  ],
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "arms": [
+    "original",
+    "enrich01_sameinit",
+    "enrich05_sameinit",
+    "enrich05_quantileinit"
+  ],
+  "scope": "All eligible fixtures; only parity and the one-condition smoke are executed by this preflight."
+}

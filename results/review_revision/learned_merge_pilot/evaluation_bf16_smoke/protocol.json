@@ -1,0 +1,312 @@
+{
+  "version": "synthetic_selected_flat_learned_merger_pilot_v1",
+  "smoke": true,
+  "datasets": [
+    "APSFailure"
+  ],
+  "seeds": [
+    41
+  ],
+  "orders": [
+    "iid"
+  ],
+  "states": [
+    "fourth_arrival",
+    "after_removal"
+  ],
+  "arms": [
+    "current_root_512",
+    "learned_root_512",
+    "historical_checkpoint_flat512",
+    "selected_rows_512",
+    "joint_recompile_512",
+    "cached_full_context",
+    "concatenated_leaves"
+  ],
+  "primary_k": 512,
+  "merger_precision": "cuda_bfloat16_rebuild_cpu_full_precision_v1",
+  "expected_conditions": 1,
+  "expected_rows": 14,
+  "checkpoint": "./results/review_revision/learned_merge_pilot/training/selected_merger.pt",
+  "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+  "beta": 0.25,
+  "selection": "./results/review_revision/learned_merge_pilot/training/selection.json",
+  "selection_sha256": "865139ace490a023ab9054f1f1440f1701d5e303649dc99d7b0e78099d920bd6",
+  "synthetic_training_protocol_sha256": "cc1d32528f0d6b7e7a1e7bd1e2ba9e140b7a76babf366d4864bfa56bddb27b76",
+  "synthetic_training_completion_sha256": "37eab945af24ae828aae19334244b06e3f9dd3b7d8026f7769db7c6df02fa4be",
+  "selection_record": {
+    "step": 900,
+    "beta": 0.25,
+    "validation_score": 0.7274406808428466,
+    "validation_criterion": "equal-episode mean CE+KL at K512 on disjoint synthetic validation only",
+    "baseline_validation_score": 0.7427873371925671,
+    "selection_tie_tolerance": 1e-06,
+    "prefix_diagnostics": [
+      {
+        "beta": 0.0,
+        "k": 128,
+        "loss": 1.1657385937869549,
+        "ce": 0.8413568828254938,
+        "kl": 0.32438170118257403
+      },
+      {
+        "beta": 0.0,
+        "k": 256,
+        "loss": 0.8782373761059716,
+        "ce": 0.6914814282790758,
+        "kl": 0.1867559468955733
+      },
+      {
+        "beta": 0.0,
+        "k": 512,
+        "loss": 0.7427873371925671,
+        "ce": 0.6190386209636927,
+        "kl": 0.12374871750944294
+      },
+      {
+        "beta": 0.25,
+        "k": 128,
+        "loss": 1.0499954195693135,
+        "ce": 0.7816758748958819,
+        "kl": 0.26831955020315945
+      },
+      {
+        "beta": 0.25,
+        "k": 256,
+        "loss": 0.8394642917555757,
+        "ce": 0.6688619157939684,
+        "kl": 0.17060237188707106
+      },
+      {
+        "beta": 0.25,
+        "k": 512,
+        "loss": 0.7274406808428466,
+        "ce": 0.607283131670556,
+        "kl": 0.12015754382809973
+      },
+      {
+        "beta": 0.5,
+        "k": 128,
+        "loss": 1.025094609707594,
+        "ce": 0.76797041867394,
+        "kl": 0.25712417520117015
+      },
+      {
+        "beta": 0.5,
+        "k": 256,
+        "loss": 0.8365836340817623,
+        "ce": 0.6653274426207645,
+        "kl": 0.1712561830645427
+      },
+      {
+        "beta": 0.5,
+        "k": 512,
+        "loss": 0.7318960684351623,
+        "ce": 0.6073079207926639,
+        "kl": 0.12458814321507816
+      },
+      {
+        "beta": 1.0,
+        "k": 128,
+        "loss": 1.1156419748440385,
+        "ce": 0.8128563328646123,
+        "kl": 0.3027856545522809
+      },
+      {
+        "beta": 1.0,
+        "k": 256,
+        "loss": 0.8957270318642259,
+        "ce": 0.6955510507104918,
+        "kl": 0.2001759831327945
+      },
+      {
+        "beta": 1.0,
+        "k": 512,
+        "loss": 0.7877600335050374,
+        "ce": 0.6377498162328266,
+        "kl": 0.15001023501099553
+      }
+    ],
+    "protocol_id": "d47a60e494828f8e",
+    "checkpoint": "results/review_revision/learned_merge_pilot/training/selected_merger.pt",
+    "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+    "identity_selected": false,
+    "learned_validation_improvement": 0.015346656349720433
+  },
+  "legacy_checkpoint": "./results/merge_operator_v2.pt",
+  "legacy_checkpoint_sha256": "17a547df1ac66852aa8cdb2d9a8d0695d6e1b3ad803a9305c8b373e9f5ea912e",
+  "legacy_scope": "Frozen historical checkpoint applied once to the same canonical flat union/init; exploratory, not a reproduction of its old pairwise serving pipeline.",
+  "backbone_sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+  "checkpoint_manifest": {
+    "captured_utc": "2026-09-06T14:10:37.103912+00:00",
+    "checkpoints": [
+      {
+        "workspace_path": "./.cache/huggingface/hub/models--Layer6--TabDPT/snapshots/4462ffbd1d8dea25d4862d30beed4b70cd596ae5/tabdpt1_2.safetensors",
+        "sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+        "bytes": 254098072,
+        "mtime_utc": "2026-08-16T03:05:28.043331+00:00",
+        "home_cached_copy_identical": true
+      },
+      {
+        "workspace_path": "./.cache/huggingface/hub/models--jingang--TabICL/snapshots/4dcd344ece2c00be9e831fdd35bed57b5ad83e19/tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "bytes": 110368038,
+        "mtime_utc": "2026-08-16T03:04:49.739611+00:00",
+        "home_cached_copy_identical": true
+      }
+    ],
+    "library_sources": {
+      ".venv/lib/python3.12/site-packages/tabdpt/estimator.py": "909c1cb9327214325f4d59320760db211cc30dcf16e5c0c1d5e005aa0a1e1a07",
+      ".venv/lib/python3.12/site-packages/tabdpt/model.py": "32978de208b42793a56fde671e6651baa96fb9f97099fe33e1ff000733c0a92e",
+      ".venv/lib/python3.12/site-packages/tabicl/_finetune/classifier.py": "0b3cf3d66e94e114a985f692f9310a70cc6d306fccfc0a78a1a0ae31e9291b79",
+      ".venv/lib/python3.12/site-packages/tabicl/_sklearn/classifier.py": "ca0d5b8c87195080315737229722bea6003e59eb2f9e05446915075b82b64f47"
+    }
+  },
+  "source_protocol": {
+    "version": "merge_full_leaf_union_diagnostic_v2_fresh_references",
+    "smoke": false,
+    "datasets": [
+      "APSFailure",
+      "Amazon_employee_access",
+      "Bank_Customer_Churn",
+      "Diabetes130US",
+      "E-CommereShippingData",
+      "GiveMeSomeCredit",
+      "HR_Analytics_Job_Change_of_Data_Scientis",
+      "NATICUSdroid"
+    ],
+    "seeds": [
+      41,
+      42,
+      43
+    ],
+    "orders": [
+      "iid",
+      "classsorted"
+    ],
+    "deployment_protocol": {
+      "arguments": {
+        "datasets": null,
+        "max_datasets": 8,
+        "min_train": 4000,
+        "seeds": [
+          41,
+          42,
+          43
+        ],
+        "orders": [
+          "iid",
+          "classsorted"
+        ],
+        "levels": [
+          128,
+          256,
+          512
+        ],
+        "steps": 100,
+        "shards": 4,
+        "calibration_rows": 512,
+        "test_cap": 2000,
+        "timing_repeats": 3,
+        "output_dir": "results/review_revision/deployment_combined",
+        "smoke": false
+      },
+      "datasets": [
+        "APSFailure",
+        "Amazon_employee_access",
+        "Bank_Customer_Churn",
+        "Diabetes130US",
+        "E-CommereShippingData",
+        "GiveMeSomeCredit",
+        "HR_Analytics_Job_Change_of_Data_Scientis",
+        "NATICUSdroid"
+      ],
+      "command": [
+        "benchmark_deployment_revision.py",
+        "--output-dir",
+        "results/review_revision/deployment_combined"
+      ],
+      "torch": "2.11.0+cu130",
+      "guarantee": "structural whole-shard removal with fixed calibration",
+      "timing": "raw query->transform->encode->prediction; GPU synchronized",
+      "limitations": [
+        "Calibration rows are nondeletable and not learning context",
+        "Root context fixed K; total leaf state and rebuild scale with live shards",
+        "No privacy or individual-row unlearning guarantee",
+        "Prequential AUC averages only classes with both outcomes present"
+      ],
+      "source_sha256": {
+        "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+        "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+        "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+        "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f"
+      }
+    },
+    "primary_csv_sha256": "30da7997ef639c33e47108165d32408a15692db5eee5019c217d68caadd18ce6",
+    "source_sha256": {
+      "benchmark_merge_diagnostic_revision.py": "2397f0c5c0e7134b357a3e32d718bb19eecd081e53d0336e62615d799361ebab",
+      "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+      "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+      "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+      "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+      "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374",
+      "sparse_context_runtime.py": "c492fd2e405ff6740119cc95ebfab1c5d0da30c37bf1001aa0bbb662435a9c44"
+    },
+    "comparisons": "2048 union vs merged512 from the SAME fresh4leaves; fresh joint512/full/selected512 references only; original root drift diagnostic, never selection",
+    "limits": "unequal budget diagnostic; no timing or exhaustive causal isolation claims",
+    "leaf_analysis": "independent leaf AUC on same test set and shard/slot class counts",
+    "runtime_status": "quality-only; GPU overlap authorized",
+    "training_replay": "Same-seed BF16 training is not bitwise reproducible; no replay selected by agreement. Saved-artifact inference must reproduce within1e-6.",
+    "repeat_evidence": {
+      "results/review_revision/merge_replay_probe.log": "9a6125dd9f526b1272aac57342a5349563da68217a37abf5c788174f36f0097e",
+      "results/review_revision/merge_repeat_leaf_probe.log": "2158e473bd060980d1748c7d7efea13a2f30206339dd60765a369fb52934b0cc"
+    },
+    "torch": "2.11.0+cu130",
+    "protocol_id": "9b0b6705dfae2887"
+  },
+  "source_csv_sha256": "1634c8784ea91a7d2c6f746ed255915807a013fde6013d2e871902c7185928ec",
+  "source_evidence_sha256": {
+    "protocol.json": "fad66c12f39bec178da9ac619aa2e188f90c3729de0b655f930e3a399e2ff20b",
+    "summary.json": "3bcdc048646ebe319860d4e6c2e255baf12c64ff6eb86e13c0021fe6a45110f7",
+    "fresh_process_verification.jsonl": "d9444a06d5279c85b1cbe44664010b5c7e0663faeebb94393c6be7162f670a24"
+  },
+  "source_sha256": {
+    "benchmark_learned_merge_revision.py": "bbd78ba004493480b2a76033ef61fb87736cf90f18512d795649774cdfd46c14",
+    "learned_deployment_memory_revision.py": "d42fdf3cb6f59c190a077b379b2f03c6d26d4964637ece94be93ce74c32aba36",
+    "learned_deployment_memory_bf16_revision.py": "c55f1900249b452c0a102df4c16b9e1639959c4487e828af27b2e3d77b184a67",
+    "slot_compiler.py": "53d22fbdce0f8510ab184815d5ea604959e194ad6682a87c2f3af4a9224a6949",
+    "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+    "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+    "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+    "sparse_context_runtime.py": "c492fd2e405ff6740119cc95ebfab1c5d0da30c37bf1001aa0bbb662435a9c44",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+    "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374"
+  },
+  "input_artifacts": {
+    "APSFailure--s41--iid": "d18111a365e3b072c38a5b7c875d1d5ad3e2641e9fd4766144f3759524a4743e"
+  },
+  "input_condition_manifests": {
+    "APSFailure--s41--iid": "a87530c12c504155100ac95025669eccb7b489571d90f46b820d09cf763d1e0e"
+  },
+  "data_fingerprints": {
+    "APSFailure": {
+      "train": "32e5214e5e13f183cc29e50194270296471a3be046fc7c8e5625bfac6e801abf",
+      "test": "2af291fc4485aab9f50a2b79b8a6fdf86f74658501906f8a33373f91239a4014"
+    }
+  },
+  "timing_repeats": 3,
+  "timing_scope": "isolated GPU; warm raw-query serving and full root rebuild/removal; no end-to-end arrival timing from reused leaves",
+  "statistical_scope": "Previously inspected development tasks; pair seeds then average within datasets; unadjusted dataset-bootstrap intervals.",
+  "screening": {
+    "selected_checkpoint_must_have_training_steps": true,
+    "classsorted_arrival_min_gain_points": 1.0,
+    "classsorted_arrival_ci_lower_above": 0.0,
+    "iid_ci_lower_margin_points": -1.0,
+    "classsorted_removal_min_gain_points": 0.0,
+    "median_root_work_to_joint_compile_max_ratio": 0.1
+  },
+  "state_accounting_scope": "Task state plus logical shared-checkpoint storage reported separately; the current wrapper owns one physical compiler copy per loaded memory, also included in task_plus_resident_merger_bytes. No claim of resident weight sharing across task objects.",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "protocol_id": "1b128014ac238bc7"
+}

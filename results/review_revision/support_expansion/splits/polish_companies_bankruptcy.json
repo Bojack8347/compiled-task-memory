@@ -1,0 +1,225 @@
+{
+  "dataset": "polish_companies_bankruptcy",
+  "dataset_id": 46950,
+  "task_id": 363694,
+  "target": "company_bankrupt",
+  "previous_eight": false,
+  "source_paths": {
+    "parquet": ".cache/openml/org/openml/www/datasets/46950/dataset_46950.pq",
+    "description": ".cache/openml/org/openml/www/datasets/46950/description.xml",
+    "features": ".cache/openml/org/openml/www/datasets/46950/features.xml",
+    "task": ".cache/openml/org/openml/www/tasks/363694/task.xml",
+    "splits": ".cache/openml/org/openml/www/tasks/363694/datasplits.arff"
+  },
+  "source_sha256": {
+    "parquet": "afe5fcf497e005cd4da0e6c36ce87e899f8b3080abe53b0e52f6e6d92f3d24e1",
+    "description": "84e8b33b56fc87efb36c029f93ad05b001cf06770b5fbba23472c8428f7c2926",
+    "features": "0845970d9ce1fe5a8fa8c680314ef0401a27f8d876f4ae999cc089227e47fe14",
+    "task": "586ba7d6207841d6faa799ad212075f4a20676b8c302a0152941d8f0be6de7ad",
+    "splits": "b7a25dd575855d96d4359c8db09a339b6f675b2fd7cdc4dd4fd4bb79e5c34890"
+  },
+  "n_classes": 2,
+  "n_train": 3940,
+  "n_test": 1970,
+  "n_evaluated_test": 1970,
+  "training_class_counts": [
+    3666,
+    274
+  ],
+  "label_vocabulary": [
+    "No",
+    "Yes"
+  ],
+  "eligible": true,
+  "reason": "eligible",
+  "conditions": [
+    {
+      "seed": 41,
+      "shard_sizes": [
+        857,
+        857,
+        857,
+        857
+      ],
+      "shard_class_counts": [
+        [
+          857,
+          0
+        ],
+        [
+          857,
+          0
+        ],
+        [
+          857,
+          0
+        ],
+        [
+          619,
+          238
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 345,
+      "class_one_donors": 238,
+      "requested_doses": {
+        "0.01": 9,
+        "0.05": 43
+      },
+      "available_doses": {
+        "0.01": 9,
+        "0.05": 43
+      }
+    },
+    {
+      "seed": 42,
+      "shard_sizes": [
+        857,
+        857,
+        857,
+        857
+      ],
+      "shard_class_counts": [
+        [
+          857,
+          0
+        ],
+        [
+          857,
+          0
+        ],
+        [
+          857,
+          0
+        ],
+        [
+          619,
+          238
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 345,
+      "class_one_donors": 238,
+      "requested_doses": {
+        "0.01": 9,
+        "0.05": 43
+      },
+      "available_doses": {
+        "0.01": 9,
+        "0.05": 43
+      }
+    },
+    {
+      "seed": 43,
+      "shard_sizes": [
+        857,
+        857,
+        857,
+        857
+      ],
+      "shard_class_counts": [
+        [
+          857,
+          0
+        ],
+        [
+          857,
+          0
+        ],
+        [
+          857,
+          0
+        ],
+        [
+          619,
+          238
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 345,
+      "class_one_donors": 238,
+      "requested_doses": {
+        "0.01": 9,
+        "0.05": 43
+      },
+      "available_doses": {
+        "0.01": 9,
+        "0.05": 43
+      }
+    }
+  ],
+  "train_global_positions_sha256": "06c30c7a382d7ec52c756fbf30b7d93660795ef08420e3c8b4ab3375ac0135a4",
+  "test_selected_positions_sha256": "1537b7364c969a18df7c83b80a87e5505b4a4435aa16303b047de03ea9b8eb73",
+  "calibration_positions_sha256": "2964d15d0cc8034e24ab2735c8e049cd9d8e5280162e6be20e94cd4fd74085a7",
+  "ignored_features": [],
+  "feature_names": [
+    "net_profit_to_total_assets",
+    "total_liabilities_to_total_assets",
+    "working_capital_to_total_assets",
+    "current_assets_to_short_term_liabilities",
+    "liquidity_days_ratio",
+    "retained_earnings_to_total_assets",
+    "ebit_to_total_assets",
+    "book_value_equity_to_total_liabilities",
+    "sales_to_total_assets",
+    "equity_to_total_assets",
+    "extended_profit_to_total_assets",
+    "gross_profit_to_short_term_liabilities",
+    "gross_profit_plus_depreciation_to_sales",
+    "gross_profit_plus_interest_to_total_assets",
+    "liabilities_days_ratio",
+    "gross_profit_plus_depreciation_to_total_liabilities",
+    "total_assets_to_total_liabilities",
+    "gross_profit_to_total_assets",
+    "gross_profit_to_sales",
+    "inventory_days_ratio",
+    "sales_growth_ratio",
+    "operating_profit_to_total_assets",
+    "net_profit_to_sales",
+    "three_year_gross_profit_to_total_assets",
+    "equity_minus_share_capital_to_total_assets",
+    "net_profit_plus_depreciation_to_total_liabilities",
+    "operating_profit_to_financial_expenses",
+    "working_capital_to_fixed_assets",
+    "log_total_assets",
+    "net_liabilities_to_sales",
+    "gross_profit_plus_interest_to_sales",
+    "current_liabilities_days_ratio",
+    "operating_expenses_to_short_term_liabilities",
+    "operating_expenses_to_total_liabilities",
+    "sales_profit_to_total_assets",
+    "total_sales_to_total_assets",
+    "current_assets_minus_inventories_to_long_term_liabilities",
+    "constant_capital_to_total_assets",
+    "sales_profit_to_sales",
+    "liquid_assets_to_short_term_liabilities",
+    "liabilities_to_adjusted_operating_profit",
+    "operating_profit_to_sales",
+    "receivables_plus_inventory_turnover_days",
+    "receivables_days_ratio",
+    "net_profit_to_inventory",
+    "current_assets_minus_inventory_to_short_term_liabilities",
+    "inventory_days_cost_ratio",
+    "ebitda_to_total_assets",
+    "ebitda_to_sales",
+    "current_assets_to_total_liabilities",
+    "short_term_liabilities_to_total_assets",
+    "short_term_liabilities_days_cost_ratio",
+    "equity_to_fixed_assets",
+    "constant_capital_to_fixed_assets",
+    "working_capital_absolute",
+    "gross_margin",
+    "adjusted_liquidity_ratio",
+    "total_costs_to_total_sales",
+    "long_term_liabilities_to_equity",
+    "inventory_turnover_ratio",
+    "receivables_turnover_ratio",
+    "short_term_liabilities_days_ratio",
+    "sales_to_short_term_liabilities",
+    "sales_to_fixed_assets"
+  ],
+  "raw_target_missing": 0
+}

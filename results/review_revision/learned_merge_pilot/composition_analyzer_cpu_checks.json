@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "cpu_only": true,
+  "gpu_used": false,
+  "tests": 9,
+  "command": ".venv_tt/bin/python -m unittest test_analyze_composition_variant_revision -v",
+  "source_sha256": {
+    "analyze_composition_variant_revision.py": "2b4c1b2140df99e03b8f1461ea4f8be2bd28ad47bb8182e6529bf21a1c4bb06d",
+    "test_analyze_composition_variant_revision.py": "ca32e730006fc57ac88c5bcb339ad0d67e1c4afe4e526ed294116fcaee57b58b"
+  },
+  "test_log": "./results/review_revision/learned_merge_pilot/composition_analyzer_cpu_tests.log",
+  "test_log_sha256": "94f9d83d9ca416c46a0c5c820cd922337c22c492f905e81151a9fbd46faba2a7",
+  "expected_primary_conditions": 16,
+  "expected_primary_rows": 256,
+  "expected_primary_fresh_artifacts": 32,
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 2027,
+    "unit": "dataset",
+    "optimization_seeds": [
+      41
+    ]
+  },
+  "protocol_document": "./results/review_revision/learned_merge_pilot/COMPOSITION_VARIANT_PROTOCOL.md",
+  "protocol_document_sha256": "461e716085976f004eaefb3dbdbae22369b4ba6607399f2b94b0149c2237dbc3",
+  "fixtures": [
+    "all six factorial directions and interaction scope",
+    "complete8-dataset resampling",
+    "all four paired cost screens",
+    "IID-removal noninferiority",
+    "positive trained checkpoint",
+    "scope/grid/accounting rejections",
+    "FP32 saved-probability score replay",
+    "fresh certificate exact state grid, deletion, source hashes and error tolerance"
+  ],
+  "real_smoke_integration": {
+    "status": "complete",
+    "protocol_id": "6d06cf1977479278",
+    "conditions": 1,
+    "metric_cells": 16,
+    "fresh_artifacts": 2,
+    "max_fresh_logprob_error": 0.0,
+    "max_saved_probability_metric_error": 1.1102230246251565e-16,
+    "summary_path": "./results/review_revision/learned_merge_pilot/composition_smoke/analysis/summary.json",
+    "summary_sha256": "572ec903669ad29bcf65e8de38456a45ddab850b315642fa46c6f26ba129e582",
+    "smoke_screening_ineligible": true,
+    "execution_scope": "Parent-scheduled GPU experiment and independent verifier; this agent inspected only audited CPU summaries."
+  }
+}

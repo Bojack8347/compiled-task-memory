@@ -1,0 +1,28 @@
+{
+  "version": "train_only_matched_pool_v1",
+  "families": [
+    "tabdpt",
+    "tabicl"
+  ],
+  "preprocessing_version": "train_only_frames_v1",
+  "folds": [
+    0
+  ],
+  "seeds": [
+    41
+  ],
+  "datasets": [
+    "credit-g",
+    "maternal_health_risk"
+  ],
+  "k": 512,
+  "steps": 100,
+  "test_cap": 2000,
+  "trials": 10,
+  "sampling": "with_replacement_O(B)",
+  "pool": "entire outer training split, no calibration",
+  "teacher": "2-fold stratified OOF at ICL stage",
+  "precision": "BF16",
+  "timing": "quality campaign; no serving claims",
+  "code_sha256": "25c138a4dc4dd7e5f59c48316802c5a689fd1f763d86efc11e1561957eaf1b2e"
+}

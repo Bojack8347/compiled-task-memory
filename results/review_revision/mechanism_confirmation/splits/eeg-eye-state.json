@@ -1,0 +1,41 @@
+{
+  "openml_id": 1471,
+  "name": "eeg-eye-state",
+  "source_parquet_sha256": "a8d1bb3e7ae0458907c7ede2c83010fee8ef9a2828bc38e1dd6252d83d9519d4",
+  "source_parquet": "results/review_revision/mechanism_confirmation/raw/openml_1471.parquet",
+  "official_ignored_features": [],
+  "feature_names": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14"
+  ],
+  "raw_rows": 14980,
+  "missing_target_rows_removed": 0,
+  "train_rows": 11984,
+  "test_rows": 2000,
+  "label_mapping": {
+    "1": 0,
+    "2": 1
+  },
+  "training_class_counts": [
+    6606,
+    5378
+  ],
+  "split_seed": 2027,
+  "train_cap": 16000,
+  "test_cap": 2000,
+  "training_positions_sha256": "87ef7e68415d00dd617b1fcbcf80b0b15cae722aefbf336fedbce336710b9247",
+  "test_positions_sha256": "c1be505c695b6a2150f09b2dacc4141dbe7c5c1bbc1088d08d5dc0fc76035bed",
+  "mapping_rule": "Majority class in fixed capped training pool maps to0; lexical tie break."
+}

@@ -1,0 +1,253 @@
+{
+  "status": "complete",
+  "purpose": "Visualize existing primary modern quality results; no new fits or claims",
+  "figure_inches": [
+    6.4,
+    2.25
+  ],
+  "x_axis_limits_auc_points": [
+    -21,
+    24
+  ],
+  "vertical_jitter": "Fixed outcome-independent SHA-256 task ordering, bounded within each comparison; identical across panels",
+  "statistical_unit": "Dataset; paired seeds averaged within official fold 0 before equally weighting 35 datasets",
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 2027,
+    "method": "paired dataset percentile",
+    "coverage": 0.95,
+    "multiplicity": "unadjusted"
+  },
+  "source_checks": {
+    "complete_840_cell_grid": true,
+    "ledger_matches_historical_report_hash": true,
+    "report_matches_completion_audit_hash": true,
+    "four_effects_and_140_task_differences_match_report_atol": 2e-12
+  },
+  "sources": [
+    {
+      "path": "results/review_revision/clean_models_raw.csv",
+      "sha256": "3d61d1c66dddf0ddb9fab4b65a88c38bc4324eb044e7e6a31d46c072c369d2b5"
+    },
+    {
+      "path": "results/review_revision/clean_models_raw.metadata.json",
+      "sha256": "b60cca44b2d0b30643a0e15b4f30a940117f08a325a60e8ef241e1cfed09d736"
+    },
+    {
+      "path": "results/review_revision/REVISION_EXPERIMENT_RESULTS.json",
+      "sha256": "8235dd75c793d04aa817700d026c2e956990f816219a7d19eb801f4081e1b7e4"
+    },
+    {
+      "path": "results/review_revision/completion_audit.json",
+      "sha256": "3cfb06c44fbe8ef9ca0eb9fa9904b41940d8d352b18188c0801c10834b80b2ae"
+    },
+    {
+      "path": "paper/visualization_revision_2026_09_09/render_quality.py",
+      "sha256": "7b4026fe8f577b2c814fb2d94ff406df24d07d8830b2a4eb8bd17334af61b66b"
+    }
+  ],
+  "comparisons": [
+    {
+      "model": "tabdpt",
+      "reference": "rows",
+      "mean_delta_points": 2.317589789212747,
+      "ci95_points": [
+        1.2892687877679507,
+        3.7282026723379973
+      ],
+      "n_datasets": 35,
+      "dataset_win_count": 31,
+      "per_dataset_delta_points": {
+        "APSFailure": 1.0452025345100702,
+        "Amazon_employee_access": 6.420903799692512,
+        "Bank_Customer_Churn": 2.727097924838036,
+        "Bioresponse": 3.895298254284507,
+        "Diabetes130US": 3.858226591573629,
+        "E-CommereShippingData": 0.30864678405942614,
+        "Fitness_Club": -2.2090517241379377,
+        "GiveMeSomeCredit": 1.9308601686103193,
+        "HR_Analytics_Job_Change_of_Data_Scientis": 0.7072995647079194,
+        "Is-this-a-good-customer": 0.11460379829731175,
+        "MIC": 2.79278612861642,
+        "Marketing_Campaign": 2.1500273858764447,
+        "NATICUSdroid": 0.6567032967032909,
+        "SDSS17": 0.28186249671825114,
+        "bank-marketing": 6.493177557730216,
+        "churn": 2.1815667602364197,
+        "coil2000_insurance_policies": 4.504279117282221,
+        "credit-g": -0.4978632478632468,
+        "credit_card_clients_default": 2.5521949670556543,
+        "customer_satisfaction_in_airline": 1.9475096075413978,
+        "hazelnut-spread-contaminant-detection": 0.7385416666666662,
+        "heloc": 1.151111885944526,
+        "hiva_agnostic": 0.782639215791836,
+        "in_vehicle_coupon_recommendation": 6.472753782408695,
+        "jm1": 0.7939902589479483,
+        "kddcup09_appetency": 20.41963679565513,
+        "maternal_health_risk": -0.4136226504992642,
+        "online_shoppers_intention": 2.693554365168216,
+        "polish_companies_bankruptcy": 4.493954070177697,
+        "qsar-biodeg": 0.3101669852490422,
+        "seismic-bumps": -0.6494497112346138,
+        "splice": 1.0089008858426638,
+        "students_dropout_and_academic_success": 1.0343613908266622,
+        "taiwanese_bankruptcy_prediction": 0.28987495695591925,
+        "website_phishing": 0.12789695821216657
+      }
+    },
+    {
+      "model": "tabdpt",
+      "reference": "full",
+      "mean_delta_points": -1.3744983711457295,
+      "ci95_points": [
+        -2.5439737019729454,
+        -0.5830785944355682
+      ],
+      "n_datasets": 35,
+      "dataset_win_count": 4,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.4240684166855265,
+        "Amazon_employee_access": -17.81082985577275,
+        "Bank_Customer_Churn": -0.4039478615749825,
+        "Bioresponse": -1.4669038217664334,
+        "Diabetes130US": -0.9089663078149993,
+        "E-CommereShippingData": 0.04353842963202477,
+        "Fitness_Club": -2.7947922968340477,
+        "GiveMeSomeCredit": -0.027128558707005073,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -0.12389869679399294,
+        "Is-this-a-good-customer": -3.0585818896231505,
+        "MIC": -1.6543703541323247,
+        "Marketing_Campaign": -1.4840312010123369,
+        "NATICUSdroid": -0.12380952380952233,
+        "SDSS17": -0.1757889436175275,
+        "bank-marketing": 0.967547824852466,
+        "churn": -0.15649243743263153,
+        "coil2000_insurance_policies": -0.4864359353523436,
+        "credit-g": -0.9088319088319122,
+        "credit_card_clients_default": -0.8753293951134333,
+        "customer_satisfaction_in_airline": -0.42552368458673345,
+        "hazelnut-spread-contaminant-detection": -0.7135416666666654,
+        "heloc": -0.6093964582097693,
+        "hiva_agnostic": 1.2776360040255916,
+        "in_vehicle_coupon_recommendation": -4.240880417896831,
+        "jm1": -5.033312988300798,
+        "kddcup09_appetency": 0.14025609112167475,
+        "maternal_health_risk": -2.177204047983698,
+        "online_shoppers_intention": -0.5342070495682139,
+        "polish_companies_bankruptcy": -0.8629215044796523,
+        "qsar-biodeg": -0.6065086978997474,
+        "seismic-bumps": -0.37230758054556856,
+        "splice": -0.0704135178010564,
+        "students_dropout_and_academic_success": -0.7385785024776048,
+        "taiwanese_bankruptcy_prediction": -0.8797133264462779,
+        "website_phishing": -0.38770449199474477
+      }
+    },
+    {
+      "model": "tabicl",
+      "reference": "rows",
+      "mean_delta_points": 2.208315187804954,
+      "ci95_points": [
+        1.0288761753729614,
+        3.731441259302141
+      ],
+      "n_datasets": 35,
+      "dataset_win_count": 28,
+      "per_dataset_delta_points": {
+        "APSFailure": 1.4515916119785754,
+        "Amazon_employee_access": 14.771701198233142,
+        "Bank_Customer_Churn": 3.8103846013450515,
+        "Bioresponse": 3.0522564913057453,
+        "Diabetes130US": 2.797973567916001,
+        "E-CommereShippingData": -0.8170856223467952,
+        "Fitness_Club": -2.914524097600324,
+        "GiveMeSomeCredit": 1.045549316653612,
+        "HR_Analytics_Job_Change_of_Data_Scientis": 0.37750384179418006,
+        "Is-this-a-good-customer": -1.0785656168760296,
+        "MIC": 3.048234455147207,
+        "Marketing_Campaign": 1.5265265265265318,
+        "NATICUSdroid": 0.26879120879121177,
+        "SDSS17": 0.3047862077236655,
+        "bank-marketing": 3.6277195393843185,
+        "churn": 1.3853849585647984,
+        "coil2000_insurance_policies": 4.04822215967727,
+        "credit-g": -0.10968660968661004,
+        "credit_card_clients_default": 2.395895654598364,
+        "customer_satisfaction_in_airline": 2.017777105039657,
+        "hazelnut-spread-contaminant-detection": 0.7627083333333395,
+        "heloc": 0.4565171505367764,
+        "hiva_agnostic": 1.7813832069864384,
+        "in_vehicle_coupon_recommendation": 8.190018456408325,
+        "jm1": -0.38287108458246266,
+        "kddcup09_appetency": 18.29882326318171,
+        "maternal_health_risk": 0.16606283813177897,
+        "online_shoppers_intention": 1.9075542388570195,
+        "polish_companies_bankruptcy": 5.286580280967353,
+        "qsar-biodeg": 0.007213185703473328,
+        "seismic-bumps": -0.09153318077803618,
+        "splice": 0.0814580580567196,
+        "students_dropout_and_academic_success": 0.1833661774780615,
+        "taiwanese_bankruptcy_prediction": -0.3766356749311287,
+        "website_phishing": 0.009949825654446503
+      }
+    },
+    {
+      "model": "tabicl",
+      "reference": "full",
+      "mean_delta_points": -1.1351378596067443,
+      "ci95_points": [
+        -1.6706771441971842,
+        -0.5911822856826352
+      ],
+      "n_datasets": 35,
+      "dataset_win_count": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.28876254054461814,
+        "Amazon_employee_access": -4.849137931034494,
+        "Bank_Customer_Churn": -0.6237876294373594,
+        "Bioresponse": -1.3204408133287346,
+        "Diabetes130US": -3.1990858419723565,
+        "E-CommereShippingData": -0.8746463692758333,
+        "Fitness_Club": -2.8420548497681013,
+        "GiveMeSomeCredit": -0.548970047938228,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -0.34221229489847704,
+        "Is-this-a-good-customer": -2.0048222896945966,
+        "MIC": -0.07879061498574647,
+        "Marketing_Campaign": -1.0527036470432627,
+        "NATICUSdroid": -0.13053113553114598,
+        "SDSS17": -0.034717676174948295,
+        "bank-marketing": -0.6444538013054373,
+        "churn": -1.0278360121127448,
+        "coil2000_insurance_policies": -2.874238477953639,
+        "credit-g": -0.8924501424501444,
+        "credit_card_clients_default": -1.0845352261572052,
+        "customer_satisfaction_in_airline": -0.2819109126533714,
+        "hazelnut-spread-contaminant-detection": -0.6763541666666595,
+        "heloc": -1.5898446058235465,
+        "hiva_agnostic": 4.730324953885009,
+        "in_vehicle_coupon_recommendation": -2.268850725941862,
+        "jm1": -6.024532584892447,
+        "kddcup09_appetency": -0.47946367956551716,
+        "maternal_health_risk": -1.4417865026699874,
+        "online_shoppers_intention": -0.7882647967506115,
+        "polish_companies_bankruptcy": -1.9080628434579916,
+        "qsar-biodeg": -0.6678207763792094,
+        "seismic-bumps": -0.4936253677672438,
+        "splice": -0.030294052106749625,
+        "students_dropout_and_academic_success": -1.5308042559603128,
+        "taiwanese_bankruptcy_prediction": -1.1424167097107474,
+        "website_phishing": -0.4219407181677237
+      }
+    }
+  ],
+  "outputs": [
+    {
+      "path": "paper/visualization_revision_2026_09_09/figures/quality_performance.pdf",
+      "sha256": "e80f9aaf22e7f0aaad5d735283ff0cd09eb8a22c8630b6a1809779efd26e9da3"
+    },
+    {
+      "path": "paper/visualization_revision_2026_09_09/figures/quality_performance.png",
+      "sha256": "4f8ae6266213d3e3c3537215dbfaad1c332a59cf48f2bcc78ac56496881b28ca"
+    }
+  ]
+}

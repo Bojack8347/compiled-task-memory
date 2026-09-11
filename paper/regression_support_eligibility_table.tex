@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\centering\scriptsize
+\caption{Outcome-independent regression eligibility. Training counts include the reserved 512 calibration rows. Each eligible task supports four distinct 512-slot contexts and complete 1\% and 5\% swaps outside the protected initializer. All five exclusions have too few rows after calibration.}
+\label{tab:regression-support-eligibility}
+\begin{tabular}{lrrrl}
+\toprule
+Task & OpenML data ID & Capped train & Smallest shard & Eligible \\
+\midrule
+Used Fiat 500 & 46907 & 1,025 & 128 & No \\
+Food delivery & 46928 & 16,000 & 3,872 & Yes \\
+QSAR-TID-11 & 46953 & 3,828 & 829 & Yes \\
+QSAR fish toxicity & 46954 & 604 & 23 & No \\
+Airfoil self noise & 46904 & 1,002 & 122 & No \\
+Concrete strength & 46917 & 686 & 43 & No \\
+Diamonds & 46923 & 16,000 & 3,872 & Yes \\
+Healthcare expenses & 46931 & 892 & 95 & No \\
+Houses & 46934 & 13,760 & 3,312 & Yes \\
+Miami housing & 46942 & 9,184 & 2,168 & Yes \\
+Protein & 46949 & 16,000 & 3,872 & Yes \\
+Superconductivity & 46961 & 14,175 & 3,415 & Yes \\
+Wine quality & 46964 & 4,331 & 954 & Yes \\
+\bottomrule
+\end{tabular}
+\end{table}

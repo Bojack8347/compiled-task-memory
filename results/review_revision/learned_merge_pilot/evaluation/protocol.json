@@ -1,0 +1,444 @@
+{
+  "version": "synthetic_selected_flat_learned_merger_pilot_v1",
+  "smoke": false,
+  "datasets": [
+    "APSFailure",
+    "Amazon_employee_access",
+    "Bank_Customer_Churn",
+    "Diabetes130US",
+    "E-CommereShippingData",
+    "GiveMeSomeCredit",
+    "HR_Analytics_Job_Change_of_Data_Scientis",
+    "NATICUSdroid"
+  ],
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "orders": [
+    "iid",
+    "classsorted"
+  ],
+  "states": [
+    "fourth_arrival",
+    "after_removal"
+  ],
+  "arms": [
+    "current_root_512",
+    "learned_root_512",
+    "historical_checkpoint_flat512",
+    "selected_rows_512",
+    "joint_recompile_512",
+    "cached_full_context",
+    "concatenated_leaves"
+  ],
+  "primary_k": 512,
+  "merger_precision": "cuda_bfloat16_rebuild_cpu_full_precision_v1",
+  "expected_conditions": 48,
+  "expected_rows": 672,
+  "checkpoint": "./results/review_revision/learned_merge_pilot/training/selected_merger.pt",
+  "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+  "beta": 0.25,
+  "selection": "./results/review_revision/learned_merge_pilot/training/selection.json",
+  "selection_sha256": "865139ace490a023ab9054f1f1440f1701d5e303649dc99d7b0e78099d920bd6",
+  "synthetic_training_protocol_sha256": "cc1d32528f0d6b7e7a1e7bd1e2ba9e140b7a76babf366d4864bfa56bddb27b76",
+  "synthetic_training_completion_sha256": "37eab945af24ae828aae19334244b06e3f9dd3b7d8026f7769db7c6df02fa4be",
+  "selection_record": {
+    "step": 900,
+    "beta": 0.25,
+    "validation_score": 0.7274406808428466,
+    "validation_criterion": "equal-episode mean CE+KL at K512 on disjoint synthetic validation only",
+    "baseline_validation_score": 0.7427873371925671,
+    "selection_tie_tolerance": 1e-06,
+    "prefix_diagnostics": [
+      {
+        "beta": 0.0,
+        "k": 128,
+        "loss": 1.1657385937869549,
+        "ce": 0.8413568828254938,
+        "kl": 0.32438170118257403
+      },
+      {
+        "beta": 0.0,
+        "k": 256,
+        "loss": 0.8782373761059716,
+        "ce": 0.6914814282790758,
+        "kl": 0.1867559468955733
+      },
+      {
+        "beta": 0.0,
+        "k": 512,
+        "loss": 0.7427873371925671,
+        "ce": 0.6190386209636927,
+        "kl": 0.12374871750944294
+      },
+      {
+        "beta": 0.25,
+        "k": 128,
+        "loss": 1.0499954195693135,
+        "ce": 0.7816758748958819,
+        "kl": 0.26831955020315945
+      },
+      {
+        "beta": 0.25,
+        "k": 256,
+        "loss": 0.8394642917555757,
+        "ce": 0.6688619157939684,
+        "kl": 0.17060237188707106
+      },
+      {
+        "beta": 0.25,
+        "k": 512,
+        "loss": 0.7274406808428466,
+        "ce": 0.607283131670556,
+        "kl": 0.12015754382809973
+      },
+      {
+        "beta": 0.5,
+        "k": 128,
+        "loss": 1.025094609707594,
+        "ce": 0.76797041867394,
+        "kl": 0.25712417520117015
+      },
+      {
+        "beta": 0.5,
+        "k": 256,
+        "loss": 0.8365836340817623,
+        "ce": 0.6653274426207645,
+        "kl": 0.1712561830645427
+      },
+      {
+        "beta": 0.5,
+        "k": 512,
+        "loss": 0.7318960684351623,
+        "ce": 0.6073079207926639,
+        "kl": 0.12458814321507816
+      },
+      {
+        "beta": 1.0,
+        "k": 128,
+        "loss": 1.1156419748440385,
+        "ce": 0.8128563328646123,
+        "kl": 0.3027856545522809
+      },
+      {
+        "beta": 1.0,
+        "k": 256,
+        "loss": 0.8957270318642259,
+        "ce": 0.6955510507104918,
+        "kl": 0.2001759831327945
+      },
+      {
+        "beta": 1.0,
+        "k": 512,
+        "loss": 0.7877600335050374,
+        "ce": 0.6377498162328266,
+        "kl": 0.15001023501099553
+      }
+    ],
+    "protocol_id": "d47a60e494828f8e",
+    "checkpoint": "results/review_revision/learned_merge_pilot/training/selected_merger.pt",
+    "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+    "identity_selected": false,
+    "learned_validation_improvement": 0.015346656349720433
+  },
+  "legacy_checkpoint": "./results/merge_operator_v2.pt",
+  "legacy_checkpoint_sha256": "17a547df1ac66852aa8cdb2d9a8d0695d6e1b3ad803a9305c8b373e9f5ea912e",
+  "legacy_scope": "Frozen historical checkpoint applied once to the same canonical flat union/init; exploratory, not a reproduction of its old pairwise serving pipeline.",
+  "backbone_sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+  "checkpoint_manifest": {
+    "captured_utc": "2026-09-06T14:10:37.103912+00:00",
+    "checkpoints": [
+      {
+        "workspace_path": "./.cache/huggingface/hub/models--Layer6--TabDPT/snapshots/4462ffbd1d8dea25d4862d30beed4b70cd596ae5/tabdpt1_2.safetensors",
+        "sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+        "bytes": 254098072,
+        "mtime_utc": "2026-08-16T03:05:28.043331+00:00",
+        "home_cached_copy_identical": true
+      },
+      {
+        "workspace_path": "./.cache/huggingface/hub/models--jingang--TabICL/snapshots/4dcd344ece2c00be9e831fdd35bed57b5ad83e19/tabicl-classifier-v2-20260212.ckpt",
+        "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+        "bytes": 110368038,
+        "mtime_utc": "2026-08-16T03:04:49.739611+00:00",
+        "home_cached_copy_identical": true
+      }
+    ],
+    "library_sources": {
+      ".venv/lib/python3.12/site-packages/tabdpt/estimator.py": "909c1cb9327214325f4d59320760db211cc30dcf16e5c0c1d5e005aa0a1e1a07",
+      ".venv/lib/python3.12/site-packages/tabdpt/model.py": "32978de208b42793a56fde671e6651baa96fb9f97099fe33e1ff000733c0a92e",
+      ".venv/lib/python3.12/site-packages/tabicl/_finetune/classifier.py": "0b3cf3d66e94e114a985f692f9310a70cc6d306fccfc0a78a1a0ae31e9291b79",
+      ".venv/lib/python3.12/site-packages/tabicl/_sklearn/classifier.py": "ca0d5b8c87195080315737229722bea6003e59eb2f9e05446915075b82b64f47"
+    }
+  },
+  "source_protocol": {
+    "version": "merge_full_leaf_union_diagnostic_v2_fresh_references",
+    "smoke": false,
+    "datasets": [
+      "APSFailure",
+      "Amazon_employee_access",
+      "Bank_Customer_Churn",
+      "Diabetes130US",
+      "E-CommereShippingData",
+      "GiveMeSomeCredit",
+      "HR_Analytics_Job_Change_of_Data_Scientis",
+      "NATICUSdroid"
+    ],
+    "seeds": [
+      41,
+      42,
+      43
+    ],
+    "orders": [
+      "iid",
+      "classsorted"
+    ],
+    "deployment_protocol": {
+      "arguments": {
+        "datasets": null,
+        "max_datasets": 8,
+        "min_train": 4000,
+        "seeds": [
+          41,
+          42,
+          43
+        ],
+        "orders": [
+          "iid",
+          "classsorted"
+        ],
+        "levels": [
+          128,
+          256,
+          512
+        ],
+        "steps": 100,
+        "shards": 4,
+        "calibration_rows": 512,
+        "test_cap": 2000,
+        "timing_repeats": 3,
+        "output_dir": "results/review_revision/deployment_combined",
+        "smoke": false
+      },
+      "datasets": [
+        "APSFailure",
+        "Amazon_employee_access",
+        "Bank_Customer_Churn",
+        "Diabetes130US",
+        "E-CommereShippingData",
+        "GiveMeSomeCredit",
+        "HR_Analytics_Job_Change_of_Data_Scientis",
+        "NATICUSdroid"
+      ],
+      "command": [
+        "benchmark_deployment_revision.py",
+        "--output-dir",
+        "results/review_revision/deployment_combined"
+      ],
+      "torch": "2.11.0+cu130",
+      "guarantee": "structural whole-shard removal with fixed calibration",
+      "timing": "raw query->transform->encode->prediction; GPU synchronized",
+      "limitations": [
+        "Calibration rows are nondeletable and not learning context",
+        "Root context fixed K; total leaf state and rebuild scale with live shards",
+        "No privacy or individual-row unlearning guarantee",
+        "Prequential AUC averages only classes with both outcomes present"
+      ],
+      "source_sha256": {
+        "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+        "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+        "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+        "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f"
+      }
+    },
+    "primary_csv_sha256": "30da7997ef639c33e47108165d32408a15692db5eee5019c217d68caadd18ce6",
+    "source_sha256": {
+      "benchmark_merge_diagnostic_revision.py": "2397f0c5c0e7134b357a3e32d718bb19eecd081e53d0336e62615d799361ebab",
+      "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+      "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+      "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+      "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+      "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374",
+      "sparse_context_runtime.py": "c492fd2e405ff6740119cc95ebfab1c5d0da30c37bf1001aa0bbb662435a9c44"
+    },
+    "comparisons": "2048 union vs merged512 from the SAME fresh4leaves; fresh joint512/full/selected512 references only; original root drift diagnostic, never selection",
+    "limits": "unequal budget diagnostic; no timing or exhaustive causal isolation claims",
+    "leaf_analysis": "independent leaf AUC on same test set and shard/slot class counts",
+    "runtime_status": "quality-only; GPU overlap authorized",
+    "training_replay": "Same-seed BF16 training is not bitwise reproducible; no replay selected by agreement. Saved-artifact inference must reproduce within1e-6.",
+    "repeat_evidence": {
+      "results/review_revision/merge_replay_probe.log": "9a6125dd9f526b1272aac57342a5349563da68217a37abf5c788174f36f0097e",
+      "results/review_revision/merge_repeat_leaf_probe.log": "2158e473bd060980d1748c7d7efea13a2f30206339dd60765a369fb52934b0cc"
+    },
+    "torch": "2.11.0+cu130",
+    "protocol_id": "9b0b6705dfae2887"
+  },
+  "source_csv_sha256": "1634c8784ea91a7d2c6f746ed255915807a013fde6013d2e871902c7185928ec",
+  "source_evidence_sha256": {
+    "protocol.json": "fad66c12f39bec178da9ac619aa2e188f90c3729de0b655f930e3a399e2ff20b",
+    "summary.json": "3bcdc048646ebe319860d4e6c2e255baf12c64ff6eb86e13c0021fe6a45110f7",
+    "fresh_process_verification.jsonl": "d9444a06d5279c85b1cbe44664010b5c7e0663faeebb94393c6be7162f670a24"
+  },
+  "source_sha256": {
+    "benchmark_learned_merge_revision.py": "bbd78ba004493480b2a76033ef61fb87736cf90f18512d795649774cdfd46c14",
+    "learned_deployment_memory_revision.py": "d42fdf3cb6f59c190a077b379b2f03c6d26d4964637ece94be93ce74c32aba36",
+    "learned_deployment_memory_bf16_revision.py": "c55f1900249b452c0a102df4c16b9e1639959c4487e828af27b2e3d77b184a67",
+    "slot_compiler.py": "53d22fbdce0f8510ab184815d5ea604959e194ad6682a87c2f3af4a9224a6949",
+    "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+    "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+    "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+    "sparse_context_runtime.py": "c492fd2e405ff6740119cc95ebfab1c5d0da30c37bf1001aa0bbb662435a9c44",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+    "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374"
+  },
+  "input_artifacts": {
+    "APSFailure--s41--iid": "d18111a365e3b072c38a5b7c875d1d5ad3e2641e9fd4766144f3759524a4743e",
+    "APSFailure--s41--classsorted": "50c56c9d5e88609e0882ab7b8b8fb1da55d57b554fac1129ca6905189ecb35f7",
+    "APSFailure--s42--iid": "23f21225fa3823e8eada9340af00e207ef9050c94f8898487b354b08f8c45b06",
+    "APSFailure--s42--classsorted": "3101d67132bf400d35df2fa6cee76ca0905e4f11137bef50ea8bd23846cefcb3",
+    "APSFailure--s43--iid": "4f43fbe00b672337ff262367f14edb8e9ddc9cbc7444eb8e02837ef16dfd7ef7",
+    "APSFailure--s43--classsorted": "0faf5a4c5fba8a37da6e174373f3b74cab2ff698cfdbf70f9ae0ebbc8352fb54",
+    "Amazon_employee_access--s41--iid": "1417493f53c110017514a92f3cf83c48e2bce4a0a1ebda9732cec937fd2fb080",
+    "Amazon_employee_access--s41--classsorted": "6c36d26fd7b8e8394f0ab7f2a55bf9f308b76da2dbb0ca3f51c09ae16bb22415",
+    "Amazon_employee_access--s42--iid": "6566bac75176928638d70f4b7da0ef647b26f1d19907addeb77fc371ea95d437",
+    "Amazon_employee_access--s42--classsorted": "3f2b7b13c1173b417df09211e32bf82b4fd5fd4baaed89d1ef2b6382dc930ea5",
+    "Amazon_employee_access--s43--iid": "a97964eed997c76d440e9b0d2ef08d8d114709e64cdc0bb976759dea57f96522",
+    "Amazon_employee_access--s43--classsorted": "65604a22a27353bebc5ceda5c47966c5b72ed927a4e45346f02915dfea3371b5",
+    "Bank_Customer_Churn--s41--iid": "8fe3bc835f7cdcfbc7bb8c1453df6314601f77f6c93a2762a444b78b76a576fb",
+    "Bank_Customer_Churn--s41--classsorted": "cac8dd2b2d41cd84b029213857036a0493038596f1dc4553b3e809d4e5c77c94",
+    "Bank_Customer_Churn--s42--iid": "0a91d8e245744f2420bfb6454acbdae9fdaf090b9b53ddd946aca7b0e4d805d9",
+    "Bank_Customer_Churn--s42--classsorted": "444caa7721284454f9e4bdc7193c47bdd22536982e6ee97dc519d9357d43cc37",
+    "Bank_Customer_Churn--s43--iid": "89f86cbf0b3d7e92660658decd2ed45f805fb3bc0b8c9706675a7a0f84428ed6",
+    "Bank_Customer_Churn--s43--classsorted": "20ecddb3ced6d3b31bd0fd5ad3e131ca8a36786608331a0c6cbefe93b32a710b",
+    "Diabetes130US--s41--iid": "8a1adf40cf2f35dd30cb212bc858ecea04c20e82091bd9a91aa8af13cc31305d",
+    "Diabetes130US--s41--classsorted": "06235a9587a03004e91a44d221ba1d49046e77135f8378adfaf12c79bba61d89",
+    "Diabetes130US--s42--iid": "a85b3163c4d8d5da3156b5a52bd6119158d56439b3f0e9e2bf7c9aafa4f7cc0a",
+    "Diabetes130US--s42--classsorted": "92ce940997fc56104c910c2e5671cb60d2b0b83a6a5840bbc9735a679449e92c",
+    "Diabetes130US--s43--iid": "36ce0dbf8eaa0595d86fb9240b7c0120a499585ddf9420b4da28002e34938d53",
+    "Diabetes130US--s43--classsorted": "eaa0f38fb024e2094796ce9d06b43d27ae3b84a098dbbe3d0cb68b3f054729b4",
+    "E-CommereShippingData--s41--iid": "d25e4c902990598eb176310e0bd9cfc6d1cb4bc483bd47404faf4bbfd7e53022",
+    "E-CommereShippingData--s41--classsorted": "a2338e274f76a7f6e52a64c9073cbd161748a1f943af58256102672bf59c77ec",
+    "E-CommereShippingData--s42--iid": "fda3c09859bb2ead9f88503e303d438cdf43b7c02b6185837425068974df747e",
+    "E-CommereShippingData--s42--classsorted": "9da1baea46dd47a3dd931f06937b19b8e37ac50005678a7d661e4c0930d6be3d",
+    "E-CommereShippingData--s43--iid": "7939f38a771b4ea08cce9c245a7944e8af88a56d0adbd7965c70780c90832aa0",
+    "E-CommereShippingData--s43--classsorted": "3e49c1fb87f24392a85bcd20c1bf906cb9a1c71a754f7c2ac8a2cc904eae6967",
+    "GiveMeSomeCredit--s41--iid": "488380a9de1f74cb0c13742c3b31b4b4117feb00dc18f60a7723e55524d8ff6e",
+    "GiveMeSomeCredit--s41--classsorted": "e42c2f13b9e4e04622d730b2d4e5e2cf2a7834a82e2d3d7a08131b607fadf46d",
+    "GiveMeSomeCredit--s42--iid": "66dc71a7bca7b0f322dd5acb3a74d808173e3acf6bcee600723d6c2f635a41eb",
+    "GiveMeSomeCredit--s42--classsorted": "e5cb76d8539671073ff3d3394ba551893c20dd52d4adde778099d196bf3c153e",
+    "GiveMeSomeCredit--s43--iid": "fa2c637830f078d68c7e6e6cd0a5c91e3c1f95fa74bad872c010caa18e2c78ec",
+    "GiveMeSomeCredit--s43--classsorted": "e235f2ba13722dbea977c389a0bb919edef73539c27d6667785e454c735ef94f",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s41--iid": "6712ebad32832913f44d00a46fa71e10894fd7ea50e9a77af1c2c61b0f80bad7",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s41--classsorted": "a61b6d90e82c5e7fa425ab48bd55afddbe5c27c6560b42c1ee84368a3527eccc",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s42--iid": "7480c411fd5d268f54fd373b31944bd23028596cbeb666df1deb0f1dd638377a",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s42--classsorted": "a4c07e07952e70e7300a5076172ff9fcfed4371d5fc55607321b50fd447c4c48",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s43--iid": "b5cb50c077e0bc9b396e92d1ec3f6c42e621cd250189f6f2a027ca6dbf033972",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s43--classsorted": "b2151f7ba1312f886d1ed756ea0ca5cd1cacfc5eed5e2dc9d09e0eb19c319c65",
+    "NATICUSdroid--s41--iid": "adcb272ad6a5376691cd70acdd6fe161eca76be1575c72298c8c358a18262241",
+    "NATICUSdroid--s41--classsorted": "804f1ed9fae8eafc1ac982ed2d8be123dd6c0f5a47db57f9c9b16708687109d3",
+    "NATICUSdroid--s42--iid": "a921ea749a32d7e6c2ec67544a7fca0303e0d529170d87b283fabe9ea28b4c21",
+    "NATICUSdroid--s42--classsorted": "c7a59ed90cb3239c285bcd2dfdbd3bdd530e5210d7f6cedf0813d299d63b5641",
+    "NATICUSdroid--s43--iid": "cb603d6df77c63246970888524053b572652e2ce837679544f6f93d4a5b35775",
+    "NATICUSdroid--s43--classsorted": "9fecf80f9232978c87b75eba7ab0698e5725d8ad512bb360d458483a39676a69"
+  },
+  "input_condition_manifests": {
+    "APSFailure--s41--iid": "a87530c12c504155100ac95025669eccb7b489571d90f46b820d09cf763d1e0e",
+    "APSFailure--s41--classsorted": "bd62eabe8ad50b147247b44f86c50564e10a51013689a44294b5d201339e137e",
+    "APSFailure--s42--iid": "eb494f56886b163e4795f26302e26371bdd17abf27ec2ca1382be79fcd5150db",
+    "APSFailure--s42--classsorted": "1cf316ee7a34c32ffca95335d108fcca5ee82e8eeefedf4455b6d6497baa9912",
+    "APSFailure--s43--iid": "45a4b3b49c50b90d418946cd3846e2edbd2274ede67d9f424a8dbd85fa83b9bc",
+    "APSFailure--s43--classsorted": "03b3caefc16dfcec142b2903aef04dadb32422024ce91f7ed734fb27ee933409",
+    "Amazon_employee_access--s41--iid": "5d0a151d7a9a09e133a990fa24ad8203d095c268ab8ffe694a83904119c37315",
+    "Amazon_employee_access--s41--classsorted": "91594ba52aed28e659788e1e0f76237425c4f5beb991fa6cf334e8458f89ae38",
+    "Amazon_employee_access--s42--iid": "6e44e779bc32887e2fce0cf1b1bfdec4e1387ead5778f4e90681f16ffbccd1bc",
+    "Amazon_employee_access--s42--classsorted": "cd26e61d68e4bd200f851f0657317e341cadb0934ad4bd68e1225c29abb4b5a7",
+    "Amazon_employee_access--s43--iid": "8881a322853befdf1cd426c5ae3034f0acbd60ddcaceb33c1ad63b5e9a0ce6f2",
+    "Amazon_employee_access--s43--classsorted": "70af32f389ece33a0435101272819eb3aa03266cf63b2eb41ea1f9c2c49254f5",
+    "Bank_Customer_Churn--s41--iid": "0e6b6f845a822331d2f4abea0020fc46541ee8e890dbd145a01b136a2b72c5fc",
+    "Bank_Customer_Churn--s41--classsorted": "debc1ef523ee2aff233f4aff13b9cc81deef39939f22ae342e2b5bb483382909",
+    "Bank_Customer_Churn--s42--iid": "b7eab4145112a995316f7cb70d9ec7f363a24c84916bd96d22e7b4c981e73ab7",
+    "Bank_Customer_Churn--s42--classsorted": "f884ee5a4646bcd3a1c228c9a0e4f5f2f8df69fff5caa1212f357b57d04a9fe4",
+    "Bank_Customer_Churn--s43--iid": "a3a3967e00a136a7f8fb81855bb4ea7187e33197e859d721a008ac2386841407",
+    "Bank_Customer_Churn--s43--classsorted": "0a449b1b8844420ee73c69638eafe5e278a01bee4a7e60298756e7e231c0ff71",
+    "Diabetes130US--s41--iid": "fea4645e1f23503917132096778944f5414ec95ab1a22828f195812269fd27a7",
+    "Diabetes130US--s41--classsorted": "083fe3688577412740e6c7ae5d731cb5ed526f4e52ede727a1e2c7ad563f34e8",
+    "Diabetes130US--s42--iid": "0a8c8b1c2898098dc6fbe9ae55da3a2a48663da50d8edaf2f6e0c6e7edc23bc1",
+    "Diabetes130US--s42--classsorted": "bd625093f2794ab66b3a1e7e4fb1f7e09f8bc5803768fc71140d8e068a022918",
+    "Diabetes130US--s43--iid": "057728ee623b324dddb68cc6f6d33fcd868f691da1cd7893404089fe4ae4228c",
+    "Diabetes130US--s43--classsorted": "3d4b409276060414d9dcedc5b574029d8afea5082fa5bb9b5284ee8f0641782b",
+    "E-CommereShippingData--s41--iid": "78e85be4045a33811c1925c5a28fe30c5d590a1e67c9d7fb4d4b89ed20985cae",
+    "E-CommereShippingData--s41--classsorted": "09de350c49f4680328cd45cde6cdcb8724a260f5f59cd0656d8c9132928d25ad",
+    "E-CommereShippingData--s42--iid": "118de09362e04284802d2ee367ef3a743906d263039ee61de9cf41aa43e2bb4f",
+    "E-CommereShippingData--s42--classsorted": "59d56b9615c571f0b961974cb1b411f2f31f68f98a1360ce26147e27320c2f58",
+    "E-CommereShippingData--s43--iid": "7e48cdab435cd9feb11dd8b8b9b5699bfb8a444d74df5c1b80454ccbd0f5fb47",
+    "E-CommereShippingData--s43--classsorted": "a54848d22dc5fc604add10a270116aa956cfc78f11f2819bc837a5eefbeab01f",
+    "GiveMeSomeCredit--s41--iid": "e2d8ecd731b1c901ccb31153da9cf1cc2e42d5ae1d340e6c4d6a3d75a9438f11",
+    "GiveMeSomeCredit--s41--classsorted": "3818e6cb52a935dba1e203c08f449ad777a529258a8e1c60d789ba83b2d1bae9",
+    "GiveMeSomeCredit--s42--iid": "e42b69b7f468ecc3c177fc1eb855a84db078511d277eade17c866a8bb4bfc476",
+    "GiveMeSomeCredit--s42--classsorted": "fbffe27ab8b5a3d88c8e22efddb825f0814cc9c7988dea621bbc29fe1f7fc094",
+    "GiveMeSomeCredit--s43--iid": "d1720e63923632b6d8471bcfac33999b34c416c253615a9465e6556ad05eb0ea",
+    "GiveMeSomeCredit--s43--classsorted": "043d5051e7e1abb5bc84a88bf3bf3e7644a89c90f3fd0051ae327d9d3ee2ce03",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s41--iid": "0bee9a697e931ff08e2ffe9a8531ad6d7e2fe4cebef6fda4d476b3b07cb42375",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s41--classsorted": "065040c47e3bd2f7c0196782ec670d8b6fcb1670687e1525f95650742440560a",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s42--iid": "8ea3d404a69e693b4539857959df4fe85509265542a96baa7de4cd4da8d49dbb",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s42--classsorted": "eb6ca0c1b687c7518499e85ab595db69d606c7ec1b1a9daba0d9c604fde47648",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s43--iid": "5e190b16459f144409f42bdf8897fca80edeceb81f6d0defbc8ce5b0f75fd38a",
+    "HR_Analytics_Job_Change_of_Data_Scientis--s43--classsorted": "b01b30bab480b2817aebe8cafde67f8275837e41542920c9ae2ff23b79670acd",
+    "NATICUSdroid--s41--iid": "929f8baa0612435321de86a53ac44a76773eca06f717b17f11b5b786bc0d5096",
+    "NATICUSdroid--s41--classsorted": "2b884cd9fa318da2a999b555d4579582a8d6b7d1c24773073c6f4f705ad6bd70",
+    "NATICUSdroid--s42--iid": "59e2d50d647f3ba15d64c9de890983465208f90651dae7793de6d37262de2abb",
+    "NATICUSdroid--s42--classsorted": "0cf4ab2e913493ab6cf732ebb7760fb0518f3e147a5e0046b679f2c8cfd8f822",
+    "NATICUSdroid--s43--iid": "f4fc11302da23d0568e499bad38416910dc8122cc7d44ad80221d612f7e566df",
+    "NATICUSdroid--s43--classsorted": "99d4441ff406443c706770cfb9092e49898b661d39d1c886a88e0f5b283b0cac"
+  },
+  "data_fingerprints": {
+    "APSFailure": {
+      "train": "32e5214e5e13f183cc29e50194270296471a3be046fc7c8e5625bfac6e801abf",
+      "test": "2af291fc4485aab9f50a2b79b8a6fdf86f74658501906f8a33373f91239a4014"
+    },
+    "Amazon_employee_access": {
+      "train": "3bba654089418a87790e54c3e33625f8c6b706e7100b7d89c3f72e9cae42c336",
+      "test": "d7d37d1ebb29e0057a044ace8b1dcabaf3178b37792785fbfb6c640e3d00efeb"
+    },
+    "Bank_Customer_Churn": {
+      "train": "b914645dc2a410b0a252301ffb52243fd0c9d6831d220eff52a2cfe8e893e5df",
+      "test": "3fe4dd53e38b2752719a716ad06f6fb7cc7190b2108ccea7e98caa5391303008"
+    },
+    "Diabetes130US": {
+      "train": "5298db738d5bd2f16e5390a081b27ed23dc3088fe0313e487c39ee6de40909d4",
+      "test": "67775b4f899339d97b2c83c9f41839bc4a14af3a560b8855a333e86ff96ba6f0"
+    },
+    "E-CommereShippingData": {
+      "train": "98db705aaabeb64eb93c2c49eb573c7e08d6c740391d6ee74786265411babe52",
+      "test": "6ec6b9f461faa9f13d6973b3e2ccfca356132f110b8510803847ae5bb0c4e696"
+    },
+    "GiveMeSomeCredit": {
+      "train": "558205dd0b6deaf495753aca8f1ba9a4765ebcaca3e8d6d254f71aba81ad223a",
+      "test": "828a846c3910f79563576eaca45e3ced3bb9b28e98ce698e0eee50ad95b00322"
+    },
+    "HR_Analytics_Job_Change_of_Data_Scientis": {
+      "train": "7d9e99f224b05c589d96b4d610b52ec476f813a49a6e1568e7bd94e52580dfe2",
+      "test": "5f5e1bb89f84059001e58c28c994e2765fcee43178c75991cd8bf1ce3bf2e3af"
+    },
+    "NATICUSdroid": {
+      "train": "022a335da00c463cb789ae48416eb3cbaee532e2ac17a259ed0bd831a643f391",
+      "test": "40d26e2288f0cf282cbb844e6370cc0ee060b0dd318585c6cb438fa96b00a82a"
+    }
+  },
+  "timing_repeats": 5,
+  "timing_scope": "isolated GPU; warm raw-query serving and full root rebuild/removal; no end-to-end arrival timing from reused leaves",
+  "statistical_scope": "Previously inspected development tasks; pair seeds then average within datasets; unadjusted dataset-bootstrap intervals.",
+  "screening": {
+    "selected_checkpoint_must_have_training_steps": true,
+    "classsorted_arrival_min_gain_points": 1.0,
+    "classsorted_arrival_ci_lower_above": 0.0,
+    "iid_ci_lower_margin_points": -1.0,
+    "classsorted_removal_min_gain_points": 0.0,
+    "median_root_work_to_joint_compile_max_ratio": 0.1
+  },
+  "state_accounting_scope": "Task state plus logical shared-checkpoint storage reported separately; the current wrapper owns one physical compiler copy per loaded memory, also included in task_plus_resident_merger_bytes. No claim of resident weight sharing across task objects.",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "protocol_id": "dadbc01db07a183b"
+}

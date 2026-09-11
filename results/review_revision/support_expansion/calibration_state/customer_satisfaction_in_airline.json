@@ -1,0 +1,384 @@
+{
+  "max_features": 128,
+  "clip_sigma": 8.0,
+  "frame": {
+    "columns": [
+      "CustomerType",
+      "Age",
+      "TypeofTravel",
+      "Class",
+      "FlightDistance",
+      "Seatcomfort",
+      "DepartureArrivaltimeconvenient",
+      "Foodanddrink",
+      "Gatelocation",
+      "Inflightwifiservice",
+      "Inflightentertainment",
+      "Onlinesupport",
+      "EaseofOnlinebooking",
+      "Onboardservice",
+      "Legroomservice",
+      "Baggagehandling",
+      "Checkinservice",
+      "Cleanliness",
+      "Onlineboarding",
+      "DepartureDelayinMinutes",
+      "ArrivalDelayinMinutes"
+    ],
+    "raw_feature_count": 21,
+    "feature_count": 21,
+    "max_features": 128,
+    "random_state": 2027,
+    "version": "train_only_frames_v1",
+    "category_maps": {
+      "CustomerType": [
+        [
+          "Loyal Customer",
+          0
+        ],
+        [
+          "disloyal Customer",
+          1
+        ]
+      ],
+      "TypeofTravel": [
+        [
+          "Personal Travel",
+          0
+        ],
+        [
+          "Business travel",
+          1
+        ]
+      ],
+      "Class": [
+        [
+          "Eco",
+          0
+        ],
+        [
+          "Business",
+          1
+        ],
+        [
+          "Eco Plus",
+          2
+        ]
+      ],
+      "Seatcomfort": [
+        [
+          "4",
+          0
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          "1",
+          2
+        ],
+        [
+          "5",
+          3
+        ],
+        [
+          "3",
+          4
+        ],
+        [
+          "0",
+          5
+        ]
+      ],
+      "DepartureArrivaltimeconvenient": [
+        [
+          "2",
+          0
+        ],
+        [
+          "4",
+          1
+        ],
+        [
+          "5",
+          2
+        ],
+        [
+          "3",
+          3
+        ],
+        [
+          "1",
+          4
+        ],
+        [
+          "0",
+          5
+        ]
+      ],
+      "Foodanddrink": [
+        [
+          "4",
+          0
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          "1",
+          2
+        ],
+        [
+          "3",
+          3
+        ],
+        [
+          "5",
+          4
+        ],
+        [
+          "0",
+          5
+        ]
+      ],
+      "Gatelocation": [
+        [
+          "4",
+          0
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          "1",
+          2
+        ],
+        [
+          "3",
+          3
+        ],
+        [
+          "5",
+          4
+        ]
+      ],
+      "Inflightwifiservice": [
+        [
+          "5",
+          0
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          "4",
+          2
+        ],
+        [
+          "1",
+          3
+        ],
+        [
+          "3",
+          4
+        ]
+      ],
+      "Inflightentertainment": [
+        [
+          "4",
+          0
+        ],
+        [
+          "3",
+          1
+        ],
+        [
+          "5",
+          2
+        ],
+        [
+          "2",
+          3
+        ],
+        [
+          "1",
+          4
+        ],
+        [
+          "0",
+          5
+        ]
+      ],
+      "Onlinesupport": [
+        [
+          "5",
+          0
+        ],
+        [
+          "3",
+          1
+        ],
+        [
+          "4",
+          2
+        ],
+        [
+          "1",
+          3
+        ],
+        [
+          "2",
+          4
+        ]
+      ],
+      "EaseofOnlinebooking": [
+        [
+          "5",
+          0
+        ],
+        [
+          "4",
+          1
+        ],
+        [
+          "1",
+          2
+        ],
+        [
+          "2",
+          3
+        ],
+        [
+          "3",
+          4
+        ]
+      ],
+      "Onboardservice": [
+        [
+          "5",
+          0
+        ],
+        [
+          "4",
+          1
+        ],
+        [
+          "3",
+          2
+        ],
+        [
+          "2",
+          3
+        ],
+        [
+          "1",
+          4
+        ]
+      ],
+      "Legroomservice": [
+        [
+          "5",
+          0
+        ],
+        [
+          "4",
+          1
+        ],
+        [
+          "2",
+          2
+        ],
+        [
+          "1",
+          3
+        ],
+        [
+          "3",
+          4
+        ],
+        [
+          "0",
+          5
+        ]
+      ],
+      "Baggagehandling": [
+        [
+          "5",
+          0
+        ],
+        [
+          "4",
+          1
+        ],
+        [
+          "3",
+          2
+        ],
+        [
+          "2",
+          3
+        ],
+        [
+          "1",
+          4
+        ]
+      ],
+      "Checkinservice": [
+        [
+          "3",
+          0
+        ],
+        [
+          "4",
+          1
+        ],
+        [
+          "5",
+          2
+        ],
+        [
+          "1",
+          3
+        ],
+        [
+          "2",
+          4
+        ]
+      ],
+      "Cleanliness": [
+        [
+          "5",
+          0
+        ],
+        [
+          "4",
+          1
+        ],
+        [
+          "3",
+          2
+        ],
+        [
+          "2",
+          3
+        ],
+        [
+          "1",
+          4
+        ]
+      ]
+    },
+    "medians": {
+      "Age": 39.0,
+      "FlightDistance": 1952.5,
+      "Onlineboarding": 4.0,
+      "DepartureDelayinMinutes": 0.0,
+      "ArrivalDelayinMinutes": 0.0
+    },
+    "has_pca": false
+  }
+}

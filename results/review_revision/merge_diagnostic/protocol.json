@@ -1,0 +1,102 @@
+{
+  "version": "merge_full_leaf_union_diagnostic_v2_fresh_references",
+  "smoke": false,
+  "datasets": [
+    "APSFailure",
+    "Amazon_employee_access",
+    "Bank_Customer_Churn",
+    "Diabetes130US",
+    "E-CommereShippingData",
+    "GiveMeSomeCredit",
+    "HR_Analytics_Job_Change_of_Data_Scientis",
+    "NATICUSdroid"
+  ],
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "orders": [
+    "iid",
+    "classsorted"
+  ],
+  "deployment_protocol": {
+    "arguments": {
+      "datasets": null,
+      "max_datasets": 8,
+      "min_train": 4000,
+      "seeds": [
+        41,
+        42,
+        43
+      ],
+      "orders": [
+        "iid",
+        "classsorted"
+      ],
+      "levels": [
+        128,
+        256,
+        512
+      ],
+      "steps": 100,
+      "shards": 4,
+      "calibration_rows": 512,
+      "test_cap": 2000,
+      "timing_repeats": 3,
+      "output_dir": "results/review_revision/deployment_combined",
+      "smoke": false
+    },
+    "datasets": [
+      "APSFailure",
+      "Amazon_employee_access",
+      "Bank_Customer_Churn",
+      "Diabetes130US",
+      "E-CommereShippingData",
+      "GiveMeSomeCredit",
+      "HR_Analytics_Job_Change_of_Data_Scientis",
+      "NATICUSdroid"
+    ],
+    "command": [
+      "benchmark_deployment_revision.py",
+      "--output-dir",
+      "results/review_revision/deployment_combined"
+    ],
+    "torch": "2.11.0+cu130",
+    "guarantee": "structural whole-shard removal with fixed calibration",
+    "timing": "raw query->transform->encode->prediction; GPU synchronized",
+    "limitations": [
+      "Calibration rows are nondeletable and not learning context",
+      "Root context fixed K; total leaf state and rebuild scale with live shards",
+      "No privacy or individual-row unlearning guarantee",
+      "Prequential AUC averages only classes with both outcomes present"
+    ],
+    "source_sha256": {
+      "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+      "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+      "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+      "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f"
+    }
+  },
+  "primary_csv_sha256": "30da7997ef639c33e47108165d32408a15692db5eee5019c217d68caadd18ce6",
+  "source_sha256": {
+    "benchmark_merge_diagnostic_revision.py": "2397f0c5c0e7134b357a3e32d718bb19eecd081e53d0336e62615d799361ebab",
+    "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+    "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+    "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+    "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374",
+    "sparse_context_runtime.py": "c492fd2e405ff6740119cc95ebfab1c5d0da30c37bf1001aa0bbb662435a9c44"
+  },
+  "comparisons": "2048 union vs merged512 from the SAME fresh4leaves; fresh joint512/full/selected512 references only; original root drift diagnostic, never selection",
+  "limits": "unequal budget diagnostic; no timing or exhaustive causal isolation claims",
+  "leaf_analysis": "independent leaf AUC on same test set and shard/slot class counts",
+  "runtime_status": "quality-only; GPU overlap authorized",
+  "training_replay": "Same-seed BF16 training is not bitwise reproducible; no replay selected by agreement. Saved-artifact inference must reproduce within1e-6.",
+  "repeat_evidence": {
+    "results/review_revision/merge_replay_probe.log": "9a6125dd9f526b1272aac57342a5349563da68217a37abf5c788174f36f0097e",
+    "results/review_revision/merge_repeat_leaf_probe.log": "2158e473bd060980d1748c7d7efea13a2f30206339dd60765a369fb52934b0cc"
+  },
+  "torch": "2.11.0+cu130",
+  "protocol_id": "9b0b6705dfae2887"
+}

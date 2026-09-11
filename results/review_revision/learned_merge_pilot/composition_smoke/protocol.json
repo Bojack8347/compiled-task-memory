@@ -1,0 +1,204 @@
+{
+  "version": "paired_anchored_leaf_factorial_v1",
+  "smoke": true,
+  "datasets": [
+    "APSFailure"
+  ],
+  "seeds": [
+    41
+  ],
+  "orders": [
+    "iid"
+  ],
+  "states": [
+    "fourth_arrival",
+    "after_removal"
+  ],
+  "arms": [
+    "A00",
+    "A01",
+    "A10",
+    "A11",
+    "selected_rows_512",
+    "joint_recompile_512",
+    "ordinary_union",
+    "mapped_union"
+  ],
+  "expected_conditions": 1,
+  "expected_rows": 16,
+  "expected_exports": 2,
+  "expected_source_leaves": 8,
+  "levels": [
+    128,
+    256,
+    512
+  ],
+  "steps": 100,
+  "lr": 0.03,
+  "kl_weight": 1.0,
+  "calibration_rows": 512,
+  "calibration_seed": 2027,
+  "shards": 4,
+  "test_cap": 2000,
+  "leaf_seed_rule": "seed*10000+batch_index",
+  "joint_seed_rule": "seed*10000+9003 arrival; +9999 after removal",
+  "leaf_parameterization": "anchored frozen nonlinear residual, first gradient-enabled anchor detached once, full512 before prefix, final gradient-enabled materialization",
+  "merger_precision": "cuda_bfloat16_rebuild_cpu_full_precision_v1",
+  "checkpoint": "./results/review_revision/learned_merge_pilot/training/selected_merger.pt",
+  "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+  "beta": 0.25,
+  "selection": "./results/review_revision/learned_merge_pilot/training/selection.json",
+  "selection_sha256": "865139ace490a023ab9054f1f1440f1701d5e303649dc99d7b0e78099d920bd6",
+  "selection_record": {
+    "step": 900,
+    "beta": 0.25,
+    "validation_score": 0.7274406808428466,
+    "validation_criterion": "equal-episode mean CE+KL at K512 on disjoint synthetic validation only",
+    "baseline_validation_score": 0.7427873371925671,
+    "selection_tie_tolerance": 1e-06,
+    "prefix_diagnostics": [
+      {
+        "beta": 0.0,
+        "k": 128,
+        "loss": 1.1657385937869549,
+        "ce": 0.8413568828254938,
+        "kl": 0.32438170118257403
+      },
+      {
+        "beta": 0.0,
+        "k": 256,
+        "loss": 0.8782373761059716,
+        "ce": 0.6914814282790758,
+        "kl": 0.1867559468955733
+      },
+      {
+        "beta": 0.0,
+        "k": 512,
+        "loss": 0.7427873371925671,
+        "ce": 0.6190386209636927,
+        "kl": 0.12374871750944294
+      },
+      {
+        "beta": 0.25,
+        "k": 128,
+        "loss": 1.0499954195693135,
+        "ce": 0.7816758748958819,
+        "kl": 0.26831955020315945
+      },
+      {
+        "beta": 0.25,
+        "k": 256,
+        "loss": 0.8394642917555757,
+        "ce": 0.6688619157939684,
+        "kl": 0.17060237188707106
+      },
+      {
+        "beta": 0.25,
+        "k": 512,
+        "loss": 0.7274406808428466,
+        "ce": 0.607283131670556,
+        "kl": 0.12015754382809973
+      },
+      {
+        "beta": 0.5,
+        "k": 128,
+        "loss": 1.025094609707594,
+        "ce": 0.76797041867394,
+        "kl": 0.25712417520117015
+      },
+      {
+        "beta": 0.5,
+        "k": 256,
+        "loss": 0.8365836340817623,
+        "ce": 0.6653274426207645,
+        "kl": 0.1712561830645427
+      },
+      {
+        "beta": 0.5,
+        "k": 512,
+        "loss": 0.7318960684351623,
+        "ce": 0.6073079207926639,
+        "kl": 0.12458814321507816
+      },
+      {
+        "beta": 1.0,
+        "k": 128,
+        "loss": 1.1156419748440385,
+        "ce": 0.8128563328646123,
+        "kl": 0.3027856545522809
+      },
+      {
+        "beta": 1.0,
+        "k": 256,
+        "loss": 0.8957270318642259,
+        "ce": 0.6955510507104918,
+        "kl": 0.2001759831327945
+      },
+      {
+        "beta": 1.0,
+        "k": 512,
+        "loss": 0.7877600335050374,
+        "ce": 0.6377498162328266,
+        "kl": 0.15001023501099553
+      }
+    ],
+    "protocol_id": "d47a60e494828f8e",
+    "checkpoint": "results/review_revision/learned_merge_pilot/training/selected_merger.pt",
+    "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+    "identity_selected": false,
+    "learned_validation_improvement": 0.015346656349720433
+  },
+  "training_protocol_sha256": "cc1d32528f0d6b7e7a1e7bd1e2ba9e140b7a76babf366d4864bfa56bddb27b76",
+  "training_completion_sha256": "37eab945af24ae828aae19334244b06e3f9dd3b7d8026f7769db7c6df02fa4be",
+  "backbone_sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+  "checkpoint_manifest_sha256": "f51a31f731d79119f443a0e4662701357bdb574187818ccc96f9f858b21db492",
+  "checkpoint_manifest_path": "./results/review_revision/modern_checkpoint_manifest.json",
+  "source_directory": "./results/review_revision/merge_diagnostic",
+  "original_split_source_directory": "./results/review_revision/merge_diagnostic",
+  "original_evidence_sha256": {
+    "protocol.json": "fad66c12f39bec178da9ac619aa2e188f90c3729de0b655f930e3a399e2ff20b",
+    "summary.json": "3bcdc048646ebe319860d4e6c2e255baf12c64ff6eb86e13c0021fe6a45110f7",
+    "fresh_process_verification.jsonl": "d9444a06d5279c85b1cbe44664010b5c7e0663faeebb94393c6be7162f670a24"
+  },
+  "source_sha256": {
+    "benchmark_composition_leaf_revision.py": "059d288bba3c280a84cf7dc51784600ff3ff16c60a41cdd9b46195104a118282",
+    "compile_composition_leaf_revision.py": "720fc50c88224260d563ef8879fc553c4f8b3b64ff508283b6fd796a94a6dc57",
+    "learned_deployment_memory_revision.py": "d42fdf3cb6f59c190a077b379b2f03c6d26d4964637ece94be93ce74c32aba36",
+    "learned_deployment_memory_bf16_revision.py": "c55f1900249b452c0a102df4c16b9e1639959c4487e828af27b2e3d77b184a67",
+    "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+    "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+    "slot_compiler.py": "53d22fbdce0f8510ab184815d5ea604959e194ad6682a87c2f3af4a9224a6949",
+    "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+    "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374"
+  },
+  "original_split_manifests": {
+    "APSFailure--s41--iid": "a87530c12c504155100ac95025669eccb7b489571d90f46b820d09cf763d1e0e"
+  },
+  "data_fingerprints": {
+    "APSFailure": {
+      "train": "32e5214e5e13f183cc29e50194270296471a3be046fc7c8e5625bfac6e801abf",
+      "test": "2af291fc4485aab9f50a2b79b8a6fdf86f74658501906f8a33373f91239a4014"
+    }
+  },
+  "locked_protocol_path": "./results/review_revision/learned_merge_pilot/COMPOSITION_VARIANT_PROTOCOL.md",
+  "locked_protocol_sha256": "461e716085976f004eaefb3dbdbae22369b4ba6607399f2b94b0149c2237dbc3",
+  "locked_protocol_text": "# Contingent local leaf parameterization\n\nStatus: numerical implementation checks passed; **no real-task variant scores have been produced**. Execute this single bounded variant if the fixed-budget merger pilot fails its screening criteria or still shows a mean class-sorted deficit exceeding one AUC point to joint recompilation with its paired interval entirely below zero. This threshold is declared before primary real-cohort results.\n\n## Hypothesis and controls\n\nA frozen shared compiler may improve the optimization geometry of a locally learned leaf and the effectiveness of subsequent merging. This is an unverified hypothesis. A 2x2 comparison separates the leaf parameterization effect, the root-merger effect and their interaction; neither a positive interaction alone nor a net improvement alone establishes a useful deployment tradeoff.\n\nUse a shard-local variable matrix Z with 512 rows and its fixed slot labels. For the fixed shared compiler C, define\n\n    S(Z) = Z + b * ((C(Z) - Z) - stop_gradient(C(Z0) - Z0)).\n\nC receives Z as both its item tokens and initialization tokens, the same slot labels, and item type 1. There is no root-selection permutation inside this local map. The first actual gradient-enabled forward supplies the detached anchor and is reused for the first update, making the initial S exactly equal to the same raw-row-derived Z0 as the ordinary leaf. Only final S and labels are retained; Z, the anchor and optimizer state are discarded. The map changes gradients and effective function class, and incurs additional computation. Matching slot count and 100 steps does not match training compute.\n\nBoth leaf recipes use the same fixed calibration, own-shard OOF teacher, exact initial row/label choices, minibatch and prefix RNG, 100 Adam steps, learning-rate schedule and gradient clipping. Shared compiler/backbone weights remain frozen. Apply the full 512-slot map before slicing the sampled prefix. Charge the final gradient-enabled map materialization to compilation. A beta-zero numerical control must reproduce the ordinary implementation on the deterministic CPU fixture; bitwise GPU training replay is not assumed.\n\n## Frozen parameters and bounded cohort\n\nUse the primary synthetic-selected checkpoint/blend when its step and blend are positive. Otherwise, choose the best strictly positive-step, nonzero-blend candidate from the already completed synthetic validation ledger, without examining real-task variant results, and label it a nonidentity diagnostic rather than the primary selected method. For this variant, the local-map blend equals that frozen root blend by a declared transfer rule; it is not claimed to be separately validated as a leaf parameterization.\n\nInitial real-task scope is all eight existing development tasks, seed 41, both IID/class-sorted orders, fourth arrival and removal of batch-0. Recompile fresh ordinary and mapped leaves under the paired inputs; do not compare a fresh mapped fit against an unrelated historical ordinary fit. Each pair of learned/stratified roots must use exactly the same saved leaf tensors. Use a separate directory and immutable source/checkpoint/input manifests.\n\nEvaluate these four K=512 cells:\n\n| Cell | Leaf | Root |\n|---|---|---|\n| A00 | Ordinary | Current stratified selection |\n| A01 | Ordinary | Frozen learned merger |\n| A10 | Anchored map | Current stratified selection |\n| A11 | Anchored map | Frozen learned merger |\n\nFresh joint512 and selected512 references accompany the primary comparison. Complete leaf concatenations remain unequal-budget diagnostics. Report raw-query serving, both complete leaf-compilation costs, rebuild/removal times, logical task/shared state, resident-merger-inclusive state and exact structural export checks. Increased compilation cost or absence of a useful final-quality improvement remains a negative result.\n\n## Analysis and stopping rule\n\nFor each order/state report merger gains A01-A00 and A11-A10, local leaf effects A10-A00 and A11-A01, interaction A11-A10-A01+A00, and net A11-A00. Bootstrap the eight dataset clusters (10,000 percentile draws, seed 2027); there is only one optimization seed in this initial diagnostic, explicitly limiting repeatability evidence. These are development comparisons.\n\nAdvance the variant only if fourth-arrival class-sorted net gain is at least one AUC point with a positive lower interval endpoint, the class-sorted fourth-arrival mean compatibility interaction is positive, both IID net-effect lower bounds exceed -1 point, class-sorted post-removal mean net gain is nonnegative, removal/export checks pass, and median complete root work remains at most 10% of fresh joint compilation. If it meets this screen, extend the same locked recipe to seeds 42 and 43 before any natural-group confirmation; do not tune the method from that confirmation. If it fails, retain the negative result and stop this method search, using the evidence to support an empirical account of teacher guidance and composition limits.\n\nStructural removal remains conditional on fixed calibration, global class vocabulary and synthetic-trained shared weights. Every target-task leaf/anchor/teacher sees only its own shard. No previous root or cross-shard target-data adaptation enters reconstruction.\n",
+  "timing_repeats": 5,
+  "timing_scope": "isolated GPU; warm raw-query batch1/batch1000, complete root rebuild/removal, local encoding+teacher+optimization for each fresh recipe; both fits include on-device input/gradient audit reductions; hashes/audit CPU reads excluded",
+  "compile_cost_scope": "Four-leaf historical compilation total per recipe repeated on both state rows; removal never recompiles survivor leaves. Shared compiler weights required for mapped compilation even with selection root.",
+  "statistical_scope": "Previously inspected development tasks; seed41 initial screen or a separate unchanged seeds42/43 repeatability extension; no natural-group confirmation.",
+  "screening": {
+    "classsorted_arrival_net_min_gain_points": 1.0,
+    "classsorted_arrival_net_ci_lower_above": 0.0,
+    "classsorted_arrival_interaction_mean_above": 0.0,
+    "iid_net_ci_lower_margin_points": -1.0,
+    "classsorted_removal_net_min_gain_points": 0.0,
+    "median_root_work_to_joint_compile_max_ratio": 0.1,
+    "nonzero_blend_required": true,
+    "positive_training_step_required": true
+  },
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "protocol_id": "6d06cf1977479278"
+}

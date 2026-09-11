@@ -1,0 +1,66 @@
+{
+  "corrected_primary_initialization": "fresh; no historical warmstart",
+  "historical_source_path": "generate_oracle_slots -> train_slot_compiler.Episode -> synthetic generator; generate_merge_cache -> train_merge_operator",
+  "historical_metadata": {
+    "command_args": {
+      "accumulate": "2",
+      "checkpoint": "results/merge_operator_v2.pt",
+      "classsplit_probability": "0.3",
+      "deep_trees": "True",
+      "history": "results/merge_operator_v2_history.csv",
+      "kl_weight": "1.0",
+      "layers": "3",
+      "learning_rate": "0.0003",
+      "merge_dir": "./results/merge_cache",
+      "metadata": "results/merge_operator_v2_metadata.json",
+      "oracle_dir": "./results/oracle_cache",
+      "overwrite": "True",
+      "seed": "2027",
+      "smoke": "False",
+      "steps": "8000",
+      "tree_probability": "0.3",
+      "validate_every": "500",
+      "validation_episodes": "50",
+      "warmup_steps": "300",
+      "weight_decay": "0.0001"
+    },
+    "created_at_utc": "2026-08-24T04:00:48Z",
+    "gpu": "NVIDIA GB10",
+    "result": {
+      "best_score": 0.9514078333221065,
+      "best_step": 7500,
+      "parameters": 9475584,
+      "predictor": "frozen released TabDPT 1.2",
+      "selection": "mean merged NLL over s2/classsplit/s4-tree",
+      "steps": 8000,
+      "training_seconds": 828.6189060369506
+    }
+  },
+  "source_sha256": {
+    "train_merge_operator.py": "29155520f11a6fdac3c2fc2d99bf710fbd6d5052a73a41d4293cb0f2826b5b07",
+    "generate_merge_cache.py": "b099d241c971ea973afee698b37d4a09f707ea50c1ec7580a4fa6102c30ce00b",
+    "generate_oracle_slots.py": "730c50a11ea784bc1b2599b6fd4a34d7eca9020cba3d4499293fcbaed8df9271",
+    "train_slot_compiler.py": "014f99d24a23c6187389ac922dbfd9bc8c9010782766842553ec4406a7f22a2b",
+    "train_exit_adapter_distillation.py": "2beee03418c22acd2367398f68ffab642f8d10ddc85c00d33ecc34b415bb901e",
+    "slot_compiler.py": "53d22fbdce0f8510ab184815d5ea604959e194ad6682a87c2f3af4a9224a6949"
+  },
+  "artifact_sha256": {
+    "results/merge_operator_v2.pt": "17a547df1ac66852aa8cdb2d9a8d0695d6e1b3ad803a9305c8b373e9f5ea912e",
+    "results/merge_operator_v2_metadata.json": "2d4d6a2d484ecd8cce4d232c43da405c70989ce2e926ed054dc074554b900785",
+    "results/merge_operator_v2_history.csv": "24228cfd13c5e91b1e1b767c0103a80c88e5a2ac954d367abb8c374d7a23f224",
+    "results/merge_cache/meta.json": "91d03812e35cc369698e2245d0bca17c34118388e6b7ab9023617d5c65c0cb89",
+    "results/oracle_cache/meta.json": "1cce1998e9c9c139e78b0dda129392bdf320482471352555dff726c3f6280547"
+  },
+  "verified_source_claims": [
+    "synthetic classification/blobs/moons episodes; no benchmark target-data loader in the cache-generation path",
+    "first600 cached episodes, last50 validation episodes,8000 shared-merger steps; metadata selects7500",
+    "50-step CE-only independent warm leaves, variableK, globally fitted pool statistics",
+    "pairwise/deep-tree merger training differs from corrected direct all-leaf root reduction"
+  ],
+  "provenance_limits": [
+    "Original manifests do not bind source/cache hashes; current hashes identify preserved artifacts, not historical execution attestation.",
+    "Historical leaf seeds add hash(name)%1000 without recording PYTHONHASHSEED.",
+    "Old full-pool preprocessing is incompatible with fixed nondeletable calibration."
+  ],
+  "permitted_use": "Frozen, separately labeled exploratory reference; no corrected-fit or generic novelty claim."
+}

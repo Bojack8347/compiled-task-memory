@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "auditor_source_sha256": "40ff99e3b844ac8058e09781415838505ee9cafa417b19a958d35dc358d7ffa8",
+  "protocol_sha256": "9dc8c112e839bb622ca89818a84339ea92e1fee71b6a8ec8ce045e1fbba1cb00",
+  "n_conditions": 48,
+  "raw_query_calls": 960,
+  "removal_calls": 480,
+  "parity_checks": 96,
+  "removal_reconstruction_checks": 96,
+  "max_probe_error": 0.0,
+  "max_removal_reconstruction_error": 0.0,
+  "original_quality_csv_unchanged": true,
+  "all_96_artifact_hashes_and_serialized_sizes_match": true,
+  "all_retained_arrays_unique_compact_storage": true,
+  "paired_raw_frame_hashes_match": true,
+  "source_and_snapshot_hashes_match": true,
+  "rows": [
+    {
+      "order": "iid",
+      "arm": "merged_root_512",
+      "mean_auc": 0.7986433710936276,
+      "median_total_task_state_bytes": 5261207.0,
+      "median_serialized_artifact_bytes": 5269659.5,
+      "median_delete_seconds": 0.0017907279543578625,
+      "median_batch1_seconds": 0.015037219505757093,
+      "median_batch1000_seconds": 0.022125074872747064
+    },
+    {
+      "order": "iid",
+      "arm": "concatenated_leaves_2048",
+      "mean_auc": 0.8109682774130584,
+      "median_total_task_state_bytes": 4210583.0,
+      "median_serialized_artifact_bytes": 4211761.0,
+      "median_delete_seconds": 2.5807996280491352e-05,
+      "median_batch1_seconds": 0.03239735646639019,
+      "median_batch1000_seconds": 0.043249554466456175
+    },
+    {
+      "order": "classsorted",
+      "arm": "merged_root_512",
+      "mean_auc": 0.7740722011990849,
+      "median_total_task_state_bytes": 5261207.0,
+      "median_serialized_artifact_bytes": 5269661.0,
+      "median_delete_seconds": 0.001792079652659595,
+      "median_batch1_seconds": 0.014626821037381887,
+      "median_batch1000_seconds": 0.022053730906918645
+    },
+    {
+      "order": "classsorted",
+      "arm": "concatenated_leaves_2048",
+      "mean_auc": 0.7922721813280076,
+      "median_total_task_state_bytes": 4210583.0,
+      "median_serialized_artifact_bytes": 4211761.0,
+      "median_delete_seconds": 2.5712070055305958e-05,
+      "median_batch1_seconds": 0.032276340993121266,
+      "median_batch1000_seconds": 0.0431854190537706
+    }
+  ]
+}

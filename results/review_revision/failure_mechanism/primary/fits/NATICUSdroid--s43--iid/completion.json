@@ -1,0 +1,50 @@
+{
+  "immutable_smoke": null,
+  "condition_key": "NATICUSdroid--s43--iid",
+  "dataset": "NATICUSdroid",
+  "order": "iid",
+  "seed": 43,
+  "fixture": {
+    "file": "results/review_revision/failure_mechanism/prepared/NATICUSdroid--s43--iid.npz",
+    "sha256": "b430b1385d041bb4a8bee03f16d533f238181db4ef7300945186ecd9f02aae72",
+    "metadata_sha256": "bbf83b7d3cb90134c9b6ac52100b7444db3bee9d16b9760311b43ced0b4b9a0c"
+  },
+  "teacher": {
+    "mean_correct_probability": 0.8766178488731384,
+    "entropy": 0.2066386193037033,
+    "mean_mixed_target_correct_probability": 0.938308835029602,
+    "shard_n_classes_present": 2,
+    "local_panel_n_classes_present": 2,
+    "shard_class_counts": [
+      406,
+      715
+    ],
+    "local_initialization_overlap": 241,
+    "sample_sha256": "b27f2c9f327e55f669b8ffbf6a03103d3df2ae157ed7445ca7f0a4ff75317948",
+    "sampled_prefix_sha256": "82a7ca900876273c04ebaa51b1a23c1ac29a5efdbd0c758709af5f0d33d34f09"
+  },
+  "initial_prediction_max_error": 0.0,
+  "arms": [
+    "kl_nested",
+    "ce2_nested",
+    "kl_fixed512",
+    "ce2_fixed512",
+    "kl_nested_lr003",
+    "kl_nested_replay"
+  ],
+  "files": {
+    "kl_nested_replay.npz": "acd56cebff16ba53a13e63578f98c73f8b19de3289761f78fd0c2eece25a46e5",
+    "kl_nested.npz": "2e32c8c8c01cb10b89d1416477ed4d3da3fc426e1d11916bb7992c94995ef91b",
+    "kl_nested.json": "bc0d29d1e6479e8bb6494995c2f6b33e8cc2c00591eb7b0fa5937e4e98c29560",
+    "kl_nested_lr003.npz": "75a7f5dfdf07436a71569e15ee2f37d616abf3b826deec0a3c0368ee9ef0ac7b",
+    "ce2_fixed512.npz": "7fc376a4943fbf9a7efa1eb8db5351c2a7f242df2259b894a612c4178807d661",
+    "kl_nested_lr003.json": "c06741b981faf980023d1b8ef47e825dbb3201c60af1e355453b99eefa2e512a",
+    "kl_fixed512.json": "00133ecce73c200460df85eaff6876383afce4fe0172f65f628e9de4d1054dee",
+    "kl_fixed512.npz": "c0f0f599d70a6300b4cfbd0a69424144bc90eb9a1e157ff3ee24ae6a7ce862c2",
+    "ce2_nested.json": "f55fa761b802a557da879980c7efb5cddfac9e07a7ee005b108d9524c5567671",
+    "kl_nested_replay.json": "d6c694c8047e65e053517c5bfd942163e538ab77934155c207539bd3090bc11e",
+    "inputs.npz": "4cf0931f673fa047cfdc2bfc9d4b1345a439d85ffa8e1e547a52513f1806a939",
+    "ce2_nested.npz": "5067dfc2f2a65cd576dfcf2a9061fef2a5e66d0798442a731f2d7ee5fcdf2d62",
+    "ce2_fixed512.json": "95ce029623f8dca14af13984de1b7778c9a6243578ae0787d3a535fe1ddb319e"
+  }
+}

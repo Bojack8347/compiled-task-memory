@@ -1,0 +1,8 @@
+Figure~\ref{fig:quality-performance} shows task-level gains and losses; Table~\ref{tab:clean} gives absolute means. The teacher gain persists on TabDPT ($+2.24$ points over CE, $[+1.58,+2.96]$) and TabICLv2 ($+2.54$, $[+1.70,+3.49]$), with 33/35 dataset wins for each model. Relative to selected rows, the gains are $+2.32$ ($[+1.29,+3.73]$) and $+2.21$ ($[+1.03,+3.73]$). CE alone has no detected mean advantage at this budget and schedule: $+0.08$ ($[-1.33,+1.65]$) on TabDPT and $-0.33$ ($[-2.01,+1.46]$) on TabICLv2. The results therefore identify supervision, not optimization alone, as a consequential design choice (Appendix~\ref{app:quality}).
+
+
+
+Compression retains a measurable cost: TabDPT CE+KL trails its full context by $1.37$ points ($[-2.54,-0.58]$) and TabICLv2 by $1.14$ ($[-1.67,-0.59]$). Against tuned XGBoost at 0.8485 mean AUC the differences are $-0.99$ ($[-2.11,-0.15]$) and $-0.38$ ($[-0.92,+0.15]$). Default/tuned CatBoost reach 0.8467/0.8458 (Appendix~\ref{app:quality}). These are fixed, limited tree searches, and intervals spanning zero do not establish equivalence.
+
+The mean hides failures: TabDPT CE+KL trails full context by 17.81 points on Amazon employee access and 5.03 on jm1, TabICLv2 by 6.02 on jm1 and 4.85 on Amazon. KL itself hurts maternal health risk on both models and is seed-sensitive on hiva agnostic with TabICLv2.
+

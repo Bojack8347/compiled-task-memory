@@ -1,0 +1,1506 @@
+{
+  "scope": "Fixed target-range support study on eight benchmark-seen regression tasks; classification results are not pooled.",
+  "primary_audit_completion_sha256": "ba1f4b3a50abcf1d4272c51edbc0c5451a81c35fef47633bbdccc9aa180889ab",
+  "analysis_source_sha256": "89a66734eb51867f02218845b89d0f3a9192da0a681064896ed9967ecd95c303",
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 2027,
+    "unit": "dataset after averaging three paired seeds",
+    "interval": "unadjusted percentile 95%"
+  },
+  "cohorts": {
+    "all_eight": {
+      "datasets": [
+        "Food_Delivery_Time",
+        "QSAR-TID-11",
+        "diamonds",
+        "houses",
+        "miami_housing",
+        "physiochemical_protein",
+        "superconductivity",
+        "wine_quality"
+      ],
+      "n_tasks": 8,
+      "effects": {
+        "r2": {
+          "original_optimization": {
+            "mean": -0.09963917640898765,
+            "ci95": [
+              -0.15469648248259554,
+              -0.04931916959228482
+            ],
+            "median": -0.08500388223255992,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 0,
+            "improved_seed_conditions": 2,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.11252427784889499,
+              -0.08188820223949131
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.061316270693643204,
+              "QSAR-TID-11": -0.11720480311319403,
+              "diamonds": -0.223895995595462,
+              "houses": -0.02691374990164615,
+              "miami_housing": -0.10869149377147662,
+              "physiochemical_protein": -0.03864899351590082,
+              "superconductivity": -0.009443466329636182,
+              "wine_quality": -0.2109986383509422
+            }
+          },
+          "enrich01_optimization": {
+            "mean": 0.1595602867031145,
+            "ci95": [
+              -0.0172953825756009,
+              0.3603112347155488
+            ],
+            "median": 0.026441554817019007,
+            "positive_tasks": 5,
+            "zero_tasks": 0,
+            "negative_tasks": 3,
+            "improved_tasks": 5,
+            "improved_seed_conditions": 14,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              0.09124100480820878,
+              0.20156608010265503
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.0015579108526398617,
+              "QSAR-TID-11": -0.02520963671080338,
+              "diamonds": -0.13448026709366914,
+              "houses": 0.5039604756199916,
+              "miami_housing": 0.33981074378294207,
+              "physiochemical_protein": 0.05132519878139815,
+              "superconductivity": 0.6377952599674546,
+              "wine_quality": -0.09827739157503775
+            }
+          },
+          "enrich05_optimization": {
+            "mean": 0.6252061557661046,
+            "ci95": [
+              0.3587096339678488,
+              0.9069638183618848
+            ],
+            "median": 0.5553471923232036,
+            "positive_tasks": 7,
+            "zero_tasks": 0,
+            "negative_tasks": 1,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              0.5266181823171283,
+              0.725216055072049
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.4369255937960092,
+              "QSAR-TID-11": 0.4773220510378384,
+              "diamonds": -0.07486313937550619,
+              "houses": 1.1415876022408427,
+              "miami_housing": 0.5946607838743064,
+              "physiochemical_protein": 0.5712601949733439,
+              "superconductivity": 1.3153219699089391,
+              "wine_quality": 0.5394341896730634
+            }
+          },
+          "strong_optimization": {
+            "mean": -0.056073845345478435,
+            "ci95": [
+              -0.1417752991256418,
+              0.018712303649097095
+            ],
+            "median": -0.010015650092709124,
+            "positive_tasks": 4,
+            "zero_tasks": 0,
+            "negative_tasks": 4,
+            "improved_tasks": 4,
+            "improved_seed_conditions": 12,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.07281095361214678,
+              -0.027189678002742024
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.03896537758491999,
+              "QSAR-TID-11": -0.2582630167446333,
+              "diamonds": 0.06108591252119996,
+              "houses": 0.04696607380739992,
+              "miami_housing": 0.01893407739950174,
+              "physiochemical_protein": -0.07321276669256234,
+              "superconductivity": 0.02201411760619602,
+              "wine_quality": -0.22714978307600953
+            }
+          },
+          "support01": {
+            "mean": 0.2591994631121021,
+            "ci95": [
+              0.12455614074900874,
+              0.42516438140520807
+            ],
+            "median": 0.10235820658914754,
+            "positive_tasks": 8,
+            "zero_tasks": 0,
+            "negative_tasks": 0,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 23,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              0.20376528265710375,
+              0.2872459319072191
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.06287418154628306,
+              "QSAR-TID-11": 0.09199516640239065,
+              "diamonds": 0.08941572850179284,
+              "houses": 0.5308742255216378,
+              "miami_housing": 0.4485022375544187,
+              "physiochemical_protein": 0.08997419229729897,
+              "superconductivity": 0.6472387262970908,
+              "wine_quality": 0.11272124677590445
+            }
+          },
+          "support05": {
+            "mean": 0.7248453321750923,
+            "ci95": [
+              0.4897600201274622,
+              0.9732045593537586
+            ],
+            "median": 0.6566307330675138,
+            "positive_tasks": 8,
+            "zero_tasks": 0,
+            "negative_tasks": 0,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 24,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              0.6391424601660233,
+              0.8071042573115405
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.4982418644896524,
+              "QSAR-TID-11": 0.5945268541510325,
+              "diamonds": 0.1490328562199558,
+              "houses": 1.168501352142489,
+              "miami_housing": 0.703352277645783,
+              "physiochemical_protein": 0.6099091884892448,
+              "superconductivity": 1.3247654362385755,
+              "wine_quality": 0.7504328280240057
+            }
+          },
+          "strong_initial_advantage": {
+            "mean": 0.8347524145729155,
+            "ci95": [
+              0.5966428189733586,
+              1.060684580836217
+            ],
+            "median": 0.8280354389351596,
+            "positive_tasks": 8,
+            "zero_tasks": 0,
+            "negative_tasks": 0,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 24,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              0.7553341148974209,
+              0.9271662233657801
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.6193921063223953,
+              "QSAR-TID-11": 0.7353834888026567,
+              "diamonds": 0.1878557530228628,
+              "houses": 1.151453665562326,
+              "miami_housing": 0.753979052904866,
+              "physiochemical_protein": 0.937182912701386,
+              "superconductivity": 1.3906805123013781,
+              "wine_quality": 0.9020918249654534
+            }
+          },
+          "strong_final_difference": {
+            "mean": 0.15347241346133247,
+            "ci95": [
+              0.08381056666120391,
+              0.22735057537436681
+            ],
+            "median": 0.1395044935789233,
+            "positive_tasks": 7,
+            "zero_tasks": 0,
+            "negative_tasks": 1,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 22,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              0.1291392146815844,
+              0.175425840952925
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.1435011349414661,
+              "QSAR-TID-11": -0.00020157897981509798,
+              "diamonds": 0.3238048049195689,
+              "houses": 0.05683213712888321,
+              "miami_housing": 0.17825234643006135,
+              "physiochemical_protein": 0.2927099510354797,
+              "superconductivity": 0.09737265999863505,
+              "wine_quality": 0.13550785221638048
+            }
+          }
+        },
+        "calibration_normalized_mae": {
+          "original_optimization": {
+            "mean": 0.039880921768598906,
+            "ci95": [
+              0.015183333236827653,
+              0.07172586505350495
+            ],
+            "median": 0.02859670431056486,
+            "positive_tasks": 7,
+            "zero_tasks": 0,
+            "negative_tasks": 1,
+            "improved_tasks": 1,
+            "improved_seed_conditions": 2,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              0.02598551046230905,
+              0.04559944923739267
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.021914574335981946,
+              "QSAR-TID-11": 0.035278834285147775,
+              "diamonds": 0.1371488009126279,
+              "houses": -0.00014877051295740054,
+              "miami_housing": 0.04303839312281014,
+              "physiochemical_protein": 0.012410413115180208,
+              "superconductivity": 0.004471137783898109,
+              "wine_quality": 0.06493399110610258
+            }
+          },
+          "enrich01_optimization": {
+            "mean": -0.05577870113524102,
+            "ci95": [
+              -0.1282007484819358,
+              0.008624694436537118
+            ],
+            "median": -0.005730331942003342,
+            "positive_tasks": 4,
+            "zero_tasks": 0,
+            "negative_tasks": 4,
+            "improved_tasks": 4,
+            "improved_seed_conditions": 13,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.07283621447731922,
+              -0.035843739617797236
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.004043933110340496,
+              "QSAR-TID-11": 0.005913596736091191,
+              "diamonds": 0.06362389225930637,
+              "houses": -0.19532343175734754,
+              "miami_housing": -0.15169023660072598,
+              "physiochemical_protein": -0.015504596994347178,
+              "superconductivity": -0.19163643511280096,
+              "wine_quality": 0.03434366927755539
+            }
+          },
+          "enrich05_optimization": {
+            "mean": -0.23221531782850258,
+            "ci95": [
+              -0.35308182634235286,
+              -0.12385713025084863
+            ],
+            "median": -0.17069202218854929,
+            "positive_tasks": 1,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 22,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.2676221615515163,
+              -0.18905735640768181
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.1370104418774447,
+              "QSAR-TID-11": -0.1702445641124741,
+              "diamonds": 0.015632588232593614,
+              "houses": -0.5343210477742478,
+              "miami_housing": -0.26267575789236425,
+              "physiochemical_protein": -0.17113948026462444,
+              "superconductivity": -0.4446384775142502,
+              "wine_quality": -0.1533253614252088
+            }
+          },
+          "strong_optimization": {
+            "mean": 0.008264908362345457,
+            "ci95": [
+              -0.02409358293462399,
+              0.04368156374214367
+            ],
+            "median": 0.0006751373414824822,
+            "positive_tasks": 4,
+            "zero_tasks": 0,
+            "negative_tasks": 4,
+            "improved_tasks": 4,
+            "improved_seed_conditions": 14,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.003315586741838336,
+              0.01718088792144174
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.009576261762536268,
+              "QSAR-TID-11": 0.08932837409163201,
+              "diamonds": -0.05414694855132854,
+              "houses": -0.04413333590003323,
+              "miami_housing": -0.022682572659446787,
+              "physiochemical_protein": 0.018150025741502485,
+              "superconductivity": -0.008225987079571303,
+              "wine_quality": 0.07825344949347275
+            }
+          },
+          "support01": {
+            "mean": -0.09565962290383993,
+            "ci95": [
+              -0.15375502244198377,
+              -0.04572443201939613
+            ],
+            "median": -0.05205761524093436,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 23,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.106772334572154,
+              -0.0813099157620029
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.017870641225641453,
+              "QSAR-TID-11": -0.029365237549056584,
+              "diamonds": -0.07352490865332152,
+              "houses": -0.19517466124439012,
+              "miami_housing": -0.19472862972353613,
+              "physiochemical_protein": -0.027915010109527388,
+              "superconductivity": -0.19610757289669908,
+              "wine_quality": -0.03059032182854719
+            }
+          },
+          "support05": {
+            "mean": -0.2720962395971015,
+            "ci95": [
+              -0.3749228376946798,
+              -0.1846697698959375
+            ],
+            "median": -0.21189137546446662,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 24,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.29360767201382537,
+              -0.23465680564507455
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.15892501621342667,
+              "QSAR-TID-11": -0.20552339839762188,
+              "diamonds": -0.12151621268003428,
+              "houses": -0.5341722772612904,
+              "miami_housing": -0.3057141510151744,
+              "physiochemical_protein": -0.18354989337980465,
+              "superconductivity": -0.44910961529814825,
+              "wine_quality": -0.21825935253131137
+            }
+          },
+          "strong_initial_advantage": {
+            "mean": -0.30677923154296305,
+            "ci95": [
+              -0.40619781842382635,
+              -0.2128360656480092
+            ],
+            "median": -0.29079159249779685,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 24,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.34039898025733056,
+              -0.2729643085520143
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.21180448297111917,
+              "QSAR-TID-11": -0.2595865368147964,
+              "diamonds": -0.07144099054239027,
+              "houses": -0.5434836924796043,
+              "miami_housing": -0.2917037946846575,
+              "physiochemical_protein": -0.29685226072038573,
+              "superconductivity": -0.48948270381981507,
+              "wine_quality": -0.28987939031093624
+            }
+          },
+          "strong_final_difference": {
+            "mean": -0.06629900535211505,
+            "ci95": [
+              -0.09454256117763309,
+              -0.04063845759816244
+            ],
+            "median": -0.055798279998822226,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 22,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.07576834917231859,
+              -0.055595930784372576
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.06521777933113819,
+              "QSAR-TID-11": -1.3598610690279678e-05,
+              "diamonds": -0.1412205273263124,
+              "houses": -0.05329598060538978,
+              "miami_housing": -0.051710609451740074,
+              "physiochemical_protein": -0.1075627547142588,
+              "superconductivity": -0.053070213385136254,
+              "wine_quality": -0.05830057939225467
+            }
+          }
+        },
+        "bin_nll": {
+          "original_optimization": {
+            "mean": 0.258193969110012,
+            "ci95": [
+              0.08263628355416677,
+              0.39610367116065065
+            ],
+            "median": 0.2857806127641994,
+            "positive_tasks": 7,
+            "zero_tasks": 0,
+            "negative_tasks": 1,
+            "improved_tasks": 1,
+            "improved_seed_conditions": 3,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              0.2257834935691924,
+              0.3331079452711742
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.18629293950398798,
+              "QSAR-TID-11": 0.20085235009082147,
+              "diamonds": 0.19759589572747563,
+              "houses": 0.47384522906939147,
+              "miami_housing": 0.4850672978957495,
+              "physiochemical_protein": 0.4173930291732155,
+              "superconductivity": -0.26620386401812307,
+              "wine_quality": 0.3707088754375774
+            }
+          },
+          "enrich01_optimization": {
+            "mean": -0.6687520510561271,
+            "ci95": [
+              -1.1394357876156769,
+              -0.31875651963939305
+            ],
+            "median": -0.45480703291793667,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 23,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.7427507527896339,
+              -0.4622493138676034
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.3123113913536078,
+              "QSAR-TID-11": -0.15076113892157986,
+              "diamonds": -0.16292537162701257,
+              "houses": -1.0882984064817434,
+              "miami_housing": -0.6118348228534064,
+              "physiochemical_protein": -0.4103476049304007,
+              "superconductivity": -2.1142712113757933,
+              "wine_quality": -0.4992664609054727
+            }
+          },
+          "enrich05_optimization": {
+            "mean": -1.6794576396705865,
+            "ci95": [
+              -2.0872037469220945,
+              -1.3361365047660578
+            ],
+            "median": -1.5432205284535883,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 24,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -1.7785799384046166,
+              -1.509369547904918
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -1.3695011341174441,
+              "QSAR-TID-11": -0.985601548532375,
+              "diamonds": -1.2166870491107302,
+              "houses": -2.0953195147514347,
+              "miami_housing": -1.5448574877381323,
+              "physiochemical_protein": -1.5415835691690445,
+              "superconductivity": -2.8700742820302647,
+              "wine_quality": -1.8120365319152674
+            }
+          },
+          "strong_optimization": {
+            "mean": -0.12006157568186773,
+            "ci95": [
+              -0.2516782721169294,
+              0.004412804785379352
+            ],
+            "median": -0.07335855859021345,
+            "positive_tasks": 2,
+            "zero_tasks": 0,
+            "negative_tasks": 6,
+            "improved_tasks": 6,
+            "improved_seed_conditions": 19,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.15779554535196233,
+              -0.07258506236860016
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.0030534644524259726,
+              "QSAR-TID-11": 0.04520535729604921,
+              "diamonds": -0.4523971688747408,
+              "houses": -0.24513855946063945,
+              "miami_housing": -0.04419580002625789,
+              "physiochemical_protein": 0.1440762120087943,
+              "superconductivity": -0.3024678647915522,
+              "wine_quality": -0.10252131715416901
+            }
+          },
+          "support01": {
+            "mean": -0.926946020166139,
+            "ci95": [
+              -1.3051034797798222,
+              -0.5938508430771166
+            ],
+            "median": -0.8488579852233331,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 24,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -1.00913638175953,
+              -0.7953572591387774
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.4986043308575958,
+              "QSAR-TID-11": -0.35161348901240136,
+              "diamonds": -0.3605212673544882,
+              "houses": -1.562143635551135,
+              "miami_housing": -1.0969021207491558,
+              "physiochemical_protein": -0.8277406341036162,
+              "superconductivity": -1.84806734735767,
+              "wine_quality": -0.8699753363430501
+            }
+          },
+          "support05": {
+            "mean": -1.9376516087805986,
+            "ci95": [
+              -2.2723956312624116,
+              -1.6072939512977025
+            ],
+            "median": -1.994450691988071,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 24,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -2.0449655673745135,
+              -1.8424774931760926
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -1.5557940736214322,
+              "QSAR-TID-11": -1.1864538986231965,
+              "diamonds": -1.414282944838206,
+              "houses": -2.5691647438208265,
+              "miami_housing": -2.029924785633882,
+              "physiochemical_protein": -1.95897659834226,
+              "superconductivity": -2.6038704180121415,
+              "wine_quality": -2.182745407352845
+            }
+          },
+          "strong_initial_advantage": {
+            "mean": -1.7258987882002692,
+            "ci95": [
+              -2.0821362361425657,
+              -1.3853839801183692
+            ],
+            "median": -1.7874723936518035,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 8,
+            "improved_tasks": 8,
+            "improved_seed_conditions": 24,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -1.8344318638103352,
+              -1.585313929196142
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -1.4871599484284719,
+              "QSAR-TID-11": -0.9661672589298078,
+              "diamonds": -1.1505283847053842,
+              "houses": -2.0195450169642775,
+              "miami_housing": -1.6808780236244203,
+              "physiochemical_protein": -1.8988521080414456,
+              "superconductivity": -2.709992801229159,
+              "wine_quality": -1.8940667636791868
+            }
+          },
+          "strong_final_difference": {
+            "mean": -0.16650272421155016,
+            "ci95": [
+              -0.2480817129287869,
+              -0.08305465605839761
+            ],
+            "median": -0.17479019879301383,
+            "positive_tasks": 1,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 24,
+            "leave_one_task_out_mean_range": [
+              -0.19952306294157393,
+              -0.13511189846042954
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.12071227876345365,
+              "QSAR-TID-11": 0.06463964689861641,
+              "diamonds": -0.3862385044693946,
+              "houses": -0.16936406167348186,
+              "miami_housing": -0.1802163359125458,
+              "physiochemical_protein": -0.21319232686360667,
+              "superconductivity": -0.14238638399044667,
+              "wine_quality": -0.18455154891808837
+            }
+          }
+        }
+      },
+      "primary_sign_tests": [
+        {
+          "contrast": "support05",
+          "positive_tasks": 8,
+          "negative_tasks": 0,
+          "zero_tasks": 0,
+          "p_one_sided_sign": 0.00390625,
+          "holm_adjusted_p": 0.0078125,
+          "passes_holm_005": true
+        },
+        {
+          "contrast": "strong_optimization",
+          "positive_tasks": 4,
+          "negative_tasks": 4,
+          "zero_tasks": 0,
+          "p_one_sided_sign": 0.63671875,
+          "holm_adjusted_p": 0.63671875,
+          "passes_holm_005": false
+        }
+      ],
+      "scores": {
+        "r2": {
+          "original": {
+            "0": -0.5602544848181206,
+            "25": -0.6430142199119817,
+            "100": -0.6598936612271082
+          },
+          "enrich01_sameinit": {
+            "0": -0.5602544848181206,
+            "25": -0.5370853520185861,
+            "100": -0.4006941981150062
+          },
+          "enrich05_sameinit": {
+            "0": -0.5602544848181206,
+            "25": -0.12278848519652258,
+            "100": 0.06495167094798401
+          },
+          "enrich05_quantileinit": {
+            "0": 0.2744979297547949,
+            "25": 0.1789781950502497,
+            "100": 0.21842408440931652
+          }
+        },
+        "calibration_normalized_mae": {
+          "original": {
+            "0": 0.8756850017117306,
+            "25": 0.9101165750805037,
+            "100": 0.9155659234803295
+          },
+          "enrich01_sameinit": {
+            "0": 0.8756850017117306,
+            "25": 0.8719142746005784,
+            "100": 0.8199063005764895
+          },
+          "enrich05_sameinit": {
+            "0": 0.8756850017117306,
+            "25": 0.7262904344158829,
+            "100": 0.6434696838832279
+          },
+          "enrich05_quantileinit": {
+            "0": 0.5689057701687674,
+            "25": 0.6026606644754298,
+            "100": 0.5771706785311128
+          }
+        }
+      }
+    },
+    "without_wine_quality": {
+      "datasets": [
+        "Food_Delivery_Time",
+        "QSAR-TID-11",
+        "diamonds",
+        "houses",
+        "miami_housing",
+        "physiochemical_protein",
+        "superconductivity"
+      ],
+      "n_tasks": 7,
+      "effects": {
+        "r2": {
+          "original_optimization": {
+            "mean": -0.08373068184585129,
+            "ci95": [
+              -0.13759665124676548,
+              -0.03841758333585307
+            ],
+            "median": -0.061316270693643204,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 0,
+            "improved_seed_conditions": 2,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.09611188443188713,
+              -0.06036979622091617
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.061316270693643204,
+              "QSAR-TID-11": -0.11720480311319403,
+              "diamonds": -0.223895995595462,
+              "houses": -0.02691374990164615,
+              "miami_housing": -0.10869149377147662,
+              "physiochemical_protein": -0.03864899351590082,
+              "superconductivity": -0.009443466329636182
+            }
+          },
+          "enrich01_optimization": {
+            "mean": 0.19639424074285053,
+            "ci95": [
+              0.004284014707497928,
+              0.39625337002756045
+            ],
+            "median": 0.05132519878139815,
+            "positive_tasks": 5,
+            "zero_tasks": 0,
+            "negative_tasks": 2,
+            "improved_tasks": 5,
+            "improved_seed_conditions": 14,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              0.12282740420541653,
+              0.2515399920489371
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.0015579108526398617,
+              "QSAR-TID-11": -0.02520963671080338,
+              "diamonds": -0.13448026709366914,
+              "houses": 0.5039604756199916,
+              "miami_housing": 0.33981074378294207,
+              "physiochemical_protein": 0.05132519878139815,
+              "superconductivity": 0.6377952599674546
+            }
+          },
+          "enrich05_optimization": {
+            "mean": 0.6374592937793963,
+            "ci95": [
+              0.33485247854650463,
+              0.9448108578846018
+            ],
+            "median": 0.5712601949733439,
+            "positive_tasks": 6,
+            "zero_tasks": 0,
+            "negative_tasks": 1,
+            "improved_tasks": 6,
+            "improved_seed_conditions": 18,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              0.5244821810911392,
+              0.7561796993052133
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.4369255937960092,
+              "QSAR-TID-11": 0.4773220510378384,
+              "diamonds": -0.07486313937550619,
+              "houses": 1.1415876022408427,
+              "miami_housing": 0.5946607838743064,
+              "physiochemical_protein": 0.5712601949733439,
+              "superconductivity": 1.3153219699089391
+            }
+          },
+          "strong_optimization": {
+            "mean": -0.031634425669688285,
+            "ci95": [
+              -0.11685528615682662,
+              0.03159526146923883
+            ],
+            "median": 0.01893407739950174,
+            "positive_tasks": 4,
+            "zero_tasks": 0,
+            "negative_tasks": 3,
+            "improved_tasks": 4,
+            "improved_seed_conditions": 12,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.04708781536816966,
+              0.006137006176135888
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.03896537758491999,
+              "QSAR-TID-11": -0.2582630167446333,
+              "diamonds": 0.06108591252119996,
+              "houses": 0.04696607380739992,
+              "miami_housing": 0.01893407739950174,
+              "physiochemical_protein": -0.07321276669256234,
+              "superconductivity": 0.02201411760619602
+            }
+          },
+          "support01": {
+            "mean": 0.2801249225887018,
+            "ci95": [
+              0.1334977589981128,
+              0.45193898878175714
+            ],
+            "median": 0.09199516640239065,
+            "positive_tasks": 7,
+            "zero_tasks": 0,
+            "negative_tasks": 0,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              0.2189392886373037,
+              0.31633337942910494
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.06287418154628306,
+              "QSAR-TID-11": 0.09199516640239065,
+              "diamonds": 0.08941572850179284,
+              "houses": 0.5308742255216378,
+              "miami_housing": 0.4485022375544187,
+              "physiochemical_protein": 0.08997419229729897,
+              "superconductivity": 0.6472387262970908
+            }
+          },
+          "support05": {
+            "mean": 0.7211899756252477,
+            "ci95": [
+              0.4580872148475277,
+              0.9912740938778118
+            ],
+            "median": 0.6099091884892448,
+            "positive_tasks": 7,
+            "zero_tasks": 0,
+            "negative_tasks": 0,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              0.6205940655230263,
+              0.8165494955261297
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.4982418644896524,
+              "QSAR-TID-11": 0.5945268541510325,
+              "diamonds": 0.1490328562199558,
+              "houses": 1.168501352142489,
+              "miami_housing": 0.703352277645783,
+              "physiochemical_protein": 0.6099091884892448,
+              "superconductivity": 1.3247654362385755
+            }
+          },
+          "strong_initial_advantage": {
+            "mean": 0.825132498802553,
+            "ci95": [
+              0.5589927566110786,
+              1.0791950668738053
+            ],
+            "median": 0.753979052904866,
+            "positive_tasks": 7,
+            "zero_tasks": 0,
+            "negative_tasks": 0,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              0.7308744965527488,
+              0.9313452897658347
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.6193921063223953,
+              "QSAR-TID-11": 0.7353834888026567,
+              "diamonds": 0.1878557530228628,
+              "houses": 1.151453665562326,
+              "miami_housing": 0.753979052904866,
+              "physiochemical_protein": 0.937182912701386,
+              "superconductivity": 1.3906805123013781
+            }
+          },
+          "strong_final_difference": {
+            "mean": 0.15603877935346847,
+            "ci95": [
+              0.07525704365645992,
+              0.23831963420366392
+            ],
+            "median": 0.1435011349414661,
+            "positive_tasks": 6,
+            "zero_tasks": 0,
+            "negative_tasks": 1,
+            "improved_tasks": 6,
+            "improved_seed_conditions": 19,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              0.1280777750924517,
+              0.18207883907568237
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.1435011349414661,
+              "QSAR-TID-11": -0.00020157897981509798,
+              "diamonds": 0.3238048049195689,
+              "houses": 0.05683213712888321,
+              "miami_housing": 0.17825234643006135,
+              "physiochemical_protein": 0.2927099510354797,
+              "superconductivity": 0.09737265999863505
+            }
+          }
+        },
+        "calibration_normalized_mae": {
+          "original_optimization": {
+            "mean": 0.03630191186324124,
+            "ci95": [
+              0.010966597545543702,
+              0.07240914566939671
+            ],
+            "median": 0.021914574335981946,
+            "positive_tasks": 6,
+            "zero_tasks": 0,
+            "negative_tasks": 1,
+            "improved_tasks": 1,
+            "improved_seed_conditions": 2,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              0.0194940970216768,
+              0.04237702559260769
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.021914574335981946,
+              "QSAR-TID-11": 0.035278834285147775,
+              "diamonds": 0.1371488009126279,
+              "houses": -0.00014877051295740054,
+              "miami_housing": 0.04303839312281014,
+              "physiochemical_protein": 0.012410413115180208,
+              "superconductivity": 0.004471137783898109
+            }
+          },
+          "enrich01_optimization": {
+            "mean": -0.06865332547992622,
+            "ci95": [
+              -0.13910430231005252,
+              0.0019212894833374355
+            ],
+            "median": -0.015504596994347178,
+            "positive_tasks": 3,
+            "zero_tasks": 0,
+            "negative_tasks": 4,
+            "improved_tasks": 4,
+            "improved_seed_conditions": 13,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.090699528436465,
+              -0.047541641100356004
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.004043933110340496,
+              "QSAR-TID-11": 0.005913596736091191,
+              "diamonds": 0.06362389225930637,
+              "houses": -0.19532343175734754,
+              "miami_housing": -0.15169023660072598,
+              "physiochemical_protein": -0.015504596994347178,
+              "superconductivity": -0.19163643511280096
+            }
+          },
+          "enrich05_optimization": {
+            "mean": -0.2434853116004017,
+            "ci95": [
+              -0.3740610429816324,
+              -0.12084579905814495
+            ],
+            "median": -0.17113948026462444,
+            "positive_tasks": 1,
+            "zero_tasks": 0,
+            "negative_tasks": 6,
+            "improved_tasks": 6,
+            "improved_seed_conditions": 19,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.28667162823923426,
+              -0.19501268890476067
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.1370104418774447,
+              "QSAR-TID-11": -0.1702445641124741,
+              "diamonds": 0.015632588232593614,
+              "houses": -0.5343210477742478,
+              "miami_housing": -0.26267575789236425,
+              "physiochemical_protein": -0.17113948026462444,
+              "superconductivity": -0.4446384775142502
+            }
+          },
+          "strong_optimization": {
+            "mean": -0.0017334546563870133,
+            "ci95": [
+              -0.031333245078790636,
+              0.03406097674554898
+            ],
+            "median": -0.008225987079571303,
+            "positive_tasks": 3,
+            "zero_tasks": 0,
+            "negative_tasks": 4,
+            "improved_tasks": 4,
+            "improved_seed_conditions": 14,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.016910426114390184,
+              0.007002127659436574
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.009576261762536268,
+              "QSAR-TID-11": 0.08932837409163201,
+              "diamonds": -0.05414694855132854,
+              "houses": -0.04413333590003323,
+              "miami_housing": -0.022682572659446787,
+              "physiochemical_protein": 0.018150025741502485,
+              "superconductivity": -0.008225987079571303
+            }
+          },
+          "support01": {
+            "mean": -0.10495523734316747,
+            "ci95": [
+              -0.16088696265956792,
+              -0.04927987474651725
+            ],
+            "median": -0.07352490865332152,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.11946933669608849,
+              -0.08976318141757887
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.017870641225641453,
+              "QSAR-TID-11": -0.029365237549056584,
+              "diamonds": -0.07352490865332152,
+              "houses": -0.19517466124439012,
+              "miami_housing": -0.19472862972353613,
+              "physiochemical_protein": -0.027915010109527388,
+              "superconductivity": -0.19610757289669908
+            }
+          },
+          "support05": {
+            "mean": -0.2797872234636429,
+            "ci95": [
+              -0.38933360873240663,
+              -0.18057784664888896
+            ],
+            "median": -0.20552339839762188,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.306165725260911,
+              -0.23738971449736831
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.15892501621342667,
+              "QSAR-TID-11": -0.20552339839762188,
+              "diamonds": -0.12151621268003428,
+              "houses": -0.5341722772612904,
+              "miami_housing": -0.3057141510151744,
+              "physiochemical_protein": -0.18354989337980465,
+              "superconductivity": -0.44910961529814825
+            }
+          },
+          "strong_initial_advantage": {
+            "mean": -0.3091934945761098,
+            "ci95": [
+              -0.41718490280497,
+              -0.20282600075465526
+            ],
+            "median": -0.2917037946846575,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.34881891191506303,
+              -0.27014512825886067
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.21180448297111917,
+              "QSAR-TID-11": -0.2595865368147964,
+              "diamonds": -0.07144099054239027,
+              "houses": -0.5434836924796043,
+              "miami_housing": -0.2917037946846575,
+              "physiochemical_protein": -0.29685226072038573,
+              "superconductivity": -0.48948270381981507
+            }
+          },
+          "strong_final_difference": {
+            "mean": -0.06744163763209511,
+            "ci95": [
+              -0.0986980730413017,
+              -0.03772785469070657
+            ],
+            "median": -0.05329598060538978,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 19,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.07867964413566257,
+              -0.05514515601639222
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.06521777933113819,
+              "QSAR-TID-11": -1.3598610690279678e-05,
+              "diamonds": -0.1412205273263124,
+              "houses": -0.05329598060538978,
+              "miami_housing": -0.051710609451740074,
+              "physiochemical_protein": -0.1075627547142588,
+              "superconductivity": -0.053070213385136254
+            }
+          }
+        },
+        "bin_nll": {
+          "original_optimization": {
+            "mean": 0.24212041106321694,
+            "ci95": [
+              0.04082232882149983,
+              0.3986165209992306
+            ],
+            "median": 0.20085235009082147,
+            "positive_tasks": 6,
+            "zero_tasks": 0,
+            "negative_tasks": 1,
+            "improved_tasks": 1,
+            "improved_seed_conditions": 3,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              0.20162926325779484,
+              0.3268411235767736
+            ],
+            "by_task": {
+              "Food_Delivery_Time": 0.18629293950398798,
+              "QSAR-TID-11": 0.20085235009082147,
+              "diamonds": 0.19759589572747563,
+              "houses": 0.47384522906939147,
+              "miami_housing": 0.4850672978957495,
+              "physiochemical_protein": 0.4173930291732155,
+              "superconductivity": -0.26620386401812307
+            }
+          },
+          "enrich01_optimization": {
+            "mean": -0.6929642782205063,
+            "ci95": [
+              -1.2094403468923913,
+              -0.2837395029777571
+            ],
+            "median": -0.4103476049304007,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 20,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.7833314681036607,
+              -0.45607978936129184
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.3123113913536078,
+              "QSAR-TID-11": -0.15076113892157986,
+              "diamonds": -0.16292537162701257,
+              "houses": -1.0882984064817434,
+              "miami_housing": -0.6118348228534064,
+              "physiochemical_protein": -0.4103476049304007,
+              "superconductivity": -2.1142712113757933
+            }
+          },
+          "enrich05_optimization": {
+            "mean": -1.6605177979213466,
+            "ci95": [
+              -2.1118766827246267,
+              -1.2761324427640817
+            ],
+            "median": -1.5415835691690445,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -1.7730038394861751,
+              -1.45892505056986
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -1.3695011341174441,
+              "QSAR-TID-11": -0.985601548532375,
+              "diamonds": -1.2166870491107302,
+              "houses": -2.0953195147514347,
+              "miami_housing": -1.5448574877381323,
+              "physiochemical_protein": -1.5415835691690445,
+              "superconductivity": -2.8700742820302647
+            }
+          },
+          "strong_optimization": {
+            "mean": -0.1225673269001104,
+            "ci95": [
+              -0.27158608654913896,
+              0.018188235749170806
+            ],
+            "median": -0.04419580002625789,
+            "positive_tasks": 2,
+            "zero_tasks": 0,
+            "negative_tasks": 5,
+            "improved_tasks": 5,
+            "improved_seed_conditions": 16,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.16700791671826118,
+              -0.06759568657100533
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.0030534644524259726,
+              "QSAR-TID-11": 0.04520535729604921,
+              "diamonds": -0.4523971688747408,
+              "houses": -0.24513855946063945,
+              "miami_housing": -0.04419580002625789,
+              "physiochemical_protein": 0.1440762120087943,
+              "superconductivity": -0.3024678647915522
+            }
+          },
+          "support01": {
+            "mean": -0.9350846892837232,
+            "ci95": [
+              -1.3392496392386302,
+              -0.5496452283491639
+            ],
+            "median": -0.8277406341036162,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -1.0323298893289434,
+              -0.7829209129380654
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.4986043308575958,
+              "QSAR-TID-11": -0.35161348901240136,
+              "diamonds": -0.3605212673544882,
+              "houses": -1.562143635551135,
+              "miami_housing": -1.0969021207491558,
+              "physiochemical_protein": -0.8277406341036162,
+              "superconductivity": -1.84806734735767
+            }
+          },
+          "support05": {
+            "mean": -1.9026382089845633,
+            "ci95": [
+              -2.265151443867456,
+              -1.5329713449114593
+            ],
+            "median": -1.95897659834226,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -2.022002260711458,
+              -1.7857661741466337
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -1.5557940736214322,
+              "QSAR-TID-11": -1.1864538986231965,
+              "diamonds": -1.414282944838206,
+              "houses": -2.5691647438208265,
+              "miami_housing": -2.029924785633882,
+              "physiochemical_protein": -1.95897659834226,
+              "superconductivity": -2.6038704180121415
+            }
+          },
+          "strong_initial_advantage": {
+            "mean": -1.7018747917032808,
+            "ci95": [
+              -2.1062771144140338,
+              -1.319799670626904
+            ],
+            "median": -1.6808780236244203,
+            "positive_tasks": 0,
+            "zero_tasks": 0,
+            "negative_tasks": 7,
+            "improved_tasks": 7,
+            "improved_seed_conditions": 21,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -1.824492713832193,
+              -1.5338551234489677
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -1.4871599484284719,
+              "QSAR-TID-11": -0.9661672589298078,
+              "diamonds": -1.1505283847053842,
+              "houses": -2.0195450169642775,
+              "miami_housing": -1.6808780236244203,
+              "physiochemical_protein": -1.8988521080414456,
+              "superconductivity": -2.709992801229159
+            }
+          },
+          "strong_final_difference": {
+            "mean": -0.1639243206820447,
+            "ci95": [
+              -0.2562212476730348,
+              -0.06831986860498084
+            ],
+            "median": -0.16936406167348186,
+            "positive_tasks": 1,
+            "zero_tasks": 0,
+            "negative_tasks": 6,
+            "improved_tasks": 6,
+            "improved_seed_conditions": 18,
+            "seed_conditions": 21,
+            "leave_one_task_out_mean_range": [
+              -0.20201831527882155,
+              -0.1268719567174864
+            ],
+            "by_task": {
+              "Food_Delivery_Time": -0.12071227876345365,
+              "QSAR-TID-11": 0.06463964689861641,
+              "diamonds": -0.3862385044693946,
+              "houses": -0.16936406167348186,
+              "miami_housing": -0.1802163359125458,
+              "physiochemical_protein": -0.21319232686360667,
+              "superconductivity": -0.14238638399044667
+            }
+          }
+        }
+      },
+      "primary_sign_tests": [
+        {
+          "contrast": "support05",
+          "positive_tasks": 7,
+          "negative_tasks": 0,
+          "zero_tasks": 0,
+          "p_one_sided_sign": 0.0078125,
+          "holm_adjusted_p": 0.015625,
+          "passes_holm_005": true
+        },
+        {
+          "contrast": "strong_optimization",
+          "positive_tasks": 4,
+          "negative_tasks": 3,
+          "zero_tasks": 0,
+          "p_one_sided_sign": 0.5,
+          "holm_adjusted_p": 0.5,
+          "passes_holm_005": false
+        }
+      ],
+      "scores": {
+        "r2": {
+          "original": {
+            "0": -0.5135905998214911,
+            "25": -0.5893156315376403,
+            "100": -0.5973212816673426
+          },
+          "enrich01_sameinit": {
+            "0": -0.5135905998214911,
+            "25": -0.48084482994741634,
+            "100": -0.31719635907864063
+          },
+          "enrich05_sameinit": {
+            "0": -0.5135905998214911,
+            "25": -0.06749336917938183,
+            "100": 0.1238686939579051
+          },
+          "enrich05_quantileinit": {
+            "0": 0.3115418989810618,
+            "25": 0.23945207875634708,
+            "100": 0.2799074733113736
+          }
+        },
+        "calibration_normalized_mae": {
+          "original": {
+            "0": 0.8505952720576611,
+            "25": 0.8841282889773991,
+            "100": 0.8868971839209024
+          },
+          "enrich01_sameinit": {
+            "0": 0.8505952720576611,
+            "25": 0.8438981707962095,
+            "100": 0.7819419465777349
+          },
+          "enrich05_sameinit": {
+            "0": 0.8505952720576611,
+            "25": 0.6929319186307171,
+            "100": 0.6071099604572593
+          },
+          "enrich05_quantileinit": {
+            "0": 0.5414017774815513,
+            "25": 0.565612935678217,
+            "100": 0.5396683228251643
+          }
+        }
+      }
+    }
+  }
+}

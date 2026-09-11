@@ -1,0 +1,29 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage{iclr2027_conference,times}
+\usepackage{amsmath,amssymb,amsfonts,booktabs,graphicx}
+\usepackage{xcolor,url,hyperref,microtype}
+\input{main_paper_references}
+\newcommand{\method}{compiled task memory}
+\newcommand{\Method}{Compiled task memory}
+% \iclrfinalcopy
+\title{Supplementary Material\\Compiled Task Memory:\\Local Support and Context Interactions\\in Frozen Tabular Foundation Models}
+\author{Anonymous authors}
+\hypersetup{pdfauthor={Anonymous authors},pdftitle={Supplementary Material: Compiled Task Memory}}
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\theequation}{S\arabic{equation}}
+\begin{document}
+\maketitle
+The accompanying main-paper PDF contains essential protocols and primary results in Appendices A--C, followed by dataset-level quality, deployment and coverage results in Appendices D--F. This separate supplement contains extended protocols, aggregate secondary workloads and numerical diagnostics, organized as Sections S1--S3.
+
+Tables, figures, equations and sections prefixed S belong to this supplement. Unprefixed references and Appendices A--F refer to the main-paper PDF. The anonymous repository supplies code, numerical ledgers, declared protocols and the archive index; its reproduction guide explains which model and data artifacts must be obtained separately.
+
+\appendix
+\renewcommand{\thesection}{S\arabic{section}}
+\input{supplement/teacher}
+\clearpage
+\input{supplement/deployment}
+\clearpage
+\input{supplement/coverage}
+\end{document}

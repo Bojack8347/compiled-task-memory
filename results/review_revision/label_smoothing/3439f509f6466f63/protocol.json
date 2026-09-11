@@ -1,0 +1,100 @@
+{
+  "version": "teacher_confidence_matched_uniform_smoothing_v2",
+  "datasets": [
+    "APSFailure",
+    "Amazon_employee_access",
+    "Bank_Customer_Churn",
+    "Bioresponse",
+    "Diabetes130US",
+    "E-CommereShippingData",
+    "Fitness_Club",
+    "GiveMeSomeCredit",
+    "HR_Analytics_Job_Change_of_Data_Scientis",
+    "Is-this-a-good-customer",
+    "MIC",
+    "Marketing_Campaign",
+    "NATICUSdroid",
+    "SDSS17",
+    "bank-marketing",
+    "churn",
+    "coil2000_insurance_policies",
+    "credit-g",
+    "credit_card_clients_default",
+    "customer_satisfaction_in_airline",
+    "hazelnut-spread-contaminant-detection",
+    "heloc",
+    "hiva_agnostic",
+    "in_vehicle_coupon_recommendation",
+    "jm1",
+    "kddcup09_appetency",
+    "maternal_health_risk",
+    "online_shoppers_intention",
+    "polish_companies_bankruptcy",
+    "qsar-biodeg",
+    "seismic-bumps",
+    "splice",
+    "students_dropout_and_academic_success",
+    "taiwanese_bankruptcy_prediction",
+    "website_phishing"
+  ],
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "families": [
+    "tabdpt",
+    "tabicl",
+    "v1_embedding",
+    "v1_feature"
+  ],
+  "fold": 0,
+  "k": 512,
+  "steps": 100,
+  "expected_cells": 840,
+  "expected_control_cells": 420,
+  "expected_fresh_reference_cells": 420,
+  "fresh_modern_references": true,
+  "modern_pairing": "fresh CE/CEKL/LS triplets; historical optimized modern scores used only for drift diagnostics",
+  "numerical_reproducibility": "v1 exact replay; modern same-input training is numerically nondeterministic; no best-of-replays",
+  "alpha_rule": ".5*mean_training_OOF(1-q_y)/(1-1/C)",
+  "objective": "2*CE((1-alpha)*onehot+alpha/C,p)",
+  "scope": "one dataset-level teacher-confidence-matched uniform smoothing control; alpha retains one OOF aggregate",
+  "optimizer": "reuse frozen CE+KL loops, replacing only teacher targets; same init/batches/lr/clip/schedule",
+  "v1_pool": "saved original85%pool/split/preprocessing/OOFtargets",
+  "modern_pool": "entire outer training pool; exact original OOF at ICL stage regenerated",
+  "evaluation": "unchanged original per-runtime prediction/temperature; no test tuning",
+  "training_precision": "FP32 v1; unchanged BF16 modern; FP32 objective-gradient diagnostics only",
+  "validation_evidence": "label_smoothing_smoke_v3/f6035cfdaba5d834/completion_audit.json; label_smoothing_replay_diagnostic.json",
+  "timing": "quality-only; may overlap merge diagnostic, no runtime claims",
+  "verify_primary": false,
+  "checkpoint_sha256": {
+    "v1": "3c9aadaeddbf51462af8c0ee4b3ca3c697890f77e92318abbb0821b75261c392",
+    "tabdpt1_2.safetensors": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+    "tabicl-classifier-v2-20260212.ckpt": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0"
+  },
+  "baseline_sources": {
+    "matched": {
+      "path": "results/review_revision/matched_context/da511c696d054bb4/results.csv",
+      "sha256": "1a71bc33c9d257064cdfcf581d430bbdb2b0075a47f10b3c1a579ebfd4e95c7f"
+    },
+    "modern": {
+      "path": "results/review_revision/clean_models_raw.csv",
+      "sha256": "3d61d1c66dddf0ddb9fab4b65a88c38bc4324eb044e7e6a31d46c072c369d2b5"
+    }
+  },
+  "source_sha256": {
+    "benchmark_label_smoothing_revision.py": "29ee6ffd91b0fe968114a4e240c627e1f75dfd2bcc4913c5179585af75930387",
+    "label_smoothing_revision.py": "59585a01d2ef3debd10cf1b05d0a63aba1eae2d3f624ce2c8bc99ab829fae77d",
+    "test_label_smoothing_revision.py": "322b3abaa336a4a3d03c1f89749e8b4f0020675a3e9e0ddc4664140c581ba344",
+    "benchmark_matched_context_revision.py": "9dab1082ecb6db7a9ce35bef28fdc455846e82242e04a4e22ebb9cc12ed92d38",
+    "tunetables_matched_runtime.py": "e3a0427f17fde6a722f13ddf3792c20094230eb0bf4e943faf19d9c30926255e",
+    "benchmark_clean_revision.py": "25c138a4dc4dd7e5f59c48316802c5a689fd1f763d86efc11e1561957eaf1b2e",
+    "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+    "tabicl_latent_runtime.py": "b1b3c4bf94e41177b879e224d22add11a36b690f19fc5c07a7e988d1d1e16abd",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+    "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374"
+  },
+  "torch": "2.11.0+cu130",
+  "numpy": "2.5.2"
+}

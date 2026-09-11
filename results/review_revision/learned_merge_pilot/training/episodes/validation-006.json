@@ -1,0 +1,127 @@
+{
+  "partition": "validation",
+  "index": 6,
+  "seed": 74000006,
+  "n_shards": 4,
+  "order": "iid",
+  "family": "classification",
+  "n_features_raw": 32,
+  "n_classes": 6,
+  "calibration_rows": 512,
+  "pool_rows": 3072,
+  "query_rows": 256,
+  "categorical_columns": [
+    7,
+    24,
+    28,
+    17,
+    11,
+    27
+  ],
+  "missing_rate": 0.02,
+  "raw_frame_sha256": "1c9b83dc9eb59860ef6791443b0d0e3f3fa85ed46286424837cb939a44532a8b",
+  "labels_sha256": "f003f619af5fc1bceb7767c048fe8e9898a8b3252db1e7325c18eacbb5b88156",
+  "calibration_sha256": "665263bff4da6179194b13a7b5fc8622a7f648bbe98ec4c0c82396a49a42e2f0",
+  "pool_sha256": "b1ad2c42cb8f44c0659f45b8962783c13f5838138ed803d3f30cf45a7ce1b475",
+  "query_sha256": "e76d55765d015f1f630187f948c00c1b080e501e947ba6d63c37fc324bf2a7f0",
+  "partition_disjoint": true,
+  "shards": [
+    {
+      "leaf_id": "batch-0",
+      "row_indices_sha256": "e18ad0751d81445c417526f1435f648db114fae46eb084c8e0217e45041518fa",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 127,
+        "1": 119,
+        "2": 130,
+        "3": 132,
+        "4": 134,
+        "5": 126
+      },
+      "leaf_fingerprint": "5e380e61d1ccbe4e3be4d6d367a41dd5e1bb4adbb5421ee7bc481e117fd19cc1",
+      "compile_statistics": {
+        "encoding_seconds": 0.002464515157043934,
+        "teacher_seconds": 0.029551825020462275,
+        "optimize_seconds": 3.572920149890706,
+        "compile_seconds": 3.6069475521799177,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-1",
+      "row_indices_sha256": "47d91934c4d2e1f60e25f412cc527ec1139b4fc656ec7b42295465ea136ba9db",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 127,
+        "1": 132,
+        "2": 137,
+        "3": 135,
+        "4": 122,
+        "5": 115
+      },
+      "leaf_fingerprint": "ab0bd4c83fcfc5cbcee1dae305e5413b71469e21708bc594d743ea73ccab3fed",
+      "compile_statistics": {
+        "encoding_seconds": 0.0026012659072875977,
+        "teacher_seconds": 0.02734862081706524,
+        "optimize_seconds": 3.5733523389790207,
+        "compile_seconds": 3.6052751280367374,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-2",
+      "row_indices_sha256": "e72285f8f043e204358018a40a12ac3f8354644339b0b35b2d09a0a7f13b8285",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 122,
+        "1": 131,
+        "2": 121,
+        "3": 123,
+        "4": 133,
+        "5": 138
+      },
+      "leaf_fingerprint": "a1cfed114702319f21a9bfb7dc3f381d417ec4f50560f723c552e5b63c2636f3",
+      "compile_statistics": {
+        "encoding_seconds": 0.002539906883612275,
+        "teacher_seconds": 0.028399159898981452,
+        "optimize_seconds": 3.461088091135025,
+        "compile_seconds": 3.494012667099014,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-3",
+      "row_indices_sha256": "910df4b9004b94eeb9d726a6b191f5e5f235503e5abb239721ad756c4f88ab5e",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 137,
+        "1": 132,
+        "2": 125,
+        "3": 124,
+        "4": 123,
+        "5": 127
+      },
+      "leaf_fingerprint": "c7cea1764339a9439eeeb27c5df0378d9aded05faec61d7d3b763892e6d0e140",
+      "compile_statistics": {
+        "encoding_seconds": 0.002496659057214856,
+        "teacher_seconds": 0.02732766210101545,
+        "optimize_seconds": 3.435987889068201,
+        "compile_seconds": 3.467826247215271,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    }
+  ],
+  "encoder_max_features": 128,
+  "encoded_features": 32,
+  "teacher_context_rows": 3072,
+  "teacher_query_rows": 256,
+  "teacher_excludes_query_and_calibration": true,
+  "preprocessing_fit_partition": "calibration_only",
+  "elapsed_seconds": 14.295269103953615,
+  "protocol_id": "d47a60e494828f8e",
+  "episode_sha256": "18a0741ec2bca5422a8ed20c0b050da3019af15e42559a5b1c908e9d326c40f0"
+}

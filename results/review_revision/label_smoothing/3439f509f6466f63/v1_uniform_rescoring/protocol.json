@@ -1,0 +1,50 @@
+{
+  "version": "v1_uniform_metric_rescoring_v1",
+  "control_protocol_id": "3439f509f6466f63",
+  "control_csv_sha256": "4be8d6845b15048a159db14d0f48914ee801dc27ffd60c3c11106f730dc89637",
+  "primary_csv_sha256": "1a71bc33c9d257064cdfcf581d430bbdb2b0075a47f10b3c1a579ebfd4e95c7f",
+  "v1_artifact_verification_completion_sha256": "b69ce96f77ce66eccaaacdd140f957364f4a5f95292ae2ae6c522cdc4432fa9c",
+  "source_sha256": {
+    "rescore_label_smoothing_v1_revision.py": "8f49b416d5ca0c949fc674e291e82b54c72c8f3631bf87f7eeb97ddb17e52ad0",
+    "benchmark_label_smoothing_revision.py": "29ee6ffd91b0fe968114a4e240c627e1f75dfd2bcc4913c5179585af75930387",
+    "label_smoothing_revision.py": "59585a01d2ef3debd10cf1b05d0a63aba1eae2d3f624ce2c8bc99ab829fae77d",
+    "test_label_smoothing_revision.py": "322b3abaa336a4a3d03c1f89749e8b4f0020675a3e9e0ddc4664140c581ba344",
+    "benchmark_matched_context_revision.py": "9dab1082ecb6db7a9ce35bef28fdc455846e82242e04a4e22ebb9cc12ed92d38",
+    "tunetables_matched_runtime.py": "e3a0427f17fde6a722f13ddf3792c20094230eb0bf4e943faf19d9c30926255e",
+    "benchmark_clean_revision.py": "25c138a4dc4dd7e5f59c48316802c5a689fd1f763d86efc11e1561957eaf1b2e",
+    "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+    "tabicl_latent_runtime.py": "b1b3c4bf94e41177b879e224d22add11a36b690f19fc5c07a7e988d1d1e16abd",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+    "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374"
+  },
+  "expected_conditions": 210,
+  "expected_artifacts": 630,
+  "expected_metric_rows": 2520,
+  "objectives": [
+    "ce",
+    "ce_kl",
+    "confidence_matched_ls"
+  ],
+  "runtimes": [
+    "common",
+    "native"
+  ],
+  "metric_conventions": [
+    "raw_fp32",
+    "modern_normalized"
+  ],
+  "primary_v1_runtime": "common",
+  "primary_v1_metric_convention": "raw_fp32",
+  "primary_modern_convention": "unchanged modern_normalized within fresh controls",
+  "batch_size": 512,
+  "temperature": 0.8,
+  "saved_score_absolute_tolerance": 2e-05,
+  "raw_fp32_definition": "Unmodified float32 softmax probabilities passed to frozen predictive_metrics.",
+  "modern_normalized_definition": "Frozen benchmark_clean_revision.probabilities (clipping plus float64 normalization) before the same predictive_metrics.",
+  "probability_keys": [
+    "common_raw",
+    "native_raw",
+    "y_test"
+  ],
+  "scope": "Uniform rescoring and probability preservation only; no fitting, source-score replacement, threshold tuning or runtime selection."
+}

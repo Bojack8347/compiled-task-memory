@@ -1,0 +1,15 @@
+\subsection{Regression: per-task scores and eligibility}
+\label{app:regression-task-results}
+Appendix~\ref{app:regression-support} defines the four arms, fixed calibration, FP32 runtime and primary decisions. The eight eligible tasks retain all three seeds, including negative scores and optimization losses. Table~\ref{tab:regression-support-eligibility} also lists the five tasks excluded before fitting. Detailed target coordinates, numerical checks and secondary metrics are in Supplement~\ref{app:regression-support-details}.
+
+\textbf{Per-task scores and remaining losses.} Table~\ref{tab:regression-support-tasks} reports every arm's absolute and relative scores. The common encoded baseline has mean $R^2=-0.560$; 1\% shared-initializer enrichment gives final $R^2=-0.401$. Negative scores are retained: $R^2$ has no finite lower bound. All 24 seed conditions improve in the 5\% final-minus-original support comparison, whereas stronger-initializer optimization improves only 12/24. QSAR-TID-11 and wine quality lose $0.258$ and $0.227$ under stronger-initializer optimization; food delivery and protein also lose.
+
+\input{regression_support_task_table}
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{figures/regression_support_effects.pdf}
+\caption{Regression support and optimization have different outcomes. Left: 5\% shared-initializer final $R^2$ minus original final $R^2$. Right: stronger-initializer final $R^2$ minus its own encoded baseline. Faint points show the three paired seeds; solid points are their within-task means. Diamonds and whiskers show equal-task means and unadjusted 95\% dataset-bootstrap intervals. The panels use separate raw-$R^2$-difference axes. No per-task confidence interval is implied; absolute scores are in Table~\ref{tab:regression-support-tasks}.}
+\label{fig:regression-support}
+\end{figure}
+
+\input{regression_support_eligibility_table}

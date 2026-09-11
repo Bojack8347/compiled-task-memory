@@ -1,0 +1,30 @@
+\subsection{Prospective replication: cohort and task outcomes}
+\label{app:prospective-task-results}
+All six task families were selected before raw-data download, and the fits and decisions were specified before prediction. Table~\ref{tab:mechanism-confirmation-cohort} gives the fixed cohort. These are class-preserving row splits, with calibration separate from every training batch; they do not establish entity-disjoint or chronological generalization. Full selection and fitting details remain in Supplement~\ref{app:mechanism-confirmation-details}.
+
+\begin{table}[h]
+\centering\small
+\caption{New cohort fixed before fitting. Training includes the 512 calibration rows. Predictors are counted before calibration-fitted PCA. Counts hold across all three seeds. Swap counts give records entering the first shard.}
+\label{tab:mechanism-confirmation-cohort}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Dataset & OpenML & Features & Train & Test & First shard & Swaps \\\midrule
+mushroom & 24 & 22 & 6,499 & 1,625 & 1,497 & 75 \\
+mozilla4 & 1046 & 5 & 12,436 & 2,000 & 2,981 & 149 \\
+musk & 1116 & 167 & 5,278 & 1,320 & 1,192 & 60 \\
+MagicTelescope & 1120 & 10 & 15,216 & 2,000 & 3,676 & 184 \\
+eeg-eye-state & 1471 & 14 & 11,984 & 2,000 & 2,868 & 143 \\
+nomao & 1486 & 118 & 16,000 & 2,000 & 3,872 & 194 \\\bottomrule
+\end{tabular}
+\end{table}
+
+The prespecified P1/P2 definitions, exact sign/Holm rules and failed primary decisions are in Appendix~\ref{app:mechanism-confirmation} of the main paper. Table~\ref{tab:mechanism-confirmation-estimates} there reports aggregate estimates; the two tables below retain every task's outcome.
+
+\input{appendix/prospective_task_tables}
+
+\textbf{The comparator changes the interpretation of recovery.} Optimization of the shared-initializer enriched arm gains $12.06$ points ($[7.17,18.99]$) over its encoded baseline, with positive gains on all six tasks and all 18 seed conditions. This declared secondary contrast is not P1, which compares two final trained leaves. On mozilla4 the original leaf already gains $8.78$ points, while enrichment gains $3.78$ over their common baseline: both improve, but enrichment is worse than the original fit. Missing-class support is therefore not sufficient to predict harm from optimization or a benefit from this intervention.
+
+Class-aware selection on the enriched pool improves the initial encoded baseline by $12.93$ points ($[8.66,18.93]$); subsequent optimization gains only $0.90$ ($[-1.19,2.72]$), positive on five task means and 13/18 conditions. Mozilla4's class-aware optimization loses $3.88$ points. The final class-aware model exceeds the shared-initializer final model by $1.77$ ($[0.26,3.66]$), but this does not establish an optimization advantage over the class-aware model's own baseline. Test NLL changes by $+0.1490$ nats ($[-0.0523,+0.4948]$) for this arm. A robust additional optimization gain on the stronger baseline is not established.
+
+\textbf{Context dependence remains heterogeneous.} The secondary full-union context-minus-standalone contrast is $-2.09$ points ($[-5.58,+0.42]$), with four of six effects negative. All-compiled minus all-encoded AUC is $-1.89$ points for roots ($[-3.40,-0.61]$) and $-1.40$ for unions ($[-2.50,-0.44]$). Compiling only the mixed-class leaf changes root AUC by $-1.59$ ($[-3.17,-0.27]$); its standalone change is $-0.42$ ($[-1.59,+0.66]$). These secondary contrasts do not replace the failed P2 contrast between the two effects. The two-block per-query log-odds interaction has mean RMS 1.295 for roots and 1.893 for unions, and mean across-query standard deviations 1.157 and 1.706. Nonadditive prediction effects remain observable, without consistent confirmation of the prespecified direction on all six tasks.
+

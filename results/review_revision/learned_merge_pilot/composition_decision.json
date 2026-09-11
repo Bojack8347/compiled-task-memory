@@ -1,0 +1,29 @@
+{
+  "decided_utc": "2026-09-07T11:22:26.553567+00:00",
+  "protocol_id": "009355b67b8349ff",
+  "summary_sha256": "7da79030302d137502b2bd46c4d43a5cc3f6a0523e3cb70cf784c83da30d7b94",
+  "screening": {
+    "applicable": true,
+    "mandatory_integrity_passed": true,
+    "nonzero_blend": true,
+    "trained_checkpoint": true,
+    "classsorted_arrival_net_mean_at_least_one_point": true,
+    "classsorted_arrival_net_ci_lower_positive": true,
+    "classsorted_arrival_mean_interaction_positive": true,
+    "iid_arrival_net_noninferiority": false,
+    "iid_removal_net_noninferiority": false,
+    "classsorted_removal_net_mean_nonnegative": true,
+    "timing_by_order_state": {
+      "classsorted/fourth_arrival": true,
+      "classsorted/after_removal": true,
+      "iid/fourth_arrival": true,
+      "iid/after_removal": true
+    },
+    "all_timing_medians_at_most_ten_percent": true,
+    "screening_passed": false
+  },
+  "decision": "Stop this bounded method search after the failed seed41 development screen. Retain the positive class-sorted effect and IID uncertainty. Do not launch seeds42/43 or natural-group confirmation. Finish the empirical manuscript and deliver complete results.",
+  "seed42_43_extension_run": false,
+  "natural_group_confirmation_run": false,
+  "reason": "Both IID net-effect lower95% bounds are below the predeclared\u22121 AUC-point margin. This is failure to establish noninferiority, not a significant-harm claim."
+}

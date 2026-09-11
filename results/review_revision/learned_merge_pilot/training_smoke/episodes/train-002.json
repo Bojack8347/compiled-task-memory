@@ -1,0 +1,126 @@
+{
+  "partition": "train",
+  "index": 2,
+  "seed": 73000002,
+  "n_shards": 4,
+  "order": "iid",
+  "family": "classification",
+  "n_features_raw": 8,
+  "n_classes": 7,
+  "calibration_rows": 512,
+  "pool_rows": 2048,
+  "query_rows": 256,
+  "categorical_columns": [
+    0
+  ],
+  "missing_rate": 0.02,
+  "raw_frame_sha256": "5f04430e16fb227f7543d981764eedd7999ba9600b30a62c471dde4e7651dec6",
+  "labels_sha256": "e27eee4aba74a27f20b08fb26cbe1efab529bdd6f7b8cc42ada22ddf2049458d",
+  "calibration_sha256": "651052d80e9b68fcde53e3347ff3042e1aa686650f5fcaf3d2ae3a1f50fced59",
+  "pool_sha256": "fd48b968164c2829f033e14779660ba8481f3d76c5f19f506a39bce3e8c8a2f2",
+  "query_sha256": "c63538ad8c9f7842eafc8fcf09096b736369655fea8580fb739329e0639845ec",
+  "partition_disjoint": true,
+  "shards": [
+    {
+      "leaf_id": "batch-0",
+      "row_indices_sha256": "cc0aa6e6cddf57a7f2c40fed6b897d257ad4a023127bf66ce25feaf611ab75c4",
+      "n_rows": 512,
+      "class_counts": {
+        "0": 72,
+        "1": 73,
+        "2": 81,
+        "3": 77,
+        "4": 76,
+        "5": 61,
+        "6": 72
+      },
+      "leaf_fingerprint": "20acdd1e4e1a5829c902f053a05cade1dc0f147c98692fa55bd8063eff94a3f3",
+      "compile_statistics": {
+        "encoding_seconds": 0.001469943905249238,
+        "teacher_seconds": 0.028249167138710618,
+        "optimize_seconds": 0.10713556292466819,
+        "compile_seconds": 0.13884322508238256,
+        "unique_init_rows": 512,
+        "n_shard_rows": 512
+      }
+    },
+    {
+      "leaf_id": "batch-1",
+      "row_indices_sha256": "1620dde13308588b1dbe133b5ffaa00c95b3741cb18e555e45ce41ecc1eba598",
+      "n_rows": 512,
+      "class_counts": {
+        "0": 69,
+        "1": 81,
+        "2": 65,
+        "3": 80,
+        "4": 64,
+        "5": 75,
+        "6": 78
+      },
+      "leaf_fingerprint": "13f52ac97625be9717e2bb66a915c8766a296f830bc79bb030c392faf92ab214",
+      "compile_statistics": {
+        "encoding_seconds": 0.0010833870619535446,
+        "teacher_seconds": 0.026798742823302746,
+        "optimize_seconds": 0.08934743097051978,
+        "compile_seconds": 0.11927444604225457,
+        "unique_init_rows": 512,
+        "n_shard_rows": 512
+      }
+    },
+    {
+      "leaf_id": "batch-2",
+      "row_indices_sha256": "4fda407adb2b28a6f92a8d645239df3fcbddc064cc71a9884db62ccc960bb6c4",
+      "n_rows": 512,
+      "class_counts": {
+        "0": 78,
+        "1": 72,
+        "2": 77,
+        "3": 60,
+        "4": 67,
+        "5": 82,
+        "6": 76
+      },
+      "leaf_fingerprint": "70252cae86e26ea78f0d87a68a271a9180219138cea62f1019388e9bdc77aed7",
+      "compile_statistics": {
+        "encoding_seconds": 0.001085786148905754,
+        "teacher_seconds": 0.026165738003328443,
+        "optimize_seconds": 0.059862637193873525,
+        "compile_seconds": 0.08905656798742712,
+        "unique_init_rows": 512,
+        "n_shard_rows": 512
+      }
+    },
+    {
+      "leaf_id": "batch-3",
+      "row_indices_sha256": "242f226728f6a161e4418ab5fee74ed3a24e73c5dc5688c1821a691ef2ffce32",
+      "n_rows": 512,
+      "class_counts": {
+        "0": 78,
+        "1": 67,
+        "2": 68,
+        "3": 80,
+        "4": 76,
+        "5": 74,
+        "6": 69
+      },
+      "leaf_fingerprint": "90c4b7b595c9681485fd15f212b052692c9c13e72f0412932dd4b0b7acc026be",
+      "compile_statistics": {
+        "encoding_seconds": 0.0009917709976434708,
+        "teacher_seconds": 0.025239055044949055,
+        "optimize_seconds": 0.06301495712250471,
+        "compile_seconds": 0.09118114900775254,
+        "unique_init_rows": 512,
+        "n_shard_rows": 512
+      }
+    }
+  ],
+  "encoder_max_features": 128,
+  "encoded_features": 8,
+  "teacher_context_rows": 2048,
+  "teacher_query_rows": 256,
+  "teacher_excludes_query_and_calibration": true,
+  "preprocessing_fit_partition": "calibration_only",
+  "elapsed_seconds": 0.5163112469017506,
+  "protocol_id": "e71308d4a80743e5",
+  "episode_sha256": "73c8e9f06323cca4aa77bf8a40dfb579757ef734d45f1624aae85ac43771ddc1"
+}

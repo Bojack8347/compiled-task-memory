@@ -1,0 +1,255 @@
+{
+  "dataset": "taiwanese_bankruptcy_prediction",
+  "dataset_id": 46962,
+  "task_id": 363706,
+  "target": "Bankrupt",
+  "previous_eight": false,
+  "source_paths": {
+    "parquet": ".cache/openml/org/openml/www/datasets/46962/dataset_46962.pq",
+    "description": ".cache/openml/org/openml/www/datasets/46962/description.xml",
+    "features": ".cache/openml/org/openml/www/datasets/46962/features.xml",
+    "task": ".cache/openml/org/openml/www/tasks/363706/task.xml",
+    "splits": ".cache/openml/org/openml/www/tasks/363706/datasplits.arff"
+  },
+  "source_sha256": {
+    "parquet": "0c39553394605c0807d94797ec59b9ac7cb1ab88be24b31bfe2f284a752ba55d",
+    "description": "22e7fdc6e735660e51e6635a36d394b72653151204dc28f732631cb90731ed65",
+    "features": "f30e45f6a0f0bd3d67448d38447bda3f1013a06a8aea3384972ef891fa4c29af",
+    "task": "46053b4d9dc5ee9d6e1d69fe79c35f1a8cd962dac6508115552a331cf08115f1",
+    "splits": "804e833ff8344336975f98066e95694de58891f91a84bea69ca6d1ebd08d6537"
+  },
+  "n_classes": 2,
+  "n_train": 4546,
+  "n_test": 2273,
+  "n_evaluated_test": 2000,
+  "training_class_counts": [
+    4399,
+    147
+  ],
+  "label_vocabulary": [
+    "No",
+    "Yes"
+  ],
+  "eligible": true,
+  "reason": "eligible",
+  "conditions": [
+    {
+      "seed": 41,
+      "shard_sizes": [
+        1009,
+        1009,
+        1008,
+        1008
+      ],
+      "shard_class_counts": [
+        [
+          1009,
+          0
+        ],
+        [
+          1009,
+          0
+        ],
+        [
+          1008,
+          0
+        ],
+        [
+          878,
+          130
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 497,
+      "class_one_donors": 130,
+      "requested_doses": {
+        "0.01": 10,
+        "0.05": 50
+      },
+      "available_doses": {
+        "0.01": 10,
+        "0.05": 50
+      }
+    },
+    {
+      "seed": 42,
+      "shard_sizes": [
+        1009,
+        1009,
+        1008,
+        1008
+      ],
+      "shard_class_counts": [
+        [
+          1009,
+          0
+        ],
+        [
+          1009,
+          0
+        ],
+        [
+          1008,
+          0
+        ],
+        [
+          878,
+          130
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 497,
+      "class_one_donors": 130,
+      "requested_doses": {
+        "0.01": 10,
+        "0.05": 50
+      },
+      "available_doses": {
+        "0.01": 10,
+        "0.05": 50
+      }
+    },
+    {
+      "seed": 43,
+      "shard_sizes": [
+        1009,
+        1009,
+        1008,
+        1008
+      ],
+      "shard_class_counts": [
+        [
+          1009,
+          0
+        ],
+        [
+          1009,
+          0
+        ],
+        [
+          1008,
+          0
+        ],
+        [
+          878,
+          130
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 497,
+      "class_one_donors": 130,
+      "requested_doses": {
+        "0.01": 10,
+        "0.05": 50
+      },
+      "available_doses": {
+        "0.01": 10,
+        "0.05": 50
+      }
+    }
+  ],
+  "train_global_positions_sha256": "2f27b54b9e2735e6c2133a1b587dae878e33612871c4d4e37d4add094be43ef9",
+  "test_selected_positions_sha256": "f4ab722039606bcb90e6b67efa5ec1895eb3c9a58a85672dfbeaf2f853104e01",
+  "calibration_positions_sha256": "daf29dd9bc0e734b5e578b932c4e04cfbee7440bcaebff2d19df43c31fc79198",
+  "ignored_features": [],
+  "feature_names": [
+    "ROA_C_Before_Interest_Depreciation",
+    "ROA_A_Before_Interest_After_Tax",
+    "ROA_B_Before_Interest_Depreciation_After_Tax",
+    "Operating_Gross_Margin",
+    "Realized_Sales_Gross_Margin",
+    "Operating_Profit_Rate",
+    "PreTax_Net_Interest_Rate",
+    "AfterTax_Net_Interest_Rate",
+    "NonIndustry_Income_Expenditure_Revenue",
+    "Continuous_Interest_Rate_After_Tax",
+    "Operating_Expense_Rate",
+    "R&D_Expense_Rate",
+    "Cash_Flow_Rate",
+    "InterestBearing_Debt_Interest_Rate",
+    "Tax_Rate_A",
+    "Net_Value_Per_Share_B",
+    "Net_Value_Per_Share_A",
+    "Net_Value_Per_Share_C",
+    "Persistent_EPS_Last_4_Seasons",
+    "Cash_Flow_Per_Share",
+    "Revenue_Per_Share",
+    "Operating_Profit_Per_Share",
+    "Net_Profit_Before_Tax_Per_Share",
+    "Realized_Sales_Gross_Profit_Growth_Rate",
+    "Operating_Profit_Growth_Rate",
+    "AfterTax_Net_Profit_Growth_Rate",
+    "Regular_Net_Profit_Growth_Rate",
+    "Continuous_Net_Profit_Growth_Rate",
+    "Total_Asset_Growth_Rate",
+    "Net_Value_Growth_Rate",
+    "Total_Asset_Return_Growth_Rate",
+    "Cash_Reinvestment_Percent",
+    "Current_Ratio",
+    "Quick_Ratio",
+    "Interest_Expense_Ratio",
+    "Total_Debt_to_Net_Worth",
+    "Debt_Ratio_Percent",
+    "Net_Worth_to_Assets",
+    "LongTerm_Fund_Suitability_Ratio_A",
+    "Borrowing_Dependency",
+    "Contingent_Liabilities_to_Net_Worth",
+    "Operating_Profit_to_PaidIn_Capital",
+    "Net_Profit_Before_Tax_to_PaidIn_Capital",
+    "Inventory_Accounts_Receivable_to_Net_Value",
+    "Total_Asset_Turnover",
+    "Accounts_Receivable_Turnover",
+    "Average_Collection_Days",
+    "Inventory_Turnover_Rate",
+    "Fixed_Assets_Turnover_Frequency",
+    "Net_Worth_Turnover_Rate",
+    "Revenue_Per_Person",
+    "Operating_Profit_Per_Person",
+    "Allocation_Rate_Per_Person",
+    "Working_Capital_to_Total_Assets",
+    "Quick_Assets_to_Total_Assets",
+    "Current_Assets_to_Total_Assets",
+    "Cash_to_Total_Assets",
+    "Quick_Assets_to_Current_Liability",
+    "Cash_to_Current_Liability",
+    "Current_Liability_to_Assets",
+    "Operating_Funds_to_Liability",
+    "Inventory_to_Working_Capital",
+    "Inventory_to_Current_Liability",
+    "Current_Liabilities_to_Liability",
+    "Working_Capital_to_Equity",
+    "Current_Liabilities_to_Equity",
+    "LongTerm_Liability_to_Current_Assets",
+    "Retained_Earnings_to_Total_Assets",
+    "Total_Income_to_Total_Expense",
+    "Total_Expense_to_Assets",
+    "Current_Asset_Turnover_Rate",
+    "Quick_Asset_Turnover_Rate",
+    "Working_Capital_Turnover_Rate",
+    "Cash_Turnover_Rate",
+    "Cash_Flow_to_Sales",
+    "Fixed_Assets_to_Assets",
+    "Current_Liability_to_Liability",
+    "Current_Liability_to_Equity",
+    "Equity_to_LongTerm_Liability",
+    "Cash_Flow_to_Total_Assets",
+    "Cash_Flow_to_Liability",
+    "CFO_to_Assets",
+    "Cash_Flow_to_Equity",
+    "Current_Liability_to_Current_Assets",
+    "Liability_Assets_Flag",
+    "Net_Income_to_Total_Assets",
+    "Total_Assets_to_GNP_Price",
+    "NoCredit_Interval",
+    "Gross_Profit_to_Sales",
+    "Net_Income_to_Stockholders_Equity",
+    "Liability_to_Equity",
+    "DFL",
+    "Interest_Coverage_Ratio",
+    "Equity_to_Liability"
+  ],
+  "raw_target_missing": 0
+}

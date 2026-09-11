@@ -1,0 +1,246 @@
+{
+  "dataset": "coil2000_insurance_policies",
+  "dataset_id": 46916,
+  "task_id": 363624,
+  "target": "MobileHomePolicy",
+  "previous_eight": false,
+  "source_paths": {
+    "parquet": ".cache/openml/org/openml/www/datasets/46916/dataset_46916.pq",
+    "description": ".cache/openml/org/openml/www/datasets/46916/description.xml",
+    "features": ".cache/openml/org/openml/www/datasets/46916/features.xml",
+    "task": ".cache/openml/org/openml/www/tasks/363624/task.xml",
+    "splits": ".cache/openml/org/openml/www/tasks/363624/datasplits.arff"
+  },
+  "source_sha256": {
+    "parquet": "0ee5db0a99138321d9384ffc3db18e068da6a9f215ab7922bc7f0bc2f18b6796",
+    "description": "63bc18545d39215808101d4ad699f04f16c85e354aa16736c11ec5ddac41cee6",
+    "features": "d1e1b48c65894956d9b40f7205383637ec8abb07ed121942bf5606d87585b3ee",
+    "task": "98240b3bab058603d7a735f4f516ba71cf3dcdde5c28467a4bbedf1ad7163b6b",
+    "splits": "2049b946c8bf721f13648788585a90a0e5d8ced04377c32a053e75c1145fd6fc"
+  },
+  "n_classes": 2,
+  "n_train": 6548,
+  "n_test": 3274,
+  "n_evaluated_test": 2000,
+  "training_class_counts": [
+    6157,
+    391
+  ],
+  "label_vocabulary": [
+    "No",
+    "Yes"
+  ],
+  "eligible": true,
+  "reason": "eligible",
+  "conditions": [
+    {
+      "seed": 41,
+      "shard_sizes": [
+        1509,
+        1509,
+        1509,
+        1509
+      ],
+      "shard_class_counts": [
+        [
+          1509,
+          0
+        ],
+        [
+          1509,
+          0
+        ],
+        [
+          1509,
+          0
+        ],
+        [
+          1149,
+          360
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 997,
+      "class_one_donors": 360,
+      "requested_doses": {
+        "0.01": 15,
+        "0.05": 75
+      },
+      "available_doses": {
+        "0.01": 15,
+        "0.05": 75
+      }
+    },
+    {
+      "seed": 42,
+      "shard_sizes": [
+        1509,
+        1509,
+        1509,
+        1509
+      ],
+      "shard_class_counts": [
+        [
+          1509,
+          0
+        ],
+        [
+          1509,
+          0
+        ],
+        [
+          1509,
+          0
+        ],
+        [
+          1149,
+          360
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 997,
+      "class_one_donors": 360,
+      "requested_doses": {
+        "0.01": 15,
+        "0.05": 75
+      },
+      "available_doses": {
+        "0.01": 15,
+        "0.05": 75
+      }
+    },
+    {
+      "seed": 43,
+      "shard_sizes": [
+        1509,
+        1509,
+        1509,
+        1509
+      ],
+      "shard_class_counts": [
+        [
+          1509,
+          0
+        ],
+        [
+          1509,
+          0
+        ],
+        [
+          1509,
+          0
+        ],
+        [
+          1149,
+          360
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 997,
+      "class_one_donors": 360,
+      "requested_doses": {
+        "0.01": 15,
+        "0.05": 75
+      },
+      "available_doses": {
+        "0.01": 15,
+        "0.05": 75
+      }
+    }
+  ],
+  "train_global_positions_sha256": "7c9f2f7508f082d7fc85e7864d3eb5cc044eb9de5b8ceda291287d615aaab9da",
+  "test_selected_positions_sha256": "d8777162baaa59fe6f644d4ba5a9840945555c89d548ab367f8b7d7a000c91a7",
+  "calibration_positions_sha256": "0c038018942dcbd841735bfbcfb57931c035e5c7ca7f7f413f10bd48b688f29a",
+  "ignored_features": [],
+  "feature_names": [
+    "customerSubtype",
+    "numberOfHouses",
+    "avgSizeHousehold",
+    "avgAge",
+    "customerMainType",
+    "romanCatholic",
+    "protestant",
+    "otherReligion",
+    "noReligion",
+    "married",
+    "livingTogether",
+    "otherRelation",
+    "singles",
+    "householdWithoutChildren",
+    "householdWithChildren",
+    "highLevelEducation",
+    "mediumLevelEducation",
+    "lowerLevelEducation",
+    "highStatus",
+    "entrepreneur",
+    "farmer",
+    "middleManagement",
+    "skilledLabourers",
+    "unskilledLabourers",
+    "socialClassA",
+    "socialClassB1",
+    "socialClassB2",
+    "socialClassC",
+    "socialClassD",
+    "rentedHouse",
+    "homeOwners",
+    "oneCar",
+    "twoCars",
+    "noCar",
+    "nationalHealthService",
+    "privateHealthInsurance",
+    "incomeLessThan30k",
+    "income30To45k",
+    "income45To75k",
+    "income75To122k",
+    "incomeAbove123k",
+    "averageIncome",
+    "purchasingPowerClass",
+    "contributionPrivateThirdPartyInsurance",
+    "contributionThirdPartyInsuranceFirms",
+    "contributionThirdPartyInsuranceAgriculture",
+    "contributionCarPolicies",
+    "contributionDeliveryVanPolicies",
+    "contributionMotorcycleScooterPolicies",
+    "contributionLorryPolicies",
+    "contributionTrailerPolicies",
+    "contributionTractorPolicies",
+    "contributionAgriculturalMachinesPolicies",
+    "contributionMopedPolicies",
+    "contributionLifeInsurances",
+    "contributionPrivateAccidentInsurancePolicies",
+    "contributionFamilyAccidentsInsurancePolicies",
+    "contributionDisabilityInsurancePolicies",
+    "contributionFirePolicies",
+    "contributionSurfboardPolicies",
+    "contributionBoatPolicies",
+    "contributionBicyclePolicies",
+    "contributionPropertyInsurancePolicies",
+    "contributionSocialSecurityInsurancePolicies",
+    "numberOfPrivateThirdPartyInsurance",
+    "numberOfThirdPartyInsuranceFirms",
+    "numberOfThirdPartyInsuranceAgriculture",
+    "numberOfCarPolicies",
+    "numberOfDeliveryVanPolicies",
+    "numberOfMotorcycleScooterPolicies",
+    "numberOfLorryPolicies",
+    "numberOfTrailerPolicies",
+    "numberOfTractorPolicies",
+    "numberOfAgriculturalMachinesPolicies",
+    "numberOfMopedPolicies",
+    "numberOfLifeInsurances",
+    "numberOfPrivateAccidentInsurancePolicies",
+    "numberOfFamilyAccidentsInsurancePolicies",
+    "numberOfDisabilityInsurancePolicies",
+    "numberOfFirePolicies",
+    "numberOfSurfboardPolicies",
+    "numberOfBoatPolicies",
+    "numberOfBicyclePolicies",
+    "numberOfPropertyInsurancePolicies",
+    "numberOfSocialSecurityInsurancePolicies"
+  ],
+  "raw_target_missing": 0
+}

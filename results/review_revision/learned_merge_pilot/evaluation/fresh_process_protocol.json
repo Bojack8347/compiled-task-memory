@@ -1,0 +1,50 @@
+{
+  "version": "learned_union_artifact_verification_v1",
+  "protocol_id": "dadbc01db07a183b",
+  "experiment_protocol_id": "dadbc01db07a183b",
+  "source_directory": "./results/review_revision/merge_diagnostic",
+  "smoke": false,
+  "merger_precision": "cuda_bfloat16_rebuild_cpu_full_precision_v1",
+  "datasets": [
+    "APSFailure",
+    "Amazon_employee_access",
+    "Bank_Customer_Churn",
+    "Diabetes130US",
+    "E-CommereShippingData",
+    "GiveMeSomeCredit",
+    "HR_Analytics_Job_Change_of_Data_Scientis",
+    "NATICUSdroid"
+  ],
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "orders": [
+    "iid",
+    "classsorted"
+  ],
+  "states": [
+    "fourth_arrival",
+    "after_removal"
+  ],
+  "expected_conditions": 48,
+  "expected_artifacts": 96,
+  "prefixes": [
+    128,
+    256,
+    512
+  ],
+  "tolerance": 1e-06,
+  "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+  "backbone_sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+  "experiment_protocol_sha256": "df22afc7fcefc52cb218c6d33f25db7d7bff0554e7756f8244946324a937a6d1",
+  "results_sha256": "e1549ae24b7c18ceb476d27b79f9ce4281ee13f10cc3713f94cda796cf16abdf",
+  "source_sha256": {
+    "verify_learned_merge_revision.py": "75e5059a0b6980b7b5c22235ac73e89c601329fea158196f6c55e1029a38af2b",
+    "learned_deployment_memory_bf16_revision.py": "c55f1900249b452c0a102df4c16b9e1639959c4487e828af27b2e3d77b184a67",
+    "learned_deployment_memory_revision.py": "d42fdf3cb6f59c190a077b379b2f03c6d26d4964637ece94be93ce74c32aba36"
+  },
+  "loaded_training_dataset": false,
+  "heldout_probe_only": true
+}

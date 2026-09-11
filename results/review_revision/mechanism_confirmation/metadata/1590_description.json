@@ -1,0 +1,37 @@
+{
+  "data_set_description": {
+    "id": "1590",
+    "name": "adult",
+    "version": "2",
+    "description": "**Author**: Ronny Kohavi and Barry Becker  \n**Source**: [UCI](https://archive.ics.uci.edu/ml/datasets/Adult) - 1996  \n**Please cite**: Ron Kohavi, \"Scaling Up the Accuracy of Naive-Bayes Classifiers: a Decision-Tree Hybrid\", Proceedings of the Second International Conference on Knowledge Discovery and Data Mining, 1996  \n\nPrediction task is to determine whether a person makes over 50K a year. Extraction was done by Barry Becker from the 1994 Census database. A set of reasonably clean records was extracted using the following conditions: ((AAGE>16) && (AGI>100) && (AFNLWGT>1)&& (HRSWK>0))\n\nThis is the original version from the UCI repository, with training and test sets merged.\n\n### Variable description\n\nVariables are all self-explanatory except __fnlwgt__. This is a proxy for the demographic background of the people: \"People with similar demographic characteristics should have similar weights\". This similarity-statement is not transferable across the 51 different states.\n\nDescription from the donor of the database: \n\nThe weights on the CPS files are controlled to independent estimates of the civilian noninstitutional population of the US.  These are prepared monthly for us by Population Division here at the Census Bureau. We use 3 sets of controls. These are:\n1.  A single cell estimate of the population 16+ for each state.\n2.  Controls for Hispanic Origin by age and sex.\n3.  Controls by Race, age and sex.\n\nWe use all three sets of controls in our weighting program and \"rake\" through them 6 times so that by the end we come back to all the controls we used. The term estimate refers to population totals derived from CPS by creating \"weighted tallies\" of any specified socio-economic characteristics of the population. People with similar demographic characteristics should have similar weights. There is one important caveat to remember about this statement. That is that since the CPS sample is actually a collection of 51 state samples, each with its own probability of selection, the statement only applies within state.\n\n\n### Relevant papers  \n\nRonny Kohavi and Barry Becker. Data Mining and Visualization, Silicon Graphics.  \ne-mail: ronnyk '@' live.com for questions.",
+    "description_version": "18",
+    "format": "ARFF",
+    "upload_date": "2015-06-09T16:39:06",
+    "licence": "Public",
+    "url": "https://openml.org/data/v1/download/1595261/adult.arff",
+    "parquet_url": "https://data.openml.org/datasets/0000/1590/dataset_1590.pq",
+    "file_id": "1595261",
+    "default_target_attribute": "class",
+    "version_label": "2",
+    "tag": [
+      "Data Science",
+      "Economics",
+      "OpenML-CC18",
+      "OpenML100",
+      "Statistics",
+      "study_123",
+      "study_135",
+      "study_14",
+      "study_144",
+      "study_218",
+      "study_241",
+      "study_34",
+      "study_99"
+    ],
+    "visibility": "public",
+    "original_data_url": "https://archive.ics.uci.edu/ml/datasets/adult",
+    "status": "active",
+    "processing_date": "2018-10-03 21:37:04",
+    "md5_checksum": "bb6510925e5d4b23d136715febb2cdf5"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "immutable_smoke": null,
+  "condition_key": "NATICUSdroid--s42--iid",
+  "dataset": "NATICUSdroid",
+  "order": "iid",
+  "seed": 42,
+  "fixture": {
+    "file": "results/review_revision/failure_mechanism/prepared/NATICUSdroid--s42--iid.npz",
+    "sha256": "17ddfbeb7e4f8c0d6055d75402a1cebba964f9d8e27d04d22fe9cb486b888747",
+    "metadata_sha256": "2044584b3c7845d853500507b6af57f468dbc129c61c5cddab52e7b6c3720bdb"
+  },
+  "teacher": {
+    "mean_correct_probability": 0.906423032283783,
+    "entropy": 0.16129854321479797,
+    "mean_mixed_target_correct_probability": 0.9532114267349243,
+    "shard_n_classes_present": 2,
+    "local_panel_n_classes_present": 2,
+    "shard_class_counts": [
+      369,
+      752
+    ],
+    "local_initialization_overlap": 233,
+    "sample_sha256": "93cafbe8c6ec8dd3cc40e900fa265595ea0677e765a46132ed9e8df9cf19ccdc",
+    "sampled_prefix_sha256": "939bfdb12be65129527586bab7fc2881b099c21c7b2454bc450f964eb4d2d616"
+  },
+  "initial_prediction_max_error": 0.0,
+  "arms": [
+    "kl_nested",
+    "ce2_nested",
+    "kl_fixed512",
+    "ce2_fixed512",
+    "kl_nested_lr003",
+    "kl_nested_replay"
+  ],
+  "files": {
+    "kl_nested_replay.npz": "af971218051283937655da953d64a25067d3869525a9c5259d0b960c76fb48e7",
+    "kl_nested.npz": "629985fc5baf5e964a32731308245e4f7f389b592ec9b8c43d025bacf3866ebb",
+    "kl_nested.json": "e31cbedf82ebb61e86dff73d34aece7d13f48b1d84949f0284f138c4487f950b",
+    "kl_nested_lr003.npz": "7af5b04712ddb7d548fa9c93277621275c0e15845b87bf6517df13455bf631c6",
+    "ce2_fixed512.npz": "de7fdaf396d019ae45720dbc6cf4d5b6f5f58489fc57fba92545eb9593c93d6d",
+    "kl_nested_lr003.json": "7e92dd75f8f4bf82a9791b9a57efd4251b6921eb587abde11c12df7104367b6e",
+    "kl_fixed512.json": "fbe188b0c4d21042f52daa334d2cd1257d3a8dd0a4bf596b86ad9d9bd5171be7",
+    "kl_fixed512.npz": "b7083bfbc0781a45a30717280fd8dff18fa56135d6a54c3dae4c494870df427e",
+    "ce2_nested.json": "7df216c4e312e260c2c5092ff3cd062da42b9d6b738fc9afd0ed15d59cddfb7b",
+    "kl_nested_replay.json": "23346095e80f4d6bc4709b82c14f0ba19985a741aa038323c349f2e627070f6c",
+    "inputs.npz": "2f634c329b6bcdddb2ae9313653b8ee2c1f8d1b9d01ed21d1f6e963759696fb1",
+    "ce2_nested.npz": "c8fdae0678065985bd8837bce1a76555b7e28df793ac7556f827ee351e14be9a",
+    "ce2_fixed512.json": "e028a0fb21f8d81a91d19ab78d968bad2237a73aa13df0701ad4bde179da96d2"
+  }
+}

@@ -1,0 +1,815 @@
+{
+  "complete": true,
+  "conditions": 18,
+  "fits": 126,
+  "prediction_cells": 720,
+  "protocol_sha256": "237a94cdb0898d6746d4c92391e289440232249ed74aed847a0cb9fc904ebc5e",
+  "completion_sha256": "67c32fc86f98acf8718221ed50564252a0374a7d7bb16266f51ecc2bffdd0cbb",
+  "analysis_sha256": "967e6e1287b0afcddb4a937631ec07aeb58e77db4b56c1e03e2b4a13fd9d889d",
+  "max_independent_auc_error": 0.0,
+  "primary": {
+    "P1_support": {
+      "wins": 5,
+      "losses": 1,
+      "ties": 0,
+      "p": 0.109375,
+      "holm_p": 0.21875,
+      "passes": false
+    },
+    "P2_context": {
+      "wins": 5,
+      "losses": 1,
+      "ties": 0,
+      "p": 0.109375,
+      "holm_p": 0.21875,
+      "passes": false
+    }
+  },
+  "effects": {
+    "original_encoded_auc": {
+      "mean": 0.7308318310114279,
+      "ci_low": 0.6253733277625221,
+      "ci_high": 0.8333315062750342,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.8196479968179841,
+        "eeg-eye-state": 0.7015733356507773,
+        "mozilla4": 0.5529188497548028,
+        "mushroom": 0.9068555477693545,
+        "musk": 0.5722620848419632,
+        "nomao": 0.8317331712336854
+      },
+      "max_abs_condition": 0.9301926629717604
+    },
+    "original_compiled_auc": {
+      "mean": 0.7162566388701688,
+      "ci_low": 0.6367783920357987,
+      "ci_high": 0.7866623908038198,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.8009022901081497,
+        "eeg-eye-state": 0.680623203812465,
+        "mozilla4": 0.6406883428476876,
+        "mushroom": 0.7945363115046682,
+        "musk": 0.5592845603032989,
+        "nomao": 0.8215051246447432
+      },
+      "max_abs_condition": 0.8299258908842233
+    },
+    "original_gain_pp": {
+      "mean": -1.4575192141259123,
+      "ci_low": -6.351890195999631,
+      "ci_high": 3.556409902359425,
+      "positive_tasks": 1,
+      "negative_tasks": 5,
+      "task_means": {
+        "MagicTelescope": -1.8745706709834369,
+        "eeg-eye-state": -2.0950131838312402,
+        "mozilla4": 8.776949309288481,
+        "mushroom": -11.231923626468635,
+        "musk": -1.297752453866426,
+        "nomao": -1.0228046588942163
+      },
+      "max_abs_condition": 15.085713939018873
+    },
+    "original_nll_change": {
+      "mean": 0.8361363010505167,
+      "ci_low": 0.48321091623862245,
+      "ci_high": 1.2162937613388658,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.7628509771383783,
+        "eeg-eye-state": 1.104195408961463,
+        "mozilla4": 0.8197490389750502,
+        "mushroom": 1.6155620898924345,
+        "musk": 0.1304303790797238,
+        "nomao": 0.5840299122560503
+      },
+      "max_abs_condition": 1.8990676635581814
+    },
+    "original_class0_nll_change": {
+      "mean": -0.06239306198293234,
+      "ci_low": -0.14621769495773904,
+      "ci_high": -0.011803965540593925,
+      "positive_tasks": 0,
+      "negative_tasks": 6,
+      "task_means": {
+        "MagicTelescope": -0.00623582422136151,
+        "eeg-eye-state": -0.05313111018411939,
+        "mozilla4": -0.2582297416255705,
+        "mushroom": -0.048935422710883185,
+        "musk": -0.004746099447956178,
+        "nomao": -0.0030801737077032552
+      },
+      "max_abs_condition": 0.3051587626019033
+    },
+    "original_class1_nll_change": {
+      "mean": 2.343760481272604,
+      "ci_low": 1.6817146824999591,
+      "ci_high": 2.9338814693183974,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 2.1817778354080555,
+        "eeg-eye-state": 2.5244335204296493,
+        "mozilla4": 3.023288616367187,
+        "mushroom": 3.405481509575696,
+        "musk": 0.8742339579734111,
+        "nomao": 2.053347447881626
+      },
+      "max_abs_condition": 4.006585842652644
+    },
+    "same_encoded_auc": {
+      "mean": 0.7308318310114279,
+      "ci_low": 0.6253733277625221,
+      "ci_high": 0.8333315062750342,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.8196479968179841,
+        "eeg-eye-state": 0.7015733356507773,
+        "mozilla4": 0.5529188497548028,
+        "mushroom": 0.9068555477693545,
+        "musk": 0.5722620848419632,
+        "nomao": 0.8317331712336854
+      },
+      "max_abs_condition": 0.9301926629717604
+    },
+    "same_compiled_auc": {
+      "mean": 0.8514060974790172,
+      "ci_low": 0.7341374295693157,
+      "ci_high": 0.9488426506311547,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.9105377950283197,
+        "eeg-eye-state": 0.7924673301023852,
+        "mozilla4": 0.5907027551016168,
+        "mushroom": 0.9933096814837062,
+        "musk": 0.8469393005249518,
+        "nomao": 0.9744797226331224
+      },
+      "max_abs_condition": 0.9965000015167924
+    },
+    "same_gain_pp": {
+      "mean": 12.057426646758913,
+      "ci_low": 7.170997846404578,
+      "ci_high": 18.9947744312851,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 9.088979821033552,
+        "eeg-eye-state": 9.089399445160785,
+        "mozilla4": 3.7783905346814084,
+        "mushroom": 8.645413371435158,
+        "musk": 27.46772156829886,
+        "nomao": 14.274655139943713
+      },
+      "max_abs_condition": 29.447720186460046
+    },
+    "same_nll_change": {
+      "mean": -0.5607238367504278,
+      "ci_low": -1.0030021973847645,
+      "ci_high": -0.00019967978631575214,
+      "positive_tasks": 1,
+      "negative_tasks": 5,
+      "task_means": {
+        "MagicTelescope": -0.8441556565418576,
+        "eeg-eye-state": -1.1107335835183003,
+        "mozilla4": 0.7041278508622572,
+        "mushroom": -0.5599144770145718,
+        "musk": -0.3574292124323158,
+        "nomao": -1.1962379418577784
+      },
+      "max_abs_condition": 1.2788691164702648
+    },
+    "same_class0_nll_change": {
+      "mean": 0.5727460215134829,
+      "ci_low": 0.11055181158118595,
+      "ci_high": 1.219121791548905,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.031395377985937965,
+        "eeg-eye-state": 0.736797935223885,
+        "mozilla4": 2.1096413693667335,
+        "mushroom": 0.21761332798340563,
+        "musk": 0.3201160295599582,
+        "nomao": 0.020912088960976228
+      },
+      "max_abs_condition": 2.409581213176608
+    },
+    "same_class1_nll_change": {
+      "mean": -2.9550585282887583,
+      "ci_low": -3.7579031611124467,
+      "ci_high": -2.1369755302367293,
+      "positive_tasks": 0,
+      "negative_tasks": 6,
+      "task_means": {
+        "MagicTelescope": -2.459503724511347,
+        "eeg-eye-state": -3.3779715942687325,
+        "mozilla4": -2.168938595639284,
+        "mushroom": -1.3960299454798293,
+        "musk": -4.085596874035124,
+        "nomao": -4.242310435798235
+      },
+      "max_abs_condition": 4.541802651204834
+    },
+    "aware_encoded_auc": {
+      "mean": 0.8601308808656984,
+      "ci_low": 0.776510954051098,
+      "ci_high": 0.940571693568694,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.9092463806581406,
+        "eeg-eye-state": 0.774085081184645,
+        "mozilla4": 0.6916283882491209,
+        "mushroom": 0.9859603166658072,
+        "musk": 0.8374670894505427,
+        "nomao": 0.9623980289859335
+      },
+      "max_abs_condition": 0.9945114866689115
+    },
+    "aware_compiled_auc": {
+      "mean": 0.869121522586456,
+      "ci_low": 0.7707767045799296,
+      "ci_high": 0.9529159067085265,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.9120326551442893,
+        "eeg-eye-state": 0.8033743062825637,
+        "mozilla4": 0.6528737807667621,
+        "mushroom": 0.9942147009542647,
+        "musk": 0.877003115017501,
+        "nomao": 0.9752305773533556
+      },
+      "max_abs_condition": 0.9971507054601493
+    },
+    "aware_gain_pp": {
+      "mean": 0.8990641720757765,
+      "ci_low": -1.1892629082597743,
+      "ci_high": 2.7219266344099657,
+      "positive_tasks": 5,
+      "negative_tasks": 1,
+      "task_means": {
+        "MagicTelescope": 0.27862744861487654,
+        "eeg-eye-state": 2.9289225097918723,
+        "mozilla4": -3.875460748235867,
+        "mushroom": 0.825438428845752,
+        "musk": 3.9536025566958197,
+        "nomao": 1.2832548367422054
+      },
+      "max_abs_condition": 11.104764430481751
+    },
+    "aware_nll_change": {
+      "mean": 0.14900836038019905,
+      "ci_low": -0.052252605492453835,
+      "ci_high": 0.49477961803001547,
+      "positive_tasks": 2,
+      "negative_tasks": 4,
+      "task_means": {
+        "MagicTelescope": -0.023176869219646828,
+        "eeg-eye-state": 0.08912075062312215,
+        "mozilla4": 0.9918169890541817,
+        "mushroom": -0.030129760918748003,
+        "musk": -0.06086380687178705,
+        "nomao": -0.07271714038592765
+      },
+      "max_abs_condition": 1.4882149733886616
+    },
+    "aware_class0_nll_change": {
+      "mean": 0.30059334136128707,
+      "ci_low": -0.01805054073438626,
+      "ci_high": 0.7870381831229062,
+      "positive_tasks": 3,
+      "negative_tasks": 3,
+      "task_means": {
+        "MagicTelescope": -0.005413053331495776,
+        "eeg-eye-state": 0.3710079476018772,
+        "mozilla4": 1.454683020867211,
+        "mushroom": 0.06945445713508212,
+        "musk": -0.07875746597037463,
+        "nomao": -0.007414858134577329
+      },
+      "max_abs_condition": 2.22956373177733
+    },
+    "aware_class1_nll_change": {
+      "mean": -0.10047769575596495,
+      "ci_low": -0.19651052419068957,
+      "ci_high": -0.005341701685188424,
+      "positive_tasks": 2,
+      "negative_tasks": 4,
+      "task_means": {
+        "MagicTelescope": -0.055950225132778884,
+        "eeg-eye-state": -0.2568031815267532,
+        "mozilla4": 0.045654004693605955,
+        "mushroom": -0.13721777062669818,
+        "musk": 0.03759539122241148,
+        "nomao": -0.2361443931655769
+      },
+      "max_abs_condition": 0.48309197348715194
+    },
+    "replay_encoded_auc": {
+      "mean": 0.7308318310114279,
+      "ci_low": 0.6253733277625221,
+      "ci_high": 0.8333315062750342,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.8196479968179841,
+        "eeg-eye-state": 0.7015733356507773,
+        "mozilla4": 0.5529188497548028,
+        "mushroom": 0.9068555477693545,
+        "musk": 0.5722620848419632,
+        "nomao": 0.8317331712336854
+      },
+      "max_abs_condition": 0.9301926629717604
+    },
+    "replay_compiled_auc": {
+      "mean": 0.7175080408676209,
+      "ci_low": 0.6367781532006304,
+      "ci_high": 0.7889894546003532,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.8051834247102682,
+        "eeg-eye-state": 0.6817622208119948,
+        "mozilla4": 0.6399548856785263,
+        "mushroom": 0.7968418359659794,
+        "musk": 0.5588229673371524,
+        "nomao": 0.8224829107018041
+      },
+      "max_abs_condition": 0.8309541288226493
+    },
+    "replay_gain_pp": {
+      "mean": -1.3323790143807068,
+      "ci_low": -6.13921285521118,
+      "ci_high": 3.6263693382131756,
+      "positive_tasks": 1,
+      "negative_tasks": 5,
+      "task_means": {
+        "MagicTelescope": -1.4464572107716087,
+        "eeg-eye-state": -1.981111483878265,
+        "mozilla4": 8.703603592372351,
+        "mushroom": -11.00137118033752,
+        "musk": -1.3439117504810714,
+        "nomao": -0.9250260531881271
+      },
+      "max_abs_condition": 14.251326434961465
+    },
+    "replay_nll_change": {
+      "mean": 0.8348534884395824,
+      "ci_low": 0.4810533247736826,
+      "ci_high": 1.2113164306337052,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.7496221652171323,
+        "eeg-eye-state": 1.1038406285902396,
+        "mozilla4": 0.8317710956412775,
+        "mushroom": 1.610442151356051,
+        "musk": 0.13033555390608784,
+        "nomao": 0.5831093359267062
+      },
+      "max_abs_condition": 1.907318886932729
+    },
+    "replay_class0_nll_change": {
+      "mean": -0.06237501992280036,
+      "ci_low": -0.14630156861555887,
+      "ci_high": -0.011796403293130817,
+      "positive_tasks": 0,
+      "negative_tasks": 6,
+      "task_means": {
+        "MagicTelescope": -0.006224279810501078,
+        "eeg-eye-state": -0.05287574613654414,
+        "mozilla4": -0.25842004272087676,
+        "mushroom": -0.04890596178947652,
+        "musk": -0.004737359951769908,
+        "nomao": -0.003086729127633751
+      },
+      "max_abs_condition": 0.3053314442206761
+    },
+    "replay_class1_nll_change": {
+      "mean": 2.341043084026042,
+      "ci_low": 1.673613003971098,
+      "ci_high": 2.946595911447479,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 2.1441212252467774,
+        "eeg-eye-state": 2.5233299882215485,
+        "mozilla4": 3.060274442399836,
+        "mushroom": 3.3948241580847025,
+        "musk": 0.873569272030359,
+        "nomao": 2.050139418173031
+      },
+      "max_abs_condition": 4.0233653019519
+    },
+    "h1_support_pp": {
+      "mean": 13.514945860884827,
+      "ci_low": 5.14945051211543,
+      "ci_high": 21.354418255009822,
+      "positive_tasks": 5,
+      "negative_tasks": 1,
+      "task_means": {
+        "MagicTelescope": 10.96355049201699,
+        "eeg-eye-state": 11.184412628992023,
+        "mozilla4": -4.998558774607073,
+        "mushroom": 19.877336997903793,
+        "musk": 28.76547402216529,
+        "nomao": 15.297459798837933
+      },
+      "max_abs_condition": 29.591490224960427
+    },
+    "aware_initializer_advantage_pp": {
+      "mean": 12.929904985427038,
+      "ci_low": 8.659927981198772,
+      "ci_high": 18.934158303778126,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 8.959838384015642,
+        "eeg-eye-state": 7.251174553386767,
+        "mozilla4": 13.8709538494318,
+        "mushroom": 7.910476889645261,
+        "musk": 26.52050046085795,
+        "nomao": 13.06648577522482
+      },
+      "max_abs_condition": 33.17758245829124
+    },
+    "aware_minus_same_final_pp": {
+      "mean": 1.7715425107439033,
+      "ci_low": 0.26189307796219174,
+      "ci_high": 3.6594435286654026,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.1494860115969665,
+        "eeg-eye-state": 1.0906976180178551,
+        "mozilla4": 6.217102566514524,
+        "mushroom": 0.09050194705585435,
+        "musk": 3.00638144925491,
+        "nomao": 0.07508547202331
+      },
+      "max_abs_condition": 8.709515827601477
+    },
+    "replay_difference_pp": {
+      "mean": 0.12514019974520568,
+      "ci_low": -0.004554953567080677,
+      "ci_high": 0.2637725383508217,
+      "positive_tasks": 4,
+      "negative_tasks": 2,
+      "task_means": {
+        "MagicTelescope": 0.4281134602118282,
+        "eeg-eye-state": 0.11390169995297479,
+        "mozilla4": -0.0733457169161289,
+        "mushroom": 0.23055244613111592,
+        "musk": -0.04615929661464513,
+        "nomao": 0.0977786057060892
+      },
+      "max_abs_condition": 1.2502316868668428
+    },
+    "mixed_alone_gain_pp": {
+      "mean": -0.42384480684298415,
+      "ci_low": -1.5879274648530712,
+      "ci_high": 0.6623835493054626,
+      "positive_tasks": 3,
+      "negative_tasks": 3,
+      "task_means": {
+        "MagicTelescope": 0.42166095812161314,
+        "eeg-eye-state": 0.7744406134759426,
+        "mozilla4": -2.4696709888317296,
+        "mushroom": -2.0025451776618888,
+        "musk": -0.5376676030829622,
+        "nomao": 1.2707133569211198
+      },
+      "max_abs_condition": 4.9118774727971
+    },
+    "root512_encoded_auc": {
+      "mean": 0.9656137830155246,
+      "ci_low": 0.9441100782668582,
+      "ci_high": 0.9837440381217344,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.9178247354199959,
+        "eeg-eye-state": 0.967492626620695,
+        "mozilla4": 0.9602576903446964,
+        "mushroom": 0.9999954496227738,
+        "musk": 0.9719111859852143,
+        "nomao": 0.9762010100997722
+      },
+      "max_abs_condition": 1.0
+    },
+    "root512_compiled_auc": {
+      "mean": 0.9467132906511747,
+      "ci_low": 0.920383397299234,
+      "ci_high": 0.9740981903009419,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.9020872107752763,
+        "eeg-eye-state": 0.9158717294734416,
+        "mozilla4": 0.9290996440192169,
+        "mushroom": 0.9999044420782482,
+        "musk": 0.962249339583949,
+        "nomao": 0.9710673779769164
+      },
+      "max_abs_condition": 0.999993932830365
+    },
+    "root512_all_gain_pp": {
+      "mean": -1.8900492364349837,
+      "ci_low": -3.401974893701264,
+      "ci_high": -0.610928477107287,
+      "positive_tasks": 0,
+      "negative_tasks": 6,
+      "task_means": {
+        "MagicTelescope": -1.5737524644719372,
+        "eeg-eye-state": -5.1620897147253375,
+        "mozilla4": -3.115804632547962,
+        "mushroom": -0.009100754452543805,
+        "musk": -0.9661846401265365,
+        "nomao": -0.5133632122855855
+      },
+      "max_abs_condition": 5.9473259794906035
+    },
+    "root512_mixed_encoded_gain_pp": {
+      "mean": -1.5949138925533222,
+      "ci_low": -3.1738322463725197,
+      "ci_high": -0.2661613290520979,
+      "positive_tasks": 1,
+      "negative_tasks": 5,
+      "task_means": {
+        "MagicTelescope": -0.7666413319134165,
+        "eeg-eye-state": -3.1163053744491016,
+        "mozilla4": -4.938321975419446,
+        "mushroom": 0.00015167924087844398,
+        "musk": -0.7073103683482462,
+        "nomao": -0.041055984430600954
+      },
+      "max_abs_condition": 5.760179339061211
+    },
+    "root512_mixed_compiled_gain_pp": {
+      "mean": 1.4991332341327481,
+      "ci_low": 0.2838204957500608,
+      "ci_high": 2.948374043307916,
+      "positive_tasks": 5,
+      "negative_tasks": 1,
+      "task_means": {
+        "MagicTelescope": 1.5446339493736343,
+        "eeg-eye-state": 2.8520055995914784,
+        "mozilla4": 4.433798643245905,
+        "mushroom": 0.001719031396592759,
+        "musk": -0.00779121885533159,
+        "nomao": 0.17043340004420834
+      },
+      "max_abs_condition": 6.848975067745144
+    },
+    "root512_h2_context_pp": {
+      "mean": -1.1710690857103379,
+      "ci_low": -2.5806798227522667,
+      "ci_high": 0.3635824214700451,
+      "positive_tasks": 1,
+      "negative_tasks": 5,
+      "task_means": {
+        "MagicTelescope": -1.1883022900350297,
+        "eeg-eye-state": -3.890745987925044,
+        "mozilla4": -2.468650986587717,
+        "mushroom": 2.002696856902767,
+        "musk": -0.16964276526528396,
+        "nomao": -1.3117693413517206
+      },
+      "max_abs_condition": 7.33728713535624
+    },
+    "root512_single_encoded_gain_pp": {
+      "mean": -1.825015085983505,
+      "ci_low": -3.7598865733683677,
+      "ci_high": -0.3716253307236858,
+      "positive_tasks": 0,
+      "negative_tasks": 6,
+      "task_means": {
+        "MagicTelescope": -1.374437782342666,
+        "eeg-eye-state": -6.405728532990565,
+        "mozilla4": -2.542311519011261,
+        "mushroom": -0.005308773430648087,
+        "musk": -0.22239274701226405,
+        "nomao": -0.39991116111362457
+      },
+      "max_abs_condition": 7.353320614338236
+    },
+    "root512_single_compiled_gain_pp": {
+      "mean": 2.4549497747090543,
+      "ci_low": 0.3907270907637554,
+      "ci_high": 4.594908710118167,
+      "positive_tasks": 4,
+      "negative_tasks": 2,
+      "task_means": {
+        "MagicTelescope": 2.4034138427678187,
+        "eeg-eye-state": 6.36398310241979,
+        "mozilla4": 5.909565593636905,
+        "mushroom": -0.004204885622057415,
+        "musk": -0.1075825219930388,
+        "nomao": 0.164523517044906
+      },
+      "max_abs_condition": 8.302213820425964
+    },
+    "root512_interaction_rms": {
+      "mean": 1.2948902898409307,
+      "ci_low": 0.9230521785846264,
+      "ci_high": 1.6916539838851792,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.9994169866738738,
+        "eeg-eye-state": 2.0299182068940596,
+        "mozilla4": 1.73426873042847,
+        "mushroom": 1.465092690236917,
+        "musk": 0.6798372628487543,
+        "nomao": 0.8608078619635089
+      },
+      "max_abs_condition": 2.3042461932769465
+    },
+    "root512_interaction_std": {
+      "mean": 1.1566592429305038,
+      "ci_low": 0.8169478352426408,
+      "ci_high": 1.4897969873566155,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.8795517867072982,
+        "eeg-eye-state": 1.6923912289819179,
+        "mozilla4": 1.591015503326199,
+        "mushroom": 1.4458455310979785,
+        "musk": 0.6077799303555869,
+        "nomao": 0.7233714771140431
+      },
+      "max_abs_condition": 2.047498077666912
+    },
+    "full_union_encoded_auc": {
+      "mean": 0.9797519156670168,
+      "ci_low": 0.9589072301280871,
+      "ci_high": 0.9960069875484624,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.9318815020839937,
+        "eeg-eye-state": 0.9963146576986972,
+        "mozilla4": 0.9687769757537911,
+        "mushroom": 1.0,
+        "musk": 0.9981889091264574,
+        "nomao": 0.983349449339162
+      },
+      "max_abs_condition": 1.0
+    },
+    "full_union_compiled_auc": {
+      "mean": 0.9657621788858836,
+      "ci_low": 0.9411625115456318,
+      "ci_high": 0.9882838391328731,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.91929162860056,
+        "eeg-eye-state": 0.9698085548715504,
+        "mozilla4": 0.9332746643153725,
+        "mushroom": 1.0,
+        "musk": 0.9934458208931088,
+        "nomao": 0.9787524046347101
+      },
+      "max_abs_condition": 1.0
+    },
+    "full_union_all_gain_pp": {
+      "mean": -1.3989736781133282,
+      "ci_low": -2.5033325888381373,
+      "ci_high": -0.44211751876143807,
+      "positive_tasks": 0,
+      "negative_tasks": 6,
+      "task_means": {
+        "MagicTelescope": -1.2589873483433582,
+        "eeg-eye-state": -2.650610282714698,
+        "mozilla4": -3.5502311438418537,
+        "mushroom": -3.700743415417189e-15,
+        "musk": -0.4743088233348495,
+        "nomao": -0.4597044704452065
+      },
+      "max_abs_condition": 4.303786134996157
+    },
+    "full_union_mixed_encoded_gain_pp": {
+      "mean": -2.514580136499204,
+      "ci_low": -6.647974486704457,
+      "ci_high": -0.1392927658339488,
+      "positive_tasks": 0,
+      "negative_tasks": 5,
+      "task_means": {
+        "MagicTelescope": -0.4272360661599084,
+        "eeg-eye-state": -1.739901939781489,
+        "mozilla4": -12.613801083695714,
+        "mushroom": 0.0,
+        "musk": -0.2646074328227906,
+        "nomao": -0.04193429653532125
+      },
+      "max_abs_condition": 13.133775560972893
+    },
+    "full_union_mixed_compiled_gain_pp": {
+      "mean": 3.7343697472302675,
+      "ci_low": 0.16457099549488993,
+      "ci_high": 9.280082352991165,
+      "positive_tasks": 5,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.7480881035237216,
+        "eeg-eye-state": 4.412608781765481,
+        "mozilla4": 17.011181869044552,
+        "mushroom": 0.0,
+        "musk": 0.004998140397767988,
+        "nomao": 0.22934158865008195
+      },
+      "max_abs_condition": 20.02434405355692
+    },
+    "full_union_h2_context_pp": {
+      "mean": -2.09073532965622,
+      "ci_low": -5.576421702240822,
+      "ci_high": 0.42224053363187714,
+      "positive_tasks": 2,
+      "negative_tasks": 4,
+      "task_means": {
+        "MagicTelescope": -0.8488970242815216,
+        "eeg-eye-state": -2.5143425532574315,
+        "mozilla4": -10.144130094863986,
+        "mushroom": 2.0025451776618888,
+        "musk": 0.27306017026017165,
+        "nomao": -1.3126476534564409
+      },
+      "max_abs_condition": 12.461084081051654
+    },
+    "full_union_single_encoded_gain_pp": {
+      "mean": -2.946451449406401,
+      "ci_low": -6.758632744962256,
+      "ci_high": -0.22461295019403435,
+      "positive_tasks": 0,
+      "negative_tasks": 5,
+      "task_means": {
+        "MagicTelescope": -0.6192513172182884,
+        "eeg-eye-state": -4.795391250570941,
+        "mozilla4": -11.746169545276707,
+        "mushroom": 0.0,
+        "musk": -0.10917506672762922,
+        "nomao": -0.4087215166448401
+      },
+      "max_abs_condition": 13.1502278193901
+    },
+    "full_union_single_compiled_gain_pp": {
+      "mean": 3.62499454286241,
+      "ci_low": 0.4863614774589156,
+      "ci_high": 7.65852450978142,
+      "positive_tasks": 4,
+      "negative_tasks": 2,
+      "task_means": {
+        "MagicTelescope": 2.85015974055457,
+        "eeg-eye-state": 6.29334260310942,
+        "mozilla4": 12.466889279008269,
+        "mushroom": -3.700743415417189e-15,
+        "musk": -0.07156651030327439,
+        "nomao": 0.2111421448054799
+      },
+      "max_abs_condition": 12.67902456052071
+    },
+    "full_union_interaction_rms": {
+      "mean": 1.8925153261095662,
+      "ci_low": 1.2274136736915313,
+      "ci_high": 2.567613488536183,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 1.1967574274423753,
+        "eeg-eye-state": 3.030402881109787,
+        "mozilla4": 3.0903819411612847,
+        "mushroom": 1.9073747991810854,
+        "musk": 1.0157734382197567,
+        "nomao": 1.1144014695431066
+      },
+      "max_abs_condition": 3.6051804026403897
+    },
+    "full_union_interaction_std": {
+      "mean": 1.7059092043545503,
+      "ci_low": 1.0914527069473725,
+      "ci_high": 2.335024913521829,
+      "positive_tasks": 6,
+      "negative_tasks": 0,
+      "task_means": {
+        "MagicTelescope": 0.9429264750897074,
+        "eeg-eye-state": 2.734959783572371,
+        "mozilla4": 2.8229150541329777,
+        "mushroom": 1.8377811038313243,
+        "musk": 0.9282093781725752,
+        "nomao": 0.9686634313283461
+      },
+      "max_abs_condition": 3.0391625645718032
+    }
+  },
+  "statistical_unit": "Six equally weighted dataset means after averaging three seeds; exact 6^6 percentile bootstrap is descriptive; Holm jointly over two one-sided exact sign tests."
+}

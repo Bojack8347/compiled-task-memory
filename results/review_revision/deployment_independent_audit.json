@@ -1,0 +1,405 @@
+{
+  "n_rows": 2400,
+  "datasets": [
+    "APSFailure",
+    "Amazon_employee_access",
+    "Bank_Customer_Churn",
+    "Diabetes130US",
+    "E-CommereShippingData",
+    "GiveMeSomeCredit",
+    "HR_Analytics_Job_Change_of_Data_Scientis",
+    "NATICUSdroid"
+  ],
+  "means": [
+    {
+      "order": "iid",
+      "event": "arrival",
+      "arm": "compiled_tree",
+      "k": 512,
+      "auc": 0.7981895782304891
+    },
+    {
+      "order": "iid",
+      "event": "arrival",
+      "arm": "selected_rows",
+      "k": 512,
+      "auc": 0.7871821920959072
+    },
+    {
+      "order": "iid",
+      "event": "arrival",
+      "arm": "retained_data_recompile",
+      "k": 512,
+      "auc": 0.8136398998244951
+    },
+    {
+      "order": "iid",
+      "event": "arrival",
+      "arm": "cached_full_context",
+      "k": 0,
+      "auc": 0.8383942082746143
+    },
+    {
+      "order": "iid",
+      "event": "delete_batch0",
+      "arm": "compiled_tree",
+      "k": 512,
+      "auc": 0.799984327231505
+    },
+    {
+      "order": "iid",
+      "event": "delete_batch0",
+      "arm": "selected_rows",
+      "k": 512,
+      "auc": 0.7931950134217635
+    },
+    {
+      "order": "iid",
+      "event": "delete_batch0",
+      "arm": "retained_data_recompile",
+      "k": 512,
+      "auc": 0.8122594776795518
+    },
+    {
+      "order": "iid",
+      "event": "delete_batch0",
+      "arm": "cached_full_context",
+      "k": 0,
+      "auc": 0.8345054815916136
+    },
+    {
+      "order": "classsorted",
+      "event": "arrival",
+      "arm": "compiled_tree",
+      "k": 512,
+      "auc": 0.7741776358097137
+    },
+    {
+      "order": "classsorted",
+      "event": "arrival",
+      "arm": "selected_rows",
+      "k": 512,
+      "auc": 0.789544213852635
+    },
+    {
+      "order": "classsorted",
+      "event": "arrival",
+      "arm": "retained_data_recompile",
+      "k": 512,
+      "auc": 0.816435146155403
+    },
+    {
+      "order": "classsorted",
+      "event": "arrival",
+      "arm": "cached_full_context",
+      "k": 0,
+      "auc": 0.8379315811067336
+    },
+    {
+      "order": "classsorted",
+      "event": "delete_batch0",
+      "arm": "compiled_tree",
+      "k": 512,
+      "auc": 0.7788662871334403
+    },
+    {
+      "order": "classsorted",
+      "event": "delete_batch0",
+      "arm": "selected_rows",
+      "k": 512,
+      "auc": 0.7895736775424427
+    },
+    {
+      "order": "classsorted",
+      "event": "delete_batch0",
+      "arm": "retained_data_recompile",
+      "k": 512,
+      "auc": 0.8139341461351042
+    },
+    {
+      "order": "classsorted",
+      "event": "delete_batch0",
+      "arm": "cached_full_context",
+      "k": 0,
+      "auc": 0.8383521277207151
+    }
+  ],
+  "comparisons": [
+    {
+      "order": "iid",
+      "event": "arrival",
+      "k": 512,
+      "comparator": "selected_rows",
+      "n_datasets": 8,
+      "paired_mean_auc_points": 1.1007386134581956,
+      "dataset_cluster_ci95_points": [
+        -0.30635372214401324,
+        2.9763908352274795
+      ],
+      "dataset_win_fraction": 0.75,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": 2.280163309949468,
+        "Amazon_employee_access": 6.827305561656538,
+        "Bank_Customer_Churn": -0.1798151515665573,
+        "Diabetes130US": 0.5474668560606115,
+        "E-CommereShippingData": -1.8854477083551886,
+        "GiveMeSomeCredit": 0.4766494430313628,
+        "HR_Analytics_Job_Change_of_Data_Scientis": 0.48927524157797997,
+        "NATICUSdroid": 0.25031135531135007
+      }
+    },
+    {
+      "order": "iid",
+      "event": "arrival",
+      "k": 512,
+      "comparator": "retained_data_recompile",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -1.5450321594006091,
+      "dataset_cluster_ci95_points": [
+        -2.1998681926009005,
+        -0.88646104719193
+      ],
+      "dataset_win_fraction": 0.0,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": -0.1836294033340809,
+        "Amazon_employee_access": -3.074133050247703,
+        "Bank_Customer_Churn": -2.427234630624446,
+        "Diabetes130US": -2.016723567915994,
+        "E-CommereShippingData": -1.7864086006315876,
+        "GiveMeSomeCredit": -0.7526008755792235,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -1.7304428977875836,
+        "NATICUSdroid": -0.38908424908425576
+      }
+    },
+    {
+      "order": "iid",
+      "event": "arrival",
+      "k": 512,
+      "comparator": "cached_full_context",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -4.02046300441251,
+      "dataset_cluster_ci95_points": [
+        -9.347974252864333,
+        -0.9060635426016517
+      ],
+      "dataset_win_fraction": 0.125,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": 0.5143509089537608,
+        "Amazon_employee_access": -21.827717378041342,
+        "Bank_Customer_Churn": -3.113668367905653,
+        "Diabetes130US": -2.0587764985380064,
+        "E-CommereShippingData": -2.017240179444109,
+        "GiveMeSomeCredit": -1.0476156196509434,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -2.0745021021389904,
+        "NATICUSdroid": -0.5385347985347992
+      }
+    },
+    {
+      "order": "iid",
+      "event": "delete_batch0",
+      "k": 512,
+      "comparator": "selected_rows",
+      "n_datasets": 8,
+      "paired_mean_auc_points": 0.6789313809741553,
+      "dataset_cluster_ci95_points": [
+        -0.6440487488195732,
+        2.0815841319485022
+      ],
+      "dataset_win_fraction": 0.75,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": 2.4105189711096027,
+        "Amazon_employee_access": 4.49291675818142,
+        "Bank_Customer_Churn": -0.7275380156736122,
+        "Diabetes130US": 0.33393141945772997,
+        "E-CommereShippingData": -2.495885921351078,
+        "GiveMeSomeCredit": 1.0918744967552296,
+        "HR_Analytics_Job_Change_of_Data_Scientis": 0.012171800852415576,
+        "NATICUSdroid": 0.3134615384615347
+      }
+    },
+    {
+      "order": "iid",
+      "event": "delete_batch0",
+      "k": 512,
+      "comparator": "retained_data_recompile",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -1.2275150448046737,
+      "dataset_cluster_ci95_points": [
+        -1.8858921164849944,
+        -0.6172052869715144
+      ],
+      "dataset_win_fraction": 0.0,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": -0.005893113072337938,
+        "Amazon_employee_access": -0.7658259511433247,
+        "Bank_Customer_Churn": -2.8091265379401027,
+        "Diabetes130US": -2.041643823099422,
+        "E-CommereShippingData": -2.114669317403976,
+        "GiveMeSomeCredit": -0.8043251054481115,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -0.9257244224180172,
+        "NATICUSdroid": -0.3529120879120976
+      }
+    },
+    {
+      "order": "iid",
+      "event": "delete_batch0",
+      "k": 512,
+      "comparator": "cached_full_context",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -3.4521154360108675,
+      "dataset_cluster_ci95_points": [
+        -7.697129658494429,
+        -0.8301200161690591
+      ],
+      "dataset_win_fraction": 0.125,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": 0.7651618013125157,
+        "Amazon_employee_access": -17.39459025794958,
+        "Bank_Customer_Churn": -3.4086217702036903,
+        "Diabetes130US": -2.0260167464114853,
+        "E-CommereShippingData": -2.3618948894020164,
+        "GiveMeSomeCredit": -1.0412500733204322,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -1.6448397572404534,
+        "NATICUSdroid": -0.5048717948718011
+      }
+    },
+    {
+      "order": "classsorted",
+      "event": "arrival",
+      "k": 512,
+      "comparator": "selected_rows",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -1.5366578042921404,
+      "dataset_cluster_ci95_points": [
+        -2.713216673055579,
+        -0.46560002668921224
+      ],
+      "dataset_win_fraction": 0.125,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": -0.15958550199894894,
+        "Amazon_employee_access": -2.18011018376163,
+        "Bank_Customer_Churn": -4.199062956125107,
+        "Diabetes130US": 0.4632052432216871,
+        "E-CommereShippingData": -1.700439677549026,
+        "GiveMeSomeCredit": -0.7498680232279176,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -3.7280423605372017,
+        "NATICUSdroid": -0.03935897435897913
+      }
+    },
+    {
+      "order": "classsorted",
+      "event": "arrival",
+      "k": 512,
+      "comparator": "retained_data_recompile",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -4.225751034568934,
+      "dataset_cluster_ci95_points": [
+        -6.7547047045759285,
+        -2.302605958525488
+      ],
+      "dataset_win_fraction": 0.0,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": -2.433384249830284,
+        "Amazon_employee_access": -11.679493984430296,
+        "Bank_Customer_Churn": -6.444040342345437,
+        "Diabetes130US": -3.0847641713184477,
+        "E-CommereShippingData": -1.8382219286191437,
+        "GiveMeSomeCredit": -2.8621629259917,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -4.769966315041815,
+        "NATICUSdroid": -0.6939743589743512
+      }
+    },
+    {
+      "order": "classsorted",
+      "event": "arrival",
+      "k": 512,
+      "comparator": "cached_full_context",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -6.375394529701989,
+      "dataset_cluster_ci95_points": [
+        -12.928123322060111,
+        -2.3487694114827025
+      ],
+      "dataset_win_fraction": 0.0,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": -1.8438372180734741,
+        "Amazon_employee_access": -27.806909973887795,
+        "Bank_Customer_Churn": -7.146463361152637,
+        "Diabetes130US": -3.2730678495481134,
+        "E-CommereShippingData": -1.8597920611525394,
+        "GiveMeSomeCredit": -3.141113830632484,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -5.0623565585534855,
+        "NATICUSdroid": -0.8696153846153853
+      }
+    },
+    {
+      "order": "classsorted",
+      "event": "delete_batch0",
+      "k": 512,
+      "comparator": "selected_rows",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -1.0707390409002342,
+      "dataset_cluster_ci95_points": [
+        -2.2574494078238136,
+        0.0003390701253074525
+      ],
+      "dataset_win_fraction": 0.375,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": 1.0006505996831838,
+        "Amazon_employee_access": -1.8590459282036214,
+        "Bank_Customer_Churn": -0.6839659382032348,
+        "Diabetes130US": 0.21395077418926065,
+        "E-CommereShippingData": -3.023436658769159,
+        "GiveMeSomeCredit": -0.22002794174893112,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -4.016583021695164,
+        "NATICUSdroid": 0.022545787545791285
+      }
+    },
+    {
+      "order": "classsorted",
+      "event": "delete_batch0",
+      "k": 512,
+      "comparator": "retained_data_recompile",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -3.5067859001663737,
+      "dataset_cluster_ci95_points": [
+        -5.273195160705454,
+        -1.9966709691889002
+      ],
+      "dataset_win_fraction": 0.0,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": -1.41081126951799,
+        "Amazon_employee_access": -8.337451497181348,
+        "Bank_Customer_Churn": -4.034363073911104,
+        "Diabetes130US": -3.765606309808611,
+        "E-CommereShippingData": -1.8479336817100085,
+        "GiveMeSomeCredit": -1.954322705870437,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -5.839860934393762,
+        "NATICUSdroid": -0.8639377289377285
+      }
+    },
+    {
+      "order": "classsorted",
+      "event": "delete_batch0",
+      "k": 512,
+      "comparator": "cached_full_context",
+      "n_datasets": 8,
+      "paired_mean_auc_points": -5.948584058727478,
+      "dataset_cluster_ci95_points": [
+        -11.987092891389189,
+        -2.2087679376487945
+      ],
+      "dataset_win_fraction": 0.0,
+      "per_dataset_delta_auc_points": {
+        "APSFailure": -0.9035320962510363,
+        "Amazon_employee_access": -25.811964638699752,
+        "Bank_Customer_Churn": -4.509003096573724,
+        "Diabetes130US": -3.8207942916002082,
+        "E-CommereShippingData": -3.1008710109536834,
+        "GiveMeSomeCredit": -2.36638351650111,
+        "HR_Analytics_Job_Change_of_Data_Scientis": -6.09958535770185,
+        "NATICUSdroid": -0.9765384615384601
+      }
+    }
+  ]
+}

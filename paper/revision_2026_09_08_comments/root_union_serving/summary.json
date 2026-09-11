@@ -1,0 +1,109 @@
+{
+  "protocol_sha256": "9dc8c112e839bb622ca89818a84339ea92e1fee71b6a8ec8ce045e1fbba1cb00",
+  "n_conditions": 48,
+  "n_timing_calls": 960,
+  "rows": [
+    {
+      "order": "iid",
+      "arm": "merged_root_512",
+      "n_conditions": 24,
+      "mean_auc": 0.7986433710936276,
+      "median_total_task_state_bytes": 5261207.0,
+      "median_serialized_artifact_bytes": 5269659.5,
+      "median_delete_seconds": 0.0017907279543578625,
+      "median_delete_peak_extra_allocated_bytes": 3155968.0,
+      "median_batch1_seconds": 0.015037219505757093,
+      "median_batch1000_seconds": 0.022125074872747064
+    },
+    {
+      "order": "iid",
+      "arm": "concatenated_leaves_2048",
+      "n_conditions": 24,
+      "mean_auc": 0.8109682774130584,
+      "median_total_task_state_bytes": 4210583.0,
+      "median_serialized_artifact_bytes": 4211761.0,
+      "median_delete_seconds": 2.5807996280491352e-05,
+      "median_delete_peak_extra_allocated_bytes": 3151872.0,
+      "median_batch1_seconds": 0.03239735646639019,
+      "median_batch1000_seconds": 0.043249554466456175
+    },
+    {
+      "order": "classsorted",
+      "arm": "merged_root_512",
+      "n_conditions": 24,
+      "mean_auc": 0.774072201199085,
+      "median_total_task_state_bytes": 5261207.0,
+      "median_serialized_artifact_bytes": 5269661.0,
+      "median_delete_seconds": 0.001792079652659595,
+      "median_delete_peak_extra_allocated_bytes": 3155968.0,
+      "median_batch1_seconds": 0.014626821037381887,
+      "median_batch1000_seconds": 0.022053730906918645
+    },
+    {
+      "order": "classsorted",
+      "arm": "concatenated_leaves_2048",
+      "n_conditions": 24,
+      "mean_auc": 0.7922721813280076,
+      "median_total_task_state_bytes": 4210583.0,
+      "median_serialized_artifact_bytes": 4211761.0,
+      "median_delete_seconds": 2.5712070055305958e-05,
+      "median_delete_peak_extra_allocated_bytes": 3151872.0,
+      "median_batch1_seconds": 0.032276340993121266,
+      "median_batch1000_seconds": 0.0431854190537706
+    }
+  ],
+  "comparisons": [
+    {
+      "order": "iid",
+      "auc_union_minus_root": {
+        "n_datasets": 8,
+        "mean_delta_points": 1.2324906319430817,
+        "median_delta_points": 0.5615758172657137,
+        "ci95_points": [
+          0.17731413007597896,
+          2.7234990934094454
+        ],
+        "dataset_win_fraction": 0.875,
+        "per_dataset_delta_points": {
+          "APSFailure": 0.21875235724523323,
+          "Amazon_employee_access": 5.861138565536769,
+          "Bank_Customer_Churn": 1.4599088045415654,
+          "Diabetes130US": -0.7526436237373775,
+          "E-CommereShippingData": 0.5468530630800068,
+          "GiveMeSomeCredit": 0.5762985714514206,
+          "HR_Analytics_Job_Change_of_Data_Scientis": 1.5758810536907641,
+          "NATICUSdroid": 0.3737362637362721
+        }
+      },
+      "median_paired_b1000_union_over_root": 1.9569471752784837
+    },
+    {
+      "order": "classsorted",
+      "auc_union_minus_root": {
+        "n_datasets": 8,
+        "mean_delta_points": 1.8199980128922624,
+        "median_delta_points": 1.7060657121218368,
+        "ci95_points": [
+          0.9801162407364987,
+          2.888608221669106
+        ],
+        "dataset_win_fraction": 1.0,
+        "per_dataset_delta_points": {
+          "APSFailure": 1.7493116843931549,
+          "Amazon_employee_access": 5.064655172413794,
+          "Bank_Customer_Churn": 1.6902110122449059,
+          "Diabetes130US": 2.499605429292924,
+          "E-CommereShippingData": 0.13823235014383356,
+          "GiveMeSomeCredit": 1.1214692880719634,
+          "HR_Analytics_Job_Change_of_Data_Scientis": 1.7219204119987674,
+          "NATICUSdroid": 0.5745787545787546
+        }
+      },
+      "median_paired_b1000_union_over_root": 1.959704808877619
+    }
+  ],
+  "all_probe_parity_passed": true,
+  "max_probe_error": 0.0,
+  "all_removal_reconstructions_exact": true,
+  "quality_source_csv_sha256": "1634c8784ea91a7d2c6f746ed255915807a013fde6013d2e871902c7185928ec"
+}

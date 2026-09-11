@@ -1,0 +1,126 @@
+{
+  "partition": "train",
+  "index": 2,
+  "seed": 73000002,
+  "n_shards": 4,
+  "order": "iid",
+  "family": "classification",
+  "n_features_raw": 8,
+  "n_classes": 7,
+  "calibration_rows": 512,
+  "pool_rows": 3072,
+  "query_rows": 256,
+  "categorical_columns": [
+    0
+  ],
+  "missing_rate": 0.02,
+  "raw_frame_sha256": "2b10c0f2d2d355209e882e71b5e206d612ddf8b2cd6b61659a2b5975af880d40",
+  "labels_sha256": "bef650c8ada5944f6969f7443876ba7cb893ecd431bf83ec693ef4591c14d6b6",
+  "calibration_sha256": "f286af41949eee20449c44fa5548ba78ce63f50a350db7a2962d2582b470a7b4",
+  "pool_sha256": "d374064009cf527539122fa119a9fabf0d56ae90e61d69b6622a54cf54f0e915",
+  "query_sha256": "3227cc72ae9863bb27880161d9c5d891f36d2ca994d44254b87db04fc0573ef3",
+  "partition_disjoint": true,
+  "shards": [
+    {
+      "leaf_id": "batch-0",
+      "row_indices_sha256": "875710bc7915fcb3be048cea1e17b4742d3ebfe001a9ee420433df1ed2892d10",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 116,
+        "1": 118,
+        "2": 109,
+        "3": 93,
+        "4": 109,
+        "5": 108,
+        "6": 115
+      },
+      "leaf_fingerprint": "1846e603de41597ff25174f33c0af3e3711ebd9f70f89aee1fac43140003bf8b",
+      "compile_statistics": {
+        "encoding_seconds": 0.0012413531076163054,
+        "teacher_seconds": 0.031354011967778206,
+        "optimize_seconds": 3.6647961009293795,
+        "compile_seconds": 3.699502624105662,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-1",
+      "row_indices_sha256": "133157aac392a1e6d195b5523932dec6a3874645c2b6cc236052e85ae7d77cb3",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 98,
+        "1": 109,
+        "2": 120,
+        "3": 104,
+        "4": 126,
+        "5": 101,
+        "6": 110
+      },
+      "leaf_fingerprint": "939b0706fdf13b9e0e31e7a24801a74603adb31550dc4616793d58bb34e469ea",
+      "compile_statistics": {
+        "encoding_seconds": 0.0012883299496024847,
+        "teacher_seconds": 0.02777539100497961,
+        "optimize_seconds": 3.599129336187616,
+        "compile_seconds": 3.6302756699733436,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-2",
+      "row_indices_sha256": "3229a487917e4fc9480d90976742a0f682638ef0e196330ee1c8b5324037808d",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 118,
+        "1": 104,
+        "2": 100,
+        "3": 116,
+        "4": 114,
+        "5": 120,
+        "6": 96
+      },
+      "leaf_fingerprint": "b050e37aec46053ccaf260a9375c9d7b89245846c8dcc62b1a6204ecb0909ee5",
+      "compile_statistics": {
+        "encoding_seconds": 0.0012980420142412186,
+        "teacher_seconds": 0.027894942089915276,
+        "optimize_seconds": 3.6595589199569076,
+        "compile_seconds": 3.690823509125039,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-3",
+      "row_indices_sha256": "94b899a92de106479e028a8b45ea5d61e3098ba7f48d9616541da949c72c16a9",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 113,
+        "1": 104,
+        "2": 107,
+        "3": 122,
+        "4": 95,
+        "5": 119,
+        "6": 108
+      },
+      "leaf_fingerprint": "7b259a79ac1c5b27aa27284aa2b9ed29fa55f18b32f6b093bfada55e9d9e62de",
+      "compile_statistics": {
+        "encoding_seconds": 0.0013163289986550808,
+        "teacher_seconds": 0.027739295037463307,
+        "optimize_seconds": 3.5881894000340253,
+        "compile_seconds": 3.6193110139574856,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    }
+  ],
+  "encoder_max_features": 128,
+  "encoded_features": 8,
+  "teacher_context_rows": 3072,
+  "teacher_query_rows": 256,
+  "teacher_excludes_query_and_calibration": true,
+  "preprocessing_fit_partition": "calibration_only",
+  "elapsed_seconds": 14.73505702195689,
+  "protocol_id": "d47a60e494828f8e",
+  "episode_sha256": "b88039e369f4095ee73e587e5fa86a58753d2ea03266ff1dc41839c796a04652"
+}

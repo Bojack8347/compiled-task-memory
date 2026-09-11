@@ -1,0 +1,49 @@
+{
+  "openml_id": 24,
+  "name": "mushroom",
+  "source_parquet_sha256": "fcec88801f0566ce423e12d0d902b559bc8da96ef035b915170b2509cc5b189f",
+  "source_parquet": "results/review_revision/mechanism_confirmation/raw/openml_24.parquet",
+  "official_ignored_features": [],
+  "feature_names": [
+    "cap-shape",
+    "cap-surface",
+    "cap-color",
+    "bruises%3F",
+    "odor",
+    "gill-attachment",
+    "gill-spacing",
+    "gill-size",
+    "gill-color",
+    "stalk-shape",
+    "stalk-root",
+    "stalk-surface-above-ring",
+    "stalk-surface-below-ring",
+    "stalk-color-above-ring",
+    "stalk-color-below-ring",
+    "veil-type",
+    "veil-color",
+    "ring-number",
+    "ring-type",
+    "spore-print-color",
+    "population",
+    "habitat"
+  ],
+  "raw_rows": 8124,
+  "missing_target_rows_removed": 0,
+  "train_rows": 6499,
+  "test_rows": 1625,
+  "label_mapping": {
+    "e": 0,
+    "p": 1
+  },
+  "training_class_counts": [
+    3366,
+    3133
+  ],
+  "split_seed": 2027,
+  "train_cap": 16000,
+  "test_cap": 2000,
+  "training_positions_sha256": "6f08391ab235c1565f1f08fdf37c60a8128b3526990414482d3a7f40823f0c26",
+  "test_positions_sha256": "8b5c1351b0e0d5817cbb268963941a212bf08d63b0c128faaa042132aab8587d",
+  "mapping_rule": "Majority class in fixed capped training pool maps to0; lexical tie break."
+}

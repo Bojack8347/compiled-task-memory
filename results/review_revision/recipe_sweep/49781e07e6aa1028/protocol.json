@@ -1,0 +1,52 @@
+{
+  "version": "recipe_sweep_best_vs_best_v1",
+  "purpose": "per-objective selection of steps and learning rate on the held-out 15% partition",
+  "source_protocol": "da511c696d054bb4",
+  "checkpoint_sha256": "3c9aadaeddbf51462af8c0ee4b3ca3c697890f77e92318abbb0821b75261c392",
+  "fold": 0,
+  "max_train": 16000,
+  "test_cap": 2000,
+  "budget": 512,
+  "batch_size": 512,
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "steps_grid": [
+    25,
+    50,
+    100,
+    200,
+    400
+  ],
+  "lr_grid": [
+    0.01,
+    0.03,
+    0.1
+  ],
+  "spaces": [
+    "embedding",
+    "feature"
+  ],
+  "kl_weights": [
+    0.0,
+    1.0
+  ],
+  "validation_fraction": 0.15,
+  "validation_seed_offset": 171,
+  "selection": "argmax validation AUC within (dataset, seed, space, kl_weight); test AUC reported at that recipe",
+  "optimizer": "Adam, cosine decay to .05*lr over the run's own step budget, clip_grad_norm1, no early stop",
+  "minibatches": "one seeded stream (seed+481); a run of S steps uses its first S draws",
+  "teacher": "2-fold stratified OOF, reused from the source protocol when the split matches",
+  "evaluation_temperature": 0.8,
+  "timing_status": "diagnostic only; shards may share the GPU",
+  "source_sha256": {
+    "benchmark_recipe_sweep_revision.py": "87d7020a6cce657a6347e63576dffcb41aef5edd4dbfdabaa088cdbb29335333",
+    "tunetables_matched_runtime.py": "e3a0427f17fde6a722f13ddf3792c20094230eb0bf4e943faf19d9c30926255e",
+    "benchmark_matched_context_revision.py": "9dab1082ecb6db7a9ce35bef28fdc455846e82242e04a4e22ebb9cc12ed92d38",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835"
+  },
+  "torch": "2.11.0+cu130",
+  "numpy": "2.5.2"
+}

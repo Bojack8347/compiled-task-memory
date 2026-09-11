@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "generator": "./generate_learned_pilot_tables.py",
+  "generator_sha256": "2b47118edb56aa65de9c149ce8f435b8942f6f430624a3f2cb87ee448ede82ff",
+  "sources": [
+    {
+      "kind": "primary",
+      "summary": "./results/review_revision/learned_merge_pilot/evaluation/analysis/summary.json",
+      "input_directory": "./results/review_revision/learned_merge_pilot/evaluation",
+      "protocol_id": "dadbc01db07a183b",
+      "seeds": [
+        41,
+        42,
+        43
+      ],
+      "conditions": 48,
+      "metric_rows": 672,
+      "source_sha256": {
+        "./results/review_revision/learned_merge_pilot/evaluation/analysis/summary.json": "4428f0b974d2a1a06c8e41e8e759e61a66f814d5497dfd70048e26786f035184",
+        "./results/review_revision/learned_merge_pilot/evaluation/protocol.json": "df22afc7fcefc52cb218c6d33f25db7d7bff0554e7756f8244946324a937a6d1",
+        "./results/review_revision/learned_merge_pilot/evaluation/results.csv": "e1549ae24b7c18ceb476d27b79f9ce4281ee13f10cc3713f94cda796cf16abdf",
+        "./results/review_revision/learned_merge_pilot/evaluation/completion.json": "056098076812dc19777591a7feb3fbfc268676ec07f5b4faa5367a87561bd9fa",
+        "./results/review_revision/learned_merge_pilot/evaluation/fresh_process_completion.json": "c446b047aa66580344741646ab3ac47ed958ad017898242c2c7c42004a8b52c0",
+        "./results/review_revision/learned_merge_pilot/evaluation/fresh_process_protocol.json": "739445e1f05e8080a9bf48a0c35e4a128fddcb36241f032eda8ff54a2ed3a4ef",
+        "./results/review_revision/learned_merge_pilot/evaluation/fresh_process_verification.jsonl": "5bee3786246c283c8399d116c4f4d76ebe02d27386a6e334a2df378224673acd",
+        "./analyze_learned_merge_revision.py": "9289d8de09383405b99fb7a503e3b1b5c74ad505602601422b750210706abf3c",
+        "./results/review_revision/learned_merge_pilot/evaluation/independent_statistics_audit.json": "a6d3cc29e56e9ed90f14bfa591bc279573e8c35367d153782d099c1200d02472",
+        "./results/review_revision/learned_merge_pilot/evaluation/independent_probability_audit.json": "028a2bdb9115ae678860c67c96b5d33c2726453502b159b87bf59c50b068997c"
+      }
+    },
+    {
+      "kind": "variant",
+      "summary": "./results/review_revision/learned_merge_pilot/composition_stage1/analysis/summary.json",
+      "input_directory": "./results/review_revision/learned_merge_pilot/composition_stage1",
+      "protocol_id": "009355b67b8349ff",
+      "seeds": [
+        41
+      ],
+      "conditions": 16,
+      "metric_rows": 256,
+      "source_sha256": {
+        "./results/review_revision/learned_merge_pilot/composition_stage1/analysis/summary.json": "7da79030302d137502b2bd46c4d43a5cc3f6a0523e3cb70cf784c83da30d7b94",
+        "./results/review_revision/learned_merge_pilot/composition_stage1/protocol.json": "26bdda6b4eee86f1854259a1ea67daa6441ab3bacdcd51a27e8ce5d5a4df29f4",
+        "./results/review_revision/learned_merge_pilot/composition_stage1/results.csv": "80254171d99e0704860fe9bd1586a8f0144a35ded8b38cd7729b493549c71d05",
+        "./results/review_revision/learned_merge_pilot/composition_stage1/completion.json": "d2aa14b0f021ef2b31fd1cd5364f1bb19e47c96f4f4473f478de6b90ad72e2be",
+        "./results/review_revision/learned_merge_pilot/composition_stage1/fresh_process_completion.json": "3dff3c40d64d3868b03b32fb0721de6745a25ca5c3b53a587c5ad69d1933d96b",
+        "./results/review_revision/learned_merge_pilot/composition_stage1/fresh_process_protocol.json": "6cd8fcab10ebbe00aec6961bb69bfe5f8f11215b4607236e39220a65f1abb205",
+        "./results/review_revision/learned_merge_pilot/composition_stage1/fresh_process_verification.jsonl": "052434d7bfcb5fd6e050fe3f98cca5c7872c5857b033de308e82684bb8794a32",
+        "./analyze_composition_variant_revision.py": "2b4c1b2140df99e03b8f1461ea4f8be2bd28ad47bb8182e6529bf21a1c4bb06d",
+        "./results/review_revision/learned_merge_pilot/composition_stage1/independent_statistics_audit.json": "c94a2a7fab4974bdbb1dc1104fbad2df6b38512a87b0760870e7a02feeedf025",
+        "./results/review_revision/learned_merge_pilot/composition_stage1/independent_probability_audit.json": "af6d9731a25cc5ee79b13ce9e31bf89b07ec804709d854810c2739cc34e25fcd"
+      }
+    }
+  ],
+  "composition_included": true,
+  "composition_omission_reason": null,
+  "output": "./paper/learned_merge_tables.tex",
+  "output_sha256": "582a806e56a11e3effc837025c64b07a81a6f4fe2cc33ae2cb32d6414d556e1b",
+  "tables": 10,
+  "memory_units": "decimal MB, 10^6 bytes",
+  "averaging": "AUC, latencies, absolute costs and memory: dataset means (pilot seeds averaged first). Cost ratios: median of paired conditions.",
+  "partial_or_smoke_values_included": false
+}

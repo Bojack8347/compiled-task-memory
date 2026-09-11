@@ -1,0 +1,184 @@
+{
+  "dataset": "heloc",
+  "dataset_id": 46932,
+  "task_id": 363676,
+  "target": "RiskPerformance",
+  "previous_eight": false,
+  "source_paths": {
+    "parquet": ".cache/openml/org/openml/www/datasets/46932/dataset_46932.pq",
+    "description": ".cache/openml/org/openml/www/datasets/46932/description.xml",
+    "features": ".cache/openml/org/openml/www/datasets/46932/features.xml",
+    "task": ".cache/openml/org/openml/www/tasks/363676/task.xml",
+    "splits": ".cache/openml/org/openml/www/tasks/363676/datasplits.arff"
+  },
+  "source_sha256": {
+    "parquet": "65cec2870c8bebfcd83c3923a3486155955faf5d64e3fc5b8e0ff6630eb85531",
+    "description": "0752948da30238d5fa0042de86d76995f700563d61ad3147292a8b8ceb5edab3",
+    "features": "d5e2de2a7c25ec4efd135b1ee0c6273e06af6cc71a4cf21712709bbd2384ef6a",
+    "task": "ef1d831c1ebfb98f2a9392ae9b4574213fd12fb43a9c5661661fc7693515b75f",
+    "splits": "dfd1379141cb2ae455308031790883096c36a616437e469ac2681f0399c7a19b"
+  },
+  "n_classes": 2,
+  "n_train": 6972,
+  "n_test": 3487,
+  "n_evaluated_test": 2000,
+  "training_class_counts": [
+    3639,
+    3333
+  ],
+  "label_vocabulary": [
+    "Bad",
+    "Good"
+  ],
+  "eligible": true,
+  "reason": "eligible",
+  "conditions": [
+    {
+      "seed": 41,
+      "shard_sizes": [
+        1615,
+        1615,
+        1615,
+        1615
+      ],
+      "shard_class_counts": [
+        [
+          1615,
+          0
+        ],
+        [
+          1615,
+          0
+        ],
+        [
+          142,
+          1473
+        ],
+        [
+          0,
+          1615
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 1103,
+      "class_one_donors": 3088,
+      "requested_doses": {
+        "0.01": 16,
+        "0.05": 81
+      },
+      "available_doses": {
+        "0.01": 16,
+        "0.05": 81
+      }
+    },
+    {
+      "seed": 42,
+      "shard_sizes": [
+        1615,
+        1615,
+        1615,
+        1615
+      ],
+      "shard_class_counts": [
+        [
+          1615,
+          0
+        ],
+        [
+          1615,
+          0
+        ],
+        [
+          142,
+          1473
+        ],
+        [
+          0,
+          1615
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 1103,
+      "class_one_donors": 3088,
+      "requested_doses": {
+        "0.01": 16,
+        "0.05": 81
+      },
+      "available_doses": {
+        "0.01": 16,
+        "0.05": 81
+      }
+    },
+    {
+      "seed": 43,
+      "shard_sizes": [
+        1615,
+        1615,
+        1615,
+        1615
+      ],
+      "shard_class_counts": [
+        [
+          1615,
+          0
+        ],
+        [
+          1615,
+          0
+        ],
+        [
+          142,
+          1473
+        ],
+        [
+          0,
+          1615
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 1103,
+      "class_one_donors": 3088,
+      "requested_doses": {
+        "0.01": 16,
+        "0.05": 81
+      },
+      "available_doses": {
+        "0.01": 16,
+        "0.05": 81
+      }
+    }
+  ],
+  "train_global_positions_sha256": "6c2b8b62f3e68140206ea88488153a04f6a89306c14648f77f062bbb05d0dcce",
+  "test_selected_positions_sha256": "0749b3a4740387fa9190f10d9b968b6eb6ef8f04fc06870a4393ce115688af67",
+  "calibration_positions_sha256": "60b91f9460cc45a91f35bf6fa1a5b91f9c366475855e00d1acee11fdf9168d87",
+  "ignored_features": [],
+  "feature_names": [
+    "ExternalRiskEstimate",
+    "MSinceOldestTradeOpen",
+    "MSinceMostRecentTradeOpen",
+    "AverageMInFile",
+    "NumSatisfactoryTrades",
+    "NumTrades60Ever2DerogPubRec",
+    "NumTrades90Ever2DerogPubRec",
+    "PercentTradesNeverDelq",
+    "MSinceMostRecentDelq",
+    "MaxDelq2PublicRecLast12M",
+    "MaxDelqEver",
+    "NumTotalTrades",
+    "NumTradesOpeninLast12M",
+    "PercentInstallTrades",
+    "MSinceMostRecentInqexcl7days",
+    "NumInqLast6M",
+    "NumInqLast6Mexcl7days",
+    "NetFractionRevolvingBurden",
+    "NetFractionInstallBurden",
+    "NumRevolvingTradesWBalance",
+    "NumInstallTradesWBalance",
+    "NumBank2NatlTradesWHighUtilization",
+    "PercentTradesWBalance"
+  ],
+  "raw_target_missing": 0
+}

@@ -1,0 +1,22 @@
+% Original fixed-schedule rows from the locked smoothing control; selected row from the complete audited embedding schedule extension.
+\begin{table}[t]
+\centering\small
+\caption{Confidence-matched uniform smoothing (LS): 35 datasets, three seeds, $K=512$. The first four rows use 100 steps; the last selects each objective's steps and rate by validation AUC. Differences are AUC points with unadjusted 95\% dataset-bootstrap intervals. TabPFN v1 uses common raw-FP32 scoring; modern rows use fresh triplets.}
+\label{tab:teacher-control}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Backbone / space & LS AUC & KL--LS [95\% CI] & LS--CE [95\% CI] \\
+\midrule
+TabPFN\,v1, feature & 0.8087 & $+1.17\;[+0.75,+1.61]$ & $-0.47\;[-0.74,-0.22]$ \\
+TabPFN\,v1, embedding & 0.7984 & $+2.43\;[+1.44,+3.60]$ & $-0.59\;[-1.22,-0.03]$ \\
+TabDPT & 0.8113 & $+2.81\;[+1.82,+3.91]$ & $-0.58\;[-1.21,+0.0022]$ \\
+TabICLv2 & 0.8097 & $+3.48\;[+2.38,+4.72]$ & $-1.03\;[-1.72,-0.39]$ \\
+\midrule
+v1 embedding, selected & 0.8145 & $+1.22\;[+0.59,+2.00]$ & $-0.06\;[-0.41,+0.28]$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+CE+KL exceeds confidence-matched smoothing under the four fixed schedules (Table~\ref{tab:teacher-control}). Adding 1,575 embedding-space LS fits on the same TabPFN v1 step/rate grid lets all three objectives select independently. The teacher-minus-LS gain falls from $+2.43$ to $+1.22$ points ($[+0.59,+2.00]$, 27/35 dataset wins): tuning roughly halves the effect but does not eliminate it. Selected LS differs from CE by $-0.06$ ($[-0.41,+0.28]$), without establishing equivalence (Appendix~\ref{app:smoothing-schedule}).
+
+LS retains one OOF confidence aggregate and matches average correct-target mass and loss scale, but not teacher-target entropy. This tests information beyond task-average softening, not a unique mechanism or all smoothing alternatives; LS-minus-CE also changes loss scale. Feature-space LS and modern backbones remain unswept. Appendix~\ref{app:teacher-per-dataset} reports scoring sensitivity and retained numerical diagnostic failures.

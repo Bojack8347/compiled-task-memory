@@ -1,0 +1,29 @@
+\subsection{Additional quality comparisons}
+\label{app:quality}
+\input{modern_quality_table}
+\input{modern_quality_additional}
+\begin{table}[t]
+\centering\small
+\caption{Same TabPFN v1 checkpoint and learning pool, 35 tasks and three seeds. The four optimized factorial arms share $K=512$ and 100 steps. Full context uses the entire learning pool; the released NC recipe has its own schedule and is a secondary reference.}
+\label{tab:matched}
+\begin{tabular}{@{}lc@{}}\toprule
+Context / objective & Mean AUC \\\midrule
+Feature, CE & 0.8134 \\
+Feature, CE+KL & 0.8203 \\
+Embedding, CE & 0.8042 \\
+Embedding, CE+KL & 0.8226 \\\midrule
+Selected rows & 0.7963 \\
+Full context & 0.8218 \\
+Released TuneTables recipe, NC adaptation & 0.7098 \\\bottomrule
+\end{tabular}
+\end{table}
+\begin{table}[h]
+\centering\small
+\caption{Tree references for the clean 35-task classification comparison, seed 42. These use the shared ordinal/PCA preprocessing, 300-tree XGBoost or 1,000-iteration CatBoost, and ten trials for each tuned arm.}
+\begin{tabular}{@{}lcc@{}}\toprule
+Model & Default mean AUC & Tuned mean AUC \\\midrule
+XGBoost & 0.8268 & 0.8485 \\
+CatBoost & 0.8467 & 0.8458 \\\bottomrule
+\end{tabular}
+\end{table}
+TabDPT CE+KL minus default XGBoost is $+1.19$ points ($[-0.16,+2.44]$), versus $+1.79$ ($[+0.94,+2.76]$) for TabICLv2. Against default CatBoost, the differences are $-0.81$ ($[-1.60,-0.16]$) and $-0.20$ ($[-0.64,+0.20]$); against tuned CatBoost, $-0.71$ ($[-1.61,+0.08]$) and $-0.11$ ($[-0.76,+0.55]$). The intervals crossing zero are uncertainty statements, not equivalence tests.

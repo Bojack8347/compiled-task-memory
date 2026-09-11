@@ -1,0 +1,54 @@
+{
+  "version": "anchored_composition_artifact_verification_v1",
+  "protocol_id": "009355b67b8349ff",
+  "experiment_protocol_id": "009355b67b8349ff",
+  "source_directory": "./results/review_revision/merge_diagnostic",
+  "paired_source_directory": "./results/review_revision/learned_merge_pilot/composition_stage1/sources",
+  "smoke": false,
+  "datasets": [
+    "APSFailure",
+    "Amazon_employee_access",
+    "Bank_Customer_Churn",
+    "Diabetes130US",
+    "E-CommereShippingData",
+    "GiveMeSomeCredit",
+    "HR_Analytics_Job_Change_of_Data_Scientis",
+    "NATICUSdroid"
+  ],
+  "seeds": [
+    41
+  ],
+  "orders": [
+    "iid",
+    "classsorted"
+  ],
+  "states": [
+    "fourth_arrival",
+    "after_removal"
+  ],
+  "expected_conditions": 16,
+  "expected_artifacts": 32,
+  "expected_source_leaves": 128,
+  "prefixes": [
+    128,
+    256,
+    512
+  ],
+  "tolerance": 1e-06,
+  "merger_precision": "cuda_bfloat16_rebuild_cpu_full_precision_v1",
+  "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+  "backbone_sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+  "experiment_protocol_sha256": "26bdda6b4eee86f1854259a1ea67daa6441ab3bacdcd51a27e8ce5d5a4df29f4",
+  "results_sha256": "80254171d99e0704860fe9bd1586a8f0144a35ded8b38cd7729b493549c71d05",
+  "expected_grid_sha256": "6f16454c44a2b7aacff6b3da0ec7f17d44d0b7ad50ceda6a9f344b7387eeb278",
+  "source_sha256": {
+    "verify_composition_variant_revision.py": "108b60091f3f7a5674f55d3a0c59fe127757ee831532d2df6ae9272e76fa3099",
+    "verify_learned_merge_revision.py": "75e5059a0b6980b7b5c22235ac73e89c601329fea158196f6c55e1029a38af2b",
+    "learned_deployment_memory_bf16_revision.py": "c55f1900249b452c0a102df4c16b9e1639959c4487e828af27b2e3d77b184a67",
+    "learned_deployment_memory_revision.py": "d42fdf3cb6f59c190a077b379b2f03c6d26d4964637ece94be93ce74c32aba36",
+    "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74"
+  },
+  "loaded_training_dataset": false,
+  "heldout_probe_only": true,
+  "scope": "Saved paired ordinary/mapped leaf artifacts, fitted fixed calibration, immutable manifests, shared weights and held-out probes only; no leaf optimizer or training dataset access."
+}

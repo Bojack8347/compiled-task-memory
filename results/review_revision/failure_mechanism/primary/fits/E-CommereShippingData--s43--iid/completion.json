@@ -1,0 +1,50 @@
+{
+  "immutable_smoke": null,
+  "condition_key": "E-CommereShippingData--s43--iid",
+  "dataset": "E-CommereShippingData",
+  "order": "iid",
+  "seed": 43,
+  "fixture": {
+    "file": "results/review_revision/failure_mechanism/prepared/E-CommereShippingData--s43--iid.npz",
+    "sha256": "d93af3d79a74adb7ecce3e2969cd1653e1ca661b6c11bbd7e03268b6c2ac56e5",
+    "metadata_sha256": "d4e3eeee795e70ab5c427f7074c782ea2cdf171e340d23a69a8cd784a2842489"
+  },
+  "teacher": {
+    "mean_correct_probability": 0.6365678310394287,
+    "entropy": 0.5030438899993896,
+    "mean_mixed_target_correct_probability": 0.8182839155197144,
+    "shard_n_classes_present": 2,
+    "local_panel_n_classes_present": 2,
+    "shard_class_counts": [
+      687,
+      1018
+    ],
+    "local_initialization_overlap": 158,
+    "sample_sha256": "8d48a3f520e59b41642d5d2fd01ba7806385980f40147077b9cac922e699c544",
+    "sampled_prefix_sha256": "82a7ca900876273c04ebaa51b1a23c1ac29a5efdbd0c758709af5f0d33d34f09"
+  },
+  "initial_prediction_max_error": 0.0,
+  "arms": [
+    "kl_nested",
+    "ce2_nested",
+    "kl_fixed512",
+    "ce2_fixed512",
+    "kl_nested_lr003",
+    "kl_nested_replay"
+  ],
+  "files": {
+    "kl_nested_replay.npz": "1febcd9763867c3b62c3ebab2996bc2f03eab29e9bc54537db680c7e8de11db9",
+    "kl_nested.npz": "090596af832a04ddeff25d6f15f4a942b7b37ca9a3f548535c97b67a0b1b08e2",
+    "kl_nested.json": "90aaaaa37dcbe8b5410b62a2da1cf2b95fdcb63a41708aa30a0cb8bf16897e9e",
+    "kl_nested_lr003.npz": "4bdd6818d8199f27ae5eb5c7230833f6d1b62295cd4f4a3aa3e2d34f4ae0eb73",
+    "ce2_fixed512.npz": "18de334465495bea3108ea14737a466fb3317f5f54bf577e069b4ea1bb7ef922",
+    "kl_nested_lr003.json": "58dc0889b184f0d4ceee1fcb02632bb34e4933c7b8cbd236a4ff4ee3c76be34c",
+    "kl_fixed512.json": "f3a7fc33d6b8b157f2ce7bbf9295e26eff7c4f815dad7c30541068c908923515",
+    "kl_fixed512.npz": "fd3bdde03adc92aa1472a06bcdaa011b256b7dec82a6c22e56eb78c0fd384395",
+    "ce2_nested.json": "3cdc0b7b9057d8a20126617cc86a293d7107fe8a1fa539fd33e6ff0cc2679e0d",
+    "kl_nested_replay.json": "da93e8230bc4d286fb94243c4318095ca8e3a7b517337e2e4c75dca1ac82d44c",
+    "inputs.npz": "43d953a5290f104c5536400f0abb59f77d018b0e2926404ac0da39749ff6cbda",
+    "ce2_nested.npz": "08c5f29e4a0e908f272938ee24ee1686657badb17036b05509f1ddb48cfb8942",
+    "ce2_fixed512.json": "77e63361f2654470c752de08799672dd2f727ea60dd1327acd8cc9d42fb8e6c0"
+  }
+}

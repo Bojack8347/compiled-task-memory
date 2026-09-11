@@ -1,0 +1,38 @@
+\subsection{Root and full-leaf serving from saved artifacts}
+\label{app:root-union-serving}
+
+The original same-leaf diagnostic recorded the following quality comparisons. Every entry averages three seeds within each of eight datasets; root and union share all four saved leaves, while joint compilation and full context are freshly evaluated references from that diagnostic. They are distinct fits from the earlier combined workload.
+
+\begin{table}[t]
+\centering\scriptsize
+\caption{Full-leaf merge diagnostic (8 real tasks, 3 seeds). Mean AUC; the union uses four times the root budget.}
+\label{tab:merge-diagnostic}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Arrival & Merged 512 & Union 2,048 & Joint 512 & Full context \\
+\midrule
+IID & 0.7986 & 0.8110 & 0.8147 & 0.8384 \\
+Class-sorted & 0.7741 & 0.7923 & 0.8154 & 0.8379 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Operational union representation.} The later serving study loads those 48 saved artifacts without fitting any model or preprocessing. The union stores the four 512-slot leaves once in a contiguous FP32 array, their labels, shard offsets and identities, and the same fixed encoder. Shards are views into this single array; no duplicate root or per-query concatenation is retained. Removing a shard allocates compact surviving arrays so that no backing storage retains the removed slots. The original root representation retains all four leaves plus its separate 512-slot root. Both satisfy the retention contract, including its allowance for labels and derived representations.
+
+\textbf{Paired raw-query timing.} Each of the 48 conditions uses identical held-out raw inputs for both serving modes: the first row for $B=1$, and the first 1,000 rows of the original deterministic capped test set for $B=1000$. Every task supplies 1,000 distinct held-out rows. The shared GB10 backbone is loaded, with the original BF16 policy, 1,024-query internal chunk and ten CPU threads. After two warmups, five synchronized calls alternate arm order; preprocessing, row encoding and prediction are timed together. Each condition contributes its median, then the table reports the median across its 24 dataset--seed cells. No training or competing GPU benchmark runs during timing. Test frames are separate benchmark fixtures, not serving-artifact state.
+
+\begin{table}[h]
+\centering\small
+\caption{Fresh serving and structural-removal measurements from the diagnostic artifacts. Medians across 24 conditions per arrival order. Removal includes compact copying or root reconstruction and device synchronization, excluding preparation of an identical starting copy, disk commits and backbone loading.}
+\label{tab:root-union-extra-costs}
+\begin{tabular}{@{}llrrr@{}}\toprule
+Order & Serving mode & Raw $B=1$ (ms) & Raw $B=1000$ (ms) & Removal (ms) \\\midrule
+IID & Cached root + leaves & 15.04 & 22.13 & 1.791 \\
+IID & Full-leaf union & 32.40 & 43.25 & 0.026 \\
+Class-sorted & Cached root + leaves & 14.63 & 22.05 & 1.792 \\
+Class-sorted & Full-leaf union & 32.28 & 43.19 & 0.026 \\\bottomrule
+\end{tabular}
+\end{table}
+
+
+\textbf{State and checks.} Median retained state is 5,261,207 bytes for leaves plus root and 4,210,583 bytes for union, excluding the shared backbone and inference workspace. The difference is one 512-slot tensor/label array. An on-demand root is untested. All 48 root/union pairs and both removal reconstructions reproduce saved probe predictions exactly. Measurement sources and all repeats are under \nolinkurl{paper/revision_2026_09_08_comments/root_union_serving}. These fresh timings do not replace the original workload's 2.291\,ms removal result.

@@ -1,0 +1,62 @@
+{
+  "config": {
+    "train_episodes": 4,
+    "validation_episodes": 4,
+    "calibration_rows": 512,
+    "pool_rows": 2048,
+    "query_rows": 256,
+    "leaf_steps": 2,
+    "steps": 3,
+    "validate_every": 1,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "warmup_steps": 1,
+    "cosine_floor": 0.05,
+    "merger_gradient_clip_norm": 5.0,
+    "seed": 2027,
+    "levels": [
+      128,
+      256,
+      512
+    ],
+    "betas": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "smoke": true,
+    "selection": "equal-episode mean synthetic-validation CE+KL at512; tie within1e-6 selects smallerbeta",
+    "root_training": "uniform randomprefix128/256/512, beta1,256queryrows; no benchmark data",
+    "synthetic_features": [
+      8,
+      16,
+      32,
+      64,
+      128,
+      160
+    ],
+    "synthetic_classes": "2-10; moons binary",
+    "synthetic_categorical_fraction": 0.2,
+    "synthetic_missing_rate": 0.02,
+    "initialization": "fresh3layer SlotCompiler; no historical warmstart"
+  },
+  "source_sha256": {
+    "learned_merge_training_revision.py": "7b51d1a7d444790cff8adbff2e9c754324211599c3e55060a2711e65bd813ab1",
+    "learned_deployment_memory_revision.py": "d42fdf3cb6f59c190a077b379b2f03c6d26d4964637ece94be93ce74c32aba36",
+    "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+    "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+    "slot_compiler.py": "53d22fbdce0f8510ab184815d5ea604959e194ad6682a87c2f3af4a9224a6949",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+    "train_exit_adapter_distillation.py": "2beee03418c22acd2367398f68ffab642f8d10ddc85c00d33ecc34b415bb901e"
+  },
+  "torch": "2.11.0+cu130",
+  "numpy": "2.5.2",
+  "sklearn": "1.6.1",
+  "train_seed_base": 73000000,
+  "validation_seed_base": 74000000,
+  "scope": "synthetic-only adaptation;2/4shard training;3surviving-leaf evaluation is interpolation",
+  "calibration": "only fixed512 calibration fits frame/PCA/scaling/clipping/normalization; excludedfromteacher andleaves",
+  "auxiliary_queries": "disjointfromcalibration andallcontext; teacher targets usefullcontextpool only",
+  "protocol_id": "e71308d4a80743e5"
+}

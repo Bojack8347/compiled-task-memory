@@ -1,0 +1,5 @@
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/deployment_performance.pdf}
+\caption{Optimization gains depend on partition and prediction context. A leaf is one batch's memory; roots select 512 slots from the leaves, while full leaf unions concatenate all surviving memories (2,048 slots at arrival; 1,536 after removal). All 16 primary compiled-minus-encoded endpoint contrasts have unadjusted 95\% paired dataset-bootstrap intervals after averaging three seeds. Cohorts remain separate. Table~\ref{tab:encoded-selection} reports absolute AUC, storage and latency.}
+\label{fig:deployment-performance}
+\end{figure}

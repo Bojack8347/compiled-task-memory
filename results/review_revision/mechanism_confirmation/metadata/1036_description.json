@@ -1,0 +1,31 @@
+{
+  "data_set_description": {
+    "id": "1036",
+    "name": "sylva_agnostic",
+    "version": "1",
+    "description": "**Author**: [Isabelle Guyon](isabelle@clopinet.com)  \n**Source**: [Agnostic Learning vs. Prior Knowledge Challenge](http://www.agnostic.inf.ethz.ch)  \n**Please cite**: None\n\n\nDataset from the Agnostic Learning vs. Prior Knowledge Challenge (http://www.agnostic.inf.ethz.ch), which consisted of 5 different datasets (SYLVA, GINA, NOVA, HIVA, ADA). The purpose of the challenge was to check if the performance of domain-specific feature engineering (prior knowledge) can be met by algorithms that were trained on data without any domain-specific knowledge (agnostic). For the latter, the data was anonymised and preprocessed in a way that makes them uninterpretable. \n\nThis dataset contains the agnostic (smashed) version of a data set from the Remote Sensing and GIS Program of Colorado State University for the time span June 2005 - September 2006. A Similar, raw and not-agnostic data set is termed __Covertype Dataset__ and can be found in the [UCI Database](https://archive.ics.uci.edu/ml/datasets/covertype).\n\nModified by TunedIT (converted to ARFF format)\n\n\n\n### Topic\n\nThe task of SYLVA is to classify forest cover types. The forest cover type for 30 x 30\nmeter cells is obtained from US Forest Service (USFS) Region 2 Resource Information\nSystem &#40;RIS&#41; data. We brought it back to a two-class classification problem (classifying\nPonderosa pine vs. everything else). The \u201cagnostic data\u201d consists in 216 input variables.\nEach pattern is composed of 4 records: 2 true records matching the target and 2 records\npicked at random. Thus \u00bd of the features are distracters. The \u201cprior knowledge data\u201d is\nidentical to the \u201cagnostic data\u201d, except that the distracters are removed and the identity of\nthe features is revealed.\n\n### Description \n\nData type: non-sparse\nNumber of features: 216\nNumber of examples and check-sums:\nPos_ex Neg_ex Tot_ex Check_sum\nTrain   805 12281 13086 238271607.00\nValid    81  1228  1309 23817234.00\n\n\nThis dataset contains samples from both training and validation datasets.\n\n### Source\n\nOriginal owners: \nRemote Sensing and GIS Program\nDepartment of Forest Sciences\nCollege of Natural Resources\nColorado State University\nFort Collins, CO 80523\n(contact Jock A. Blackard, jblackard/wo_ftcol@fs.fed.us\nor Dr. Denis J. Dean, denis@cnr.colostate.edu)\nJock A. Blackard\nUSDA Forest Service\n3825 E. Mulberry\nFort Collins, CO 80524 USA\njblackard/wo_ftcol@fs.fed.us",
+    "description_version": "1",
+    "format": "ARFF",
+    "upload_date": "2014-10-06T23:55:56",
+    "licence": "Public",
+    "url": "https://openml.org/data/v1/download/53919/sylva_agnostic.arff",
+    "parquet_url": "https://data.openml.org/datasets/0000/1036/dataset_1036.pq",
+    "file_id": "53919",
+    "default_target_attribute": "label",
+    "tag": [
+      "mythbusting_1",
+      "OpenML100",
+      "study_1",
+      "study_123",
+      "study_14",
+      "study_15",
+      "study_20",
+      "study_34",
+      "study_41"
+    ],
+    "visibility": "public",
+    "status": "deactivated",
+    "processing_date": "2020-11-20 20:46:39",
+    "md5_checksum": "f33e876c937d70387e5e0d2a4308bbf6"
+  }
+}

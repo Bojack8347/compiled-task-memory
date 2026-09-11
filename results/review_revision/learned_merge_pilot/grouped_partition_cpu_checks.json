@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "command": ".venv_tt/bin/python test_grouped_merge_confirmation_partition.py",
+  "manifest_sha256": "b646bf549d3f6a6ce83184e4ac3a65cdeceae994f10f97c2d056711e9952ff87",
+  "partition_cases": 24,
+  "datasets": 4,
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "orders": [
+    "grouped",
+    "iid"
+  ],
+  "deterministic_grouped_replays": 12,
+  "invalid_input_rejections": 5,
+  "assertions": [
+    "exact recorded calibration and leaf position hashes",
+    "intact natural groups in grouped order",
+    "same calibration, quarantine, retained pool and corresponding block sizes for IID",
+    "all training positions covered exactly once",
+    "global class vocabulary and recorded training class feasibility",
+    "raw-frame and training-label mutation rejection",
+    "test-label access blocked by proxy",
+    "preprocessing fitting blocked by mock"
+  ],
+  "model_fitting_or_inference": false,
+  "source_sha256": {
+    "grouped_merge_confirmation_partition.py": "8fe49a53a8447f335e7fba27b3ea98259e27ffe15a29b8ba32ccd6fb65af2370",
+    "test_grouped_merge_confirmation_partition.py": "96d27b95d49927d965f609dc6382b6e05768dd5698c16215eda36c5052fef711"
+  }
+}

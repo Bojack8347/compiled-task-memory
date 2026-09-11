@@ -1,0 +1,169 @@
+{
+  "passed": true,
+  "preserved_old_sources_and_artifacts": {
+    "train_merge_operator.py": true,
+    "generate_merge_cache.py": true,
+    "generate_oracle_slots.py": true,
+    "train_slot_compiler.py": true,
+    "train_exit_adapter_distillation.py": true,
+    "slot_compiler.py": true,
+    "results/merge_operator_v2.pt": true,
+    "results/merge_operator_v2_metadata.json": true,
+    "results/merge_operator_v2_history.csv": true,
+    "results/merge_cache/meta.json": true,
+    "results/oracle_cache/meta.json": true,
+    "deployment_memory_revision.py": true,
+    "benchmark_deployment_revision.py": true,
+    "frame_preprocessing.py": true,
+    "latent_context_runtime.py": true
+  },
+  "new_sources_match_successful_smoke": {
+    "learned_merge_training_revision.py": true,
+    "learned_deployment_memory_revision.py": true,
+    "deployment_memory_revision.py": true,
+    "latent_context_runtime.py": true,
+    "slot_compiler.py": true,
+    "frame_preprocessing.py": true,
+    "train_exit_adapter_distillation.py": true
+  },
+  "full_training_config": {
+    "train_episodes": 64,
+    "validation_episodes": 16,
+    "calibration_rows": 512,
+    "pool_rows": 3072,
+    "query_rows": 256,
+    "leaf_steps": 100,
+    "steps": 1500,
+    "validate_every": 150,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "warmup_steps": 100,
+    "cosine_floor": 0.05,
+    "merger_gradient_clip_norm": 5.0,
+    "seed": 2027,
+    "levels": [
+      128,
+      256,
+      512
+    ],
+    "betas": [
+      0.0,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "smoke": false,
+    "selection": "equal-episode mean synthetic-validation CE+KL at512; tie within1e-6 selects smallerbeta",
+    "root_training": "uniform randomprefix128/256/512, beta1,256queryrows; no benchmark data",
+    "synthetic_features": [
+      8,
+      16,
+      32,
+      64,
+      128,
+      160
+    ],
+    "synthetic_classes": "2-10; moons binary",
+    "synthetic_categorical_fraction": 0.2,
+    "synthetic_missing_rate": 0.02,
+    "initialization": "fresh3layer SlotCompiler; no historical warmstart"
+  },
+  "planned_episodes": 80,
+  "planned_leaves": 240,
+  "class_count_support": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "episode_grid_and_class_coverage": [
+    {
+      "partition": "train",
+      "order": "iid",
+      "n_shards": 2,
+      "episodes": 16,
+      "leaves": 32,
+      "missing_class_leaves": 0,
+      "leaves_without_class0": 0
+    },
+    {
+      "partition": "train",
+      "order": "classsorted",
+      "n_shards": 2,
+      "episodes": 16,
+      "leaves": 32,
+      "missing_class_leaves": 31,
+      "leaves_without_class0": 16
+    },
+    {
+      "partition": "train",
+      "order": "iid",
+      "n_shards": 4,
+      "episodes": 16,
+      "leaves": 64,
+      "missing_class_leaves": 0,
+      "leaves_without_class0": 0
+    },
+    {
+      "partition": "train",
+      "order": "classsorted",
+      "n_shards": 4,
+      "episodes": 16,
+      "leaves": 64,
+      "missing_class_leaves": 63,
+      "leaves_without_class0": 41
+    },
+    {
+      "partition": "validation",
+      "order": "iid",
+      "n_shards": 2,
+      "episodes": 4,
+      "leaves": 8,
+      "missing_class_leaves": 0,
+      "leaves_without_class0": 0
+    },
+    {
+      "partition": "validation",
+      "order": "classsorted",
+      "n_shards": 2,
+      "episodes": 4,
+      "leaves": 8,
+      "missing_class_leaves": 8,
+      "leaves_without_class0": 4
+    },
+    {
+      "partition": "validation",
+      "order": "iid",
+      "n_shards": 4,
+      "episodes": 4,
+      "leaves": 16,
+      "missing_class_leaves": 0,
+      "leaves_without_class0": 0
+    },
+    {
+      "partition": "validation",
+      "order": "classsorted",
+      "n_shards": 4,
+      "episodes": 4,
+      "leaves": 16,
+      "missing_class_leaves": 15,
+      "leaves_without_class0": 9
+    }
+  ],
+  "disjoint_train_validation_seeds": true,
+  "unique_calibration_digests": 80,
+  "all_within_episode_partitions_disjoint": true,
+  "selection_checks": [
+    "beta grid0,.25,.5,1 evaluated only on synthetic validation at all3prefixes",
+    "checkpoint/beta score is equal-episode CE+KL at512",
+    "step0 and every150step checkpoint retained;1e-6 ties select smallerbeta",
+    "beta0 exactly baseline, recorded as identity_selected, no learned gain claim",
+    "no benchmark-target-data loader invoked by synthetic preparation or train path"
+  ],
+  "test_evidence": "training_cpu_tests.log:4passed; training_smoke:8episodes24leaves3nonzero-gradientsteps4validationcheckpoints; safe checkpoint load passed"
+}

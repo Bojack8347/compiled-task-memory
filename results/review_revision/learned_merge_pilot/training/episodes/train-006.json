@@ -1,0 +1,145 @@
+{
+  "partition": "train",
+  "index": 6,
+  "seed": 73000006,
+  "n_shards": 4,
+  "order": "iid",
+  "family": "classification",
+  "n_features_raw": 160,
+  "n_classes": 4,
+  "calibration_rows": 512,
+  "pool_rows": 3072,
+  "query_rows": 256,
+  "categorical_columns": [
+    127,
+    83,
+    145,
+    110,
+    139,
+    140,
+    157,
+    108,
+    88,
+    51,
+    117,
+    42,
+    158,
+    118,
+    155,
+    48,
+    68,
+    146,
+    19,
+    55,
+    64,
+    46,
+    133,
+    151,
+    20,
+    148,
+    9,
+    15,
+    106,
+    113,
+    3,
+    92
+  ],
+  "missing_rate": 0.02,
+  "raw_frame_sha256": "871e5e601b25c0292ba4e9a1b34fe5c02a3f26eff0e06776977bbfe5e74ba3b7",
+  "labels_sha256": "19f58915348c6abf78ec4699a8cf92a733a458346b844a4a570fa298bc7f7973",
+  "calibration_sha256": "5b3803533fc89bae5155210088a4733abfa8a8be4c2f885c53bc6c1e41d52d49",
+  "pool_sha256": "21d2eda775005b86a5d3e7a8fd784577dbc7476fb1df4e099ece498192ffbd9b",
+  "query_sha256": "c92c7a42e5193aa0c24bafe7da1252b7e56d4997cf72b2c31dab890b5fb0f72e",
+  "partition_disjoint": true,
+  "shards": [
+    {
+      "leaf_id": "batch-0",
+      "row_indices_sha256": "1ddde0e1c342846e6dccb1bd5ec17d5f3f00ce9f58a2ac121d32817c19c0e4a0",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 196,
+        "1": 198,
+        "2": 183,
+        "3": 191
+      },
+      "leaf_fingerprint": "619c8b37507fdefc368b56b0b99c38a809a7cf9863d6c57aeba4b56be6272ad9",
+      "compile_statistics": {
+        "encoding_seconds": 0.010164875071495771,
+        "teacher_seconds": 0.0300683060195297,
+        "optimize_seconds": 3.726195565890521,
+        "compile_seconds": 3.768517073011026,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-1",
+      "row_indices_sha256": "40690b853a161213d5bc4b63baef9dffb4747b654a86e32757d2f981e4c52bf8",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 190,
+        "1": 177,
+        "2": 203,
+        "3": 198
+      },
+      "leaf_fingerprint": "f046c39974cecf0282981f86c222ea494de7269817ff3fb30fda87d34420c78a",
+      "compile_statistics": {
+        "encoding_seconds": 0.009731949074193835,
+        "teacher_seconds": 0.028767224866896868,
+        "optimize_seconds": 3.794938914012164,
+        "compile_seconds": 3.8355178378988057,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-2",
+      "row_indices_sha256": "f81f86e842f7df6cdb9a64e225e5bcc38b517e58004b8457ca366e38c17d26f8",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 196,
+        "1": 203,
+        "2": 196,
+        "3": 173
+      },
+      "leaf_fingerprint": "ed7a5f516379c587258b8370726ac0ea5d89c330a2ecb1f84ad2facc20e4f6a2",
+      "compile_statistics": {
+        "encoding_seconds": 0.010027372045442462,
+        "teacher_seconds": 0.029468454187735915,
+        "optimize_seconds": 3.802633925108239,
+        "compile_seconds": 3.844237803015858,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-3",
+      "row_indices_sha256": "11563f037bfddd035dc42c65acdf3396f116665f71781af8a83984efdf9cd1c8",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 179,
+        "1": 190,
+        "2": 192,
+        "3": 207
+      },
+      "leaf_fingerprint": "e8b4f92466911e8229f19c91aa0fb6da33beec22a39ccaddb1b41cec0b3c27d2",
+      "compile_statistics": {
+        "encoding_seconds": 0.009787629125639796,
+        "teacher_seconds": 0.029991683084517717,
+        "optimize_seconds": 3.8010760569013655,
+        "compile_seconds": 3.842937709065154,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    }
+  ],
+  "encoder_max_features": 128,
+  "encoded_features": 128,
+  "teacher_context_rows": 3072,
+  "teacher_query_rows": 256,
+  "teacher_excludes_query_and_calibration": true,
+  "preprocessing_fit_partition": "calibration_only",
+  "elapsed_seconds": 15.5461882869713,
+  "protocol_id": "d47a60e494828f8e",
+  "episode_sha256": "fb99738e04d7c9321f01a6bf8d03657809e46865c3d334d1aed6c98848e0afda"
+}

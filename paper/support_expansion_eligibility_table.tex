@@ -1,0 +1,89 @@
+% Generated solely from the sealed support-expansion eligibility manifest.
+% Source SHA256: 749fb92656d8cb4eff84145388aa32d301e88ddd0ed7628153aa951cd70f4f3a
+\begin{table}[t]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Eligibility of all 35 benchmark tasks for the fixed binary support intervention. Twenty tasks qualify: eight original tasks and twelve additions. Seven targets are excluded as multiclass; eight binary tasks have insufficient rows for four distinct 512-slot initializers after reserving 512 calibration rows. Training counts include calibration and use the official fold-0 split and 16,000-row cap. Selection uses no intervention outcomes.}
+\label{tab:support-expansion-eligibility}
+\begin{tabular}{@{}p{.46\linewidth}rrl@{}}
+\toprule
+Dataset & Classes & Training rows & Eligibility \\
+\midrule
+% Canonical task: APSFailure
+APSFailure & 2 & 16,000 & Original eight \\
+% Canonical task: Amazon_employee_access
+Amazon employee access & 2 & 16,000 & Original eight \\
+% Canonical task: Bank_Customer_Churn
+Bank customer churn & 2 & 6,666 & Original eight \\
+% Canonical task: Bioresponse
+Bioresponse & 2 & 2,500 & Excluded: small shards \\
+% Canonical task: Diabetes130US
+Diabetes130US & 2 & 16,000 & Original eight \\
+% Canonical task: E-CommereShippingData
+E-commerce shipping & 2 & 7,332 & Original eight \\
+% Canonical task: Fitness_Club
+Fitness club & 2 & 1,000 & Excluded: small shards \\
+% Canonical task: GiveMeSomeCredit
+GiveMeSomeCredit & 2 & 16,000 & Original eight \\
+% Canonical task: HR_Analytics_Job_Change_of_Data_Scientis
+HR analytics job change & 2 & 12,772 & Original eight \\
+% Canonical task: Is-this-a-good-customer
+Is this a good customer? & 2 & 1,148 & Excluded: small shards \\
+% Canonical task: MIC
+MIC & 8 & 1,132 & Excluded: multiclass \\
+% Canonical task: Marketing_Campaign
+Marketing campaign & 2 & 1,493 & Excluded: small shards \\
+% Canonical task: NATICUSdroid
+NATICUSdroid & 2 & 4,994 & Original eight \\
+% Canonical task: SDSS17
+SDSS17 & 3 & 16,000 & Excluded: multiclass \\
+% Canonical task: bank-marketing
+bank-marketing & 2 & 16,000 & Added twelve \\
+% Canonical task: churn
+churn & 2 & 3,333 & Added twelve \\
+% Canonical task: coil2000_insurance_policies
+coil2000 insurance policies & 2 & 6,548 & Added twelve \\
+% Canonical task: credit-g
+credit-g & 2 & 666 & Excluded: small shards \\
+% Canonical task: credit_card_clients_default
+Credit-card default & 2 & 16,000 & Added twelve \\
+% Canonical task: customer_satisfaction_in_airline
+Airline customer satisfaction & 2 & 16,000 & Added twelve \\
+% Canonical task: hazelnut-spread-contaminant-detection
+Hazelnut contaminant detection & 2 & 1,600 & Excluded: small shards \\
+% Canonical task: heloc
+heloc & 2 & 6,972 & Added twelve \\
+% Canonical task: hiva_agnostic
+hiva agnostic & 3 & 2,563 & Excluded: multiclass \\
+% Canonical task: in_vehicle_coupon_recommendation
+In-vehicle coupon recommendation & 2 & 8,456 & Added twelve \\
+% Canonical task: jm1
+jm1 & 2 & 7,256 & Added twelve \\
+% Canonical task: kddcup09_appetency
+kddcup09 appetency & 2 & 16,000 & Added twelve \\
+% Canonical task: maternal_health_risk
+Maternal health risk & 3 & 676 & Excluded: multiclass \\
+% Canonical task: online_shoppers_intention
+Online shoppers intention & 2 & 8,220 & Added twelve \\
+% Canonical task: polish_companies_bankruptcy
+Polish companies bankruptcy & 2 & 3,940 & Added twelve \\
+% Canonical task: qsar-biodeg
+qsar-biodeg & 2 & 702 & Excluded: small shards \\
+% Canonical task: seismic-bumps
+seismic-bumps & 2 & 1,722 & Excluded: small shards \\
+% Canonical task: splice
+splice & 3 & 2,126 & Excluded: multiclass \\
+% Canonical task: students_dropout_and_academic_success
+Student dropout and success & 3 & 2,949 & Excluded: multiclass \\
+% Canonical task: taiwanese_bankruptcy_prediction
+Taiwanese bankruptcy prediction & 2 & 4,546 & Added twelve \\
+% Canonical task: website_phishing
+Website phishing & 3 & 902 & Excluded: multiclass \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+All included tasks have a pure class-0 first shard and sufficient non-initializer rows and later-shard donors for both rounded 1\% and 5\% swaps in all three seeds. The 18-task sensitivity subset omits churn and Polish companies bankruptcy, which fall below the original cohort\textquotesingle{}s 4,000-row selection cutoff.
+\end{minipage}
+\end{table}

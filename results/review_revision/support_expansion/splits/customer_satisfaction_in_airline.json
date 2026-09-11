@@ -1,0 +1,182 @@
+{
+  "dataset": "customer_satisfaction_in_airline",
+  "dataset_id": 46920,
+  "task_id": 363628,
+  "target": "satisfaction",
+  "previous_eight": false,
+  "source_paths": {
+    "parquet": ".cache/openml/org/openml/www/datasets/46920/dataset_46920.pq",
+    "description": ".cache/openml/org/openml/www/datasets/46920/description.xml",
+    "features": ".cache/openml/org/openml/www/datasets/46920/features.xml",
+    "task": ".cache/openml/org/openml/www/tasks/363628/task.xml",
+    "splits": ".cache/openml/org/openml/www/tasks/363628/datasplits.arff"
+  },
+  "source_sha256": {
+    "parquet": "fe1e17384dba5214792d92b2a32786374730726f9fcf384cfd55b37f7912990b",
+    "description": "6ae13d079088138c559e7211956800cdb9b2333873ab408444e6cf1a05c633ee",
+    "features": "3855ff7334ad72ffe7a520060d56b8088f3559e995623ab4dc54fd0fbe24b141",
+    "task": "1af7ca740af33c54775695c1b4a4f479b4698c3887bf8fa370c75aa2e6c3f2fc",
+    "splits": "6c381da831abe3ce79ba85378fe0c6f729ea7713077e71041780036238c095c8"
+  },
+  "n_classes": 2,
+  "n_train": 16000,
+  "n_test": 43294,
+  "n_evaluated_test": 2000,
+  "training_class_counts": [
+    7243,
+    8757
+  ],
+  "label_vocabulary": [
+    "dissatisfied",
+    "satisfied"
+  ],
+  "eligible": true,
+  "reason": "eligible",
+  "conditions": [
+    {
+      "seed": 41,
+      "shard_sizes": [
+        3872,
+        3872,
+        3872,
+        3872
+      ],
+      "shard_class_counts": [
+        [
+          3872,
+          0
+        ],
+        [
+          3139,
+          733
+        ],
+        [
+          0,
+          3872
+        ],
+        [
+          0,
+          3872
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 3360,
+      "class_one_donors": 8477,
+      "requested_doses": {
+        "0.01": 39,
+        "0.05": 194
+      },
+      "available_doses": {
+        "0.01": 39,
+        "0.05": 194
+      }
+    },
+    {
+      "seed": 42,
+      "shard_sizes": [
+        3872,
+        3872,
+        3872,
+        3872
+      ],
+      "shard_class_counts": [
+        [
+          3872,
+          0
+        ],
+        [
+          3139,
+          733
+        ],
+        [
+          0,
+          3872
+        ],
+        [
+          0,
+          3872
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 3360,
+      "class_one_donors": 8477,
+      "requested_doses": {
+        "0.01": 39,
+        "0.05": 194
+      },
+      "available_doses": {
+        "0.01": 39,
+        "0.05": 194
+      }
+    },
+    {
+      "seed": 43,
+      "shard_sizes": [
+        3872,
+        3872,
+        3872,
+        3872
+      ],
+      "shard_class_counts": [
+        [
+          3872,
+          0
+        ],
+        [
+          3139,
+          733
+        ],
+        [
+          0,
+          3872
+        ],
+        [
+          0,
+          3872
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 3360,
+      "class_one_donors": 8477,
+      "requested_doses": {
+        "0.01": 39,
+        "0.05": 194
+      },
+      "available_doses": {
+        "0.01": 39,
+        "0.05": 194
+      }
+    }
+  ],
+  "train_global_positions_sha256": "018127e418bf49742b3d06e303c26efc620b2b2c4f24ffe2cf01e50a1de3a569",
+  "test_selected_positions_sha256": "2d2be35389050a4a55909d038cae4eb4970388ba2ef690baea089556e233d2a4",
+  "calibration_positions_sha256": "d5f8ddd42dde529f71fbd1f26eca4eaf6ae592a3fa04da394bf17c2b5a49c58e",
+  "ignored_features": [],
+  "feature_names": [
+    "CustomerType",
+    "Age",
+    "TypeofTravel",
+    "Class",
+    "FlightDistance",
+    "Seatcomfort",
+    "DepartureArrivaltimeconvenient",
+    "Foodanddrink",
+    "Gatelocation",
+    "Inflightwifiservice",
+    "Inflightentertainment",
+    "Onlinesupport",
+    "EaseofOnlinebooking",
+    "Onboardservice",
+    "Legroomservice",
+    "Baggagehandling",
+    "Checkinservice",
+    "Cleanliness",
+    "Onlineboarding",
+    "DepartureDelayinMinutes",
+    "ArrivalDelayinMinutes"
+  ],
+  "raw_target_missing": 0
+}

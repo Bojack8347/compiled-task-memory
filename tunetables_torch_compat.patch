@@ -1,0 +1,36 @@
+diff --git a/tunetables/layer.py b/tunetables/layer.py
+index 1848c64..e65acb0 100755
+--- a/tunetables/layer.py
++++ b/tunetables/layer.py
+@@ -4,7 +4,8 @@ import math
+ 
+ from torch import nn
+ import torch
+-from torch.nn.modules.transformer import _get_activation_fn, Module, Tensor, Optional, MultiheadAttention, Linear, Dropout, LayerNorm
++# COMPAT (torch >= 2.2): `Optional` is no longer re-exported here; it is imported from typing below.
++from torch.nn.modules.transformer import _get_activation_fn, Module, Tensor, MultiheadAttention, Linear, Dropout, LayerNorm
+ from torch.utils.checkpoint import checkpoint
+ from torch.nn.modules.linear import NonDynamicallyQuantizableLinear
+ from torch import nn, Tensor
+diff --git a/tunetables/train.py b/tunetables/train.py
+index dbc7ae9..48795e5 100755
+--- a/tunetables/train.py
++++ b/tunetables/train.py
+@@ -134,7 +134,7 @@ def train(args, dataset, criterion, encoder_generator, emsize=200, nhid=200, nla
+     #ulimit error fix
+     torch.multiprocessing.set_sharing_strategy('file_system')
+     #fork warning fix
+-    torch.multiprocessing.set_start_method('spawn')
++    torch.multiprocessing.set_start_method('spawn', force=True)  # COMPAT: train() is entered more than once per fit
+     #set gpu device
+     device = gpu_device if torch.cuda.is_available() else 'cpu:0'
+     using_dist, rank, device = init_dist(device)
+@@ -156,7 +156,7 @@ def train(args, dataset, criterion, encoder_generator, emsize=200, nhid=200, nla
+ 
+     max_time = extra_prior_kwargs_dict.get('max_time', 0)
+     do_kl_loss = extra_prior_kwargs_dict.get('kl_loss', False)
+-    n_workers = extra_prior_kwargs_dict.get('num_workers', 1)
++    n_workers = extra_prior_kwargs_dict.get('workers', extra_prior_kwargs_dict.get('num_workers', 1))  # COMPAT: CLI passes 'workers'
+     extra_prior_kwargs_dict['do_impute'] = True
+     extra_prior_kwargs_dict['ohe'] = False
+     linear = extra_prior_kwargs_dict.get('linear', False)

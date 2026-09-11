@@ -1,0 +1,154 @@
+{
+  "purpose": "Unchanged-original-harness replay diagnostic; excluded from scientific control means",
+  "new_file": "results/review_revision/label_smoothing_original_replay.csv",
+  "original_file": "results/review_revision/clean_models_raw.csv",
+  "new_csv_sha256": "af254ef99c1c5cf65e74a5007416274c5490d137ae27b7569fd1fb312ed4b08e",
+  "original_csv_sha256": "3d61d1c66dddf0ddb9fab4b65a88c38bc4324eb044e7e6a31d46c072c369d2b5",
+  "rows": [
+    {
+      "dataset": "credit-g",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabdpt_full",
+      "test_auc_signed_difference": 0.0,
+      "test_acc_signed_difference": 0.0,
+      "test_logloss_signed_difference": 0.0
+    },
+    {
+      "dataset": "credit-g",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabdpt_rows",
+      "test_auc_signed_difference": 0.0,
+      "test_acc_signed_difference": 0.0,
+      "test_logloss_signed_difference": 0.0
+    },
+    {
+      "dataset": "credit-g",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabdpt_ce",
+      "test_auc_signed_difference": 0.01867521367521363,
+      "test_acc_signed_difference": -0.0059880239520957446,
+      "test_logloss_signed_difference": -0.023794676737765474
+    },
+    {
+      "dataset": "credit-g",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabdpt_ce_kl",
+      "test_auc_signed_difference": 0.004615384615384577,
+      "test_acc_signed_difference": -0.014970059880239583,
+      "test_logloss_signed_difference": -0.004078543356731301
+    },
+    {
+      "dataset": "credit-g",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabicl_full",
+      "test_auc_signed_difference": 0.0,
+      "test_acc_signed_difference": 0.0,
+      "test_logloss_signed_difference": 0.0
+    },
+    {
+      "dataset": "credit-g",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabicl_rows",
+      "test_auc_signed_difference": 0.0,
+      "test_acc_signed_difference": 0.0,
+      "test_logloss_signed_difference": 0.0
+    },
+    {
+      "dataset": "credit-g",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabicl_ce",
+      "test_auc_signed_difference": 0.0007692307692309663,
+      "test_acc_signed_difference": 0.0,
+      "test_logloss_signed_difference": -0.004561534862453476
+    },
+    {
+      "dataset": "credit-g",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabicl_ce_kl",
+      "test_auc_signed_difference": 0.0005555555555556424,
+      "test_acc_signed_difference": -0.0029940119760478723,
+      "test_logloss_signed_difference": 0.0002800856854242584
+    },
+    {
+      "dataset": "maternal_health_risk",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabdpt_full",
+      "test_auc_signed_difference": 0.0,
+      "test_acc_signed_difference": 0.0,
+      "test_logloss_signed_difference": 0.0
+    },
+    {
+      "dataset": "maternal_health_risk",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabdpt_rows",
+      "test_auc_signed_difference": 0.0,
+      "test_acc_signed_difference": 0.0,
+      "test_logloss_signed_difference": 0.0
+    },
+    {
+      "dataset": "maternal_health_risk",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabdpt_ce",
+      "test_auc_signed_difference": 0.00020076225769716238,
+      "test_acc_signed_difference": -0.00887573964497046,
+      "test_logloss_signed_difference": -0.003348251507230171
+    },
+    {
+      "dataset": "maternal_health_risk",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabdpt_ce_kl",
+      "test_auc_signed_difference": -0.0033703037950612025,
+      "test_acc_signed_difference": -0.00591715976331364,
+      "test_logloss_signed_difference": 0.005715489917249905
+    },
+    {
+      "dataset": "maternal_health_risk",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabicl_full",
+      "test_auc_signed_difference": 0.0,
+      "test_acc_signed_difference": 0.0,
+      "test_logloss_signed_difference": 0.0
+    },
+    {
+      "dataset": "maternal_health_risk",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabicl_rows",
+      "test_auc_signed_difference": 0.0,
+      "test_acc_signed_difference": 0.0,
+      "test_logloss_signed_difference": 0.0
+    },
+    {
+      "dataset": "maternal_health_risk",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabicl_ce",
+      "test_auc_signed_difference": 0.0007837907872504379,
+      "test_acc_signed_difference": 0.00591715976331364,
+      "test_logloss_signed_difference": 0.014874075869396042
+    },
+    {
+      "dataset": "maternal_health_risk",
+      "fold": 0,
+      "seed": 41,
+      "arm": "tabicl_ce_kl",
+      "test_auc_signed_difference": 0.0011440750762737872,
+      "test_acc_signed_difference": 0.01183431952662728,
+      "test_logloss_signed_difference": -0.005829453919305505
+    }
+  ],
+  "conclusion": "Unoptimized full/rows predictions reproduce; optimized modern models vary under same-input same-seed training. Fresh modern CE/CEKL/LS triplets required."
+}

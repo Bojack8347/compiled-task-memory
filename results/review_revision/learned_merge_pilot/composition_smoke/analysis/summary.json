@@ -1,0 +1,1776 @@
+{
+  "status": "complete",
+  "protocol_id": "6d06cf1977479278",
+  "smoke": true,
+  "protocol": {
+    "version": "paired_anchored_leaf_factorial_v1",
+    "smoke": true,
+    "datasets": [
+      "APSFailure"
+    ],
+    "seeds": [
+      41
+    ],
+    "orders": [
+      "iid"
+    ],
+    "states": [
+      "fourth_arrival",
+      "after_removal"
+    ],
+    "arms": [
+      "A00",
+      "A01",
+      "A10",
+      "A11",
+      "selected_rows_512",
+      "joint_recompile_512",
+      "ordinary_union",
+      "mapped_union"
+    ],
+    "expected_conditions": 1,
+    "expected_rows": 16,
+    "expected_exports": 2,
+    "expected_source_leaves": 8,
+    "levels": [
+      128,
+      256,
+      512
+    ],
+    "steps": 100,
+    "lr": 0.03,
+    "kl_weight": 1.0,
+    "calibration_rows": 512,
+    "calibration_seed": 2027,
+    "shards": 4,
+    "test_cap": 2000,
+    "leaf_seed_rule": "seed*10000+batch_index",
+    "joint_seed_rule": "seed*10000+9003 arrival; +9999 after removal",
+    "leaf_parameterization": "anchored frozen nonlinear residual, first gradient-enabled anchor detached once, full512 before prefix, final gradient-enabled materialization",
+    "merger_precision": "cuda_bfloat16_rebuild_cpu_full_precision_v1",
+    "checkpoint": "./results/review_revision/learned_merge_pilot/training/selected_merger.pt",
+    "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+    "beta": 0.25,
+    "selection": "./results/review_revision/learned_merge_pilot/training/selection.json",
+    "selection_sha256": "865139ace490a023ab9054f1f1440f1701d5e303649dc99d7b0e78099d920bd6",
+    "selection_record": {
+      "step": 900,
+      "beta": 0.25,
+      "validation_score": 0.7274406808428466,
+      "validation_criterion": "equal-episode mean CE+KL at K512 on disjoint synthetic validation only",
+      "baseline_validation_score": 0.7427873371925671,
+      "selection_tie_tolerance": 1e-06,
+      "prefix_diagnostics": [
+        {
+          "beta": 0.0,
+          "k": 128,
+          "loss": 1.1657385937869549,
+          "ce": 0.8413568828254938,
+          "kl": 0.32438170118257403
+        },
+        {
+          "beta": 0.0,
+          "k": 256,
+          "loss": 0.8782373761059716,
+          "ce": 0.6914814282790758,
+          "kl": 0.1867559468955733
+        },
+        {
+          "beta": 0.0,
+          "k": 512,
+          "loss": 0.7427873371925671,
+          "ce": 0.6190386209636927,
+          "kl": 0.12374871750944294
+        },
+        {
+          "beta": 0.25,
+          "k": 128,
+          "loss": 1.0499954195693135,
+          "ce": 0.7816758748958819,
+          "kl": 0.26831955020315945
+        },
+        {
+          "beta": 0.25,
+          "k": 256,
+          "loss": 0.8394642917555757,
+          "ce": 0.6688619157939684,
+          "kl": 0.17060237188707106
+        },
+        {
+          "beta": 0.25,
+          "k": 512,
+          "loss": 0.7274406808428466,
+          "ce": 0.607283131670556,
+          "kl": 0.12015754382809973
+        },
+        {
+          "beta": 0.5,
+          "k": 128,
+          "loss": 1.025094609707594,
+          "ce": 0.76797041867394,
+          "kl": 0.25712417520117015
+        },
+        {
+          "beta": 0.5,
+          "k": 256,
+          "loss": 0.8365836340817623,
+          "ce": 0.6653274426207645,
+          "kl": 0.1712561830645427
+        },
+        {
+          "beta": 0.5,
+          "k": 512,
+          "loss": 0.7318960684351623,
+          "ce": 0.6073079207926639,
+          "kl": 0.12458814321507816
+        },
+        {
+          "beta": 1.0,
+          "k": 128,
+          "loss": 1.1156419748440385,
+          "ce": 0.8128563328646123,
+          "kl": 0.3027856545522809
+        },
+        {
+          "beta": 1.0,
+          "k": 256,
+          "loss": 0.8957270318642259,
+          "ce": 0.6955510507104918,
+          "kl": 0.2001759831327945
+        },
+        {
+          "beta": 1.0,
+          "k": 512,
+          "loss": 0.7877600335050374,
+          "ce": 0.6377498162328266,
+          "kl": 0.15001023501099553
+        }
+      ],
+      "protocol_id": "d47a60e494828f8e",
+      "checkpoint": "results/review_revision/learned_merge_pilot/training/selected_merger.pt",
+      "checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+      "identity_selected": false,
+      "learned_validation_improvement": 0.015346656349720433
+    },
+    "training_protocol_sha256": "cc1d32528f0d6b7e7a1e7bd1e2ba9e140b7a76babf366d4864bfa56bddb27b76",
+    "training_completion_sha256": "37eab945af24ae828aae19334244b06e3f9dd3b7d8026f7769db7c6df02fa4be",
+    "backbone_sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+    "checkpoint_manifest_sha256": "f51a31f731d79119f443a0e4662701357bdb574187818ccc96f9f858b21db492",
+    "checkpoint_manifest_path": "./results/review_revision/modern_checkpoint_manifest.json",
+    "source_directory": "./results/review_revision/merge_diagnostic",
+    "original_split_source_directory": "./results/review_revision/merge_diagnostic",
+    "original_evidence_sha256": {
+      "protocol.json": "fad66c12f39bec178da9ac619aa2e188f90c3729de0b655f930e3a399e2ff20b",
+      "summary.json": "3bcdc048646ebe319860d4e6c2e255baf12c64ff6eb86e13c0021fe6a45110f7",
+      "fresh_process_verification.jsonl": "d9444a06d5279c85b1cbe44664010b5c7e0663faeebb94393c6be7162f670a24"
+    },
+    "source_sha256": {
+      "benchmark_composition_leaf_revision.py": "059d288bba3c280a84cf7dc51784600ff3ff16c60a41cdd9b46195104a118282",
+      "compile_composition_leaf_revision.py": "720fc50c88224260d563ef8879fc553c4f8b3b64ff508283b6fd796a94a6dc57",
+      "learned_deployment_memory_revision.py": "d42fdf3cb6f59c190a077b379b2f03c6d26d4964637ece94be93ce74c32aba36",
+      "learned_deployment_memory_bf16_revision.py": "c55f1900249b452c0a102df4c16b9e1639959c4487e828af27b2e3d77b184a67",
+      "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+      "benchmark_deployment_revision.py": "06566ffc090b974b26441f0645c7b5a3f1f7e79ce321fe5722626201cb1d6fa0",
+      "slot_compiler.py": "53d22fbdce0f8510ab184815d5ea604959e194ad6682a87c2f3af4a9224a6949",
+      "latent_context_runtime.py": "4438bc868792d7fcb437d334e8b45e3634139dd1f3a911a7195d6eac7eea3d7f",
+      "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+      "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374"
+    },
+    "original_split_manifests": {
+      "APSFailure--s41--iid": "a87530c12c504155100ac95025669eccb7b489571d90f46b820d09cf763d1e0e"
+    },
+    "data_fingerprints": {
+      "APSFailure": {
+        "train": "32e5214e5e13f183cc29e50194270296471a3be046fc7c8e5625bfac6e801abf",
+        "test": "2af291fc4485aab9f50a2b79b8a6fdf86f74658501906f8a33373f91239a4014"
+      }
+    },
+    "locked_protocol_path": "./results/review_revision/learned_merge_pilot/COMPOSITION_VARIANT_PROTOCOL.md",
+    "locked_protocol_sha256": "461e716085976f004eaefb3dbdbae22369b4ba6607399f2b94b0149c2237dbc3",
+    "locked_protocol_text": "# Contingent local leaf parameterization\n\nStatus: numerical implementation checks passed; **no real-task variant scores have been produced**. Execute this single bounded variant if the fixed-budget merger pilot fails its screening criteria or still shows a mean class-sorted deficit exceeding one AUC point to joint recompilation with its paired interval entirely below zero. This threshold is declared before primary real-cohort results.\n\n## Hypothesis and controls\n\nA frozen shared compiler may improve the optimization geometry of a locally learned leaf and the effectiveness of subsequent merging. This is an unverified hypothesis. A 2x2 comparison separates the leaf parameterization effect, the root-merger effect and their interaction; neither a positive interaction alone nor a net improvement alone establishes a useful deployment tradeoff.\n\nUse a shard-local variable matrix Z with 512 rows and its fixed slot labels. For the fixed shared compiler C, define\n\n    S(Z) = Z + b * ((C(Z) - Z) - stop_gradient(C(Z0) - Z0)).\n\nC receives Z as both its item tokens and initialization tokens, the same slot labels, and item type 1. There is no root-selection permutation inside this local map. The first actual gradient-enabled forward supplies the detached anchor and is reused for the first update, making the initial S exactly equal to the same raw-row-derived Z0 as the ordinary leaf. Only final S and labels are retained; Z, the anchor and optimizer state are discarded. The map changes gradients and effective function class, and incurs additional computation. Matching slot count and 100 steps does not match training compute.\n\nBoth leaf recipes use the same fixed calibration, own-shard OOF teacher, exact initial row/label choices, minibatch and prefix RNG, 100 Adam steps, learning-rate schedule and gradient clipping. Shared compiler/backbone weights remain frozen. Apply the full 512-slot map before slicing the sampled prefix. Charge the final gradient-enabled map materialization to compilation. A beta-zero numerical control must reproduce the ordinary implementation on the deterministic CPU fixture; bitwise GPU training replay is not assumed.\n\n## Frozen parameters and bounded cohort\n\nUse the primary synthetic-selected checkpoint/blend when its step and blend are positive. Otherwise, choose the best strictly positive-step, nonzero-blend candidate from the already completed synthetic validation ledger, without examining real-task variant results, and label it a nonidentity diagnostic rather than the primary selected method. For this variant, the local-map blend equals that frozen root blend by a declared transfer rule; it is not claimed to be separately validated as a leaf parameterization.\n\nInitial real-task scope is all eight existing development tasks, seed 41, both IID/class-sorted orders, fourth arrival and removal of batch-0. Recompile fresh ordinary and mapped leaves under the paired inputs; do not compare a fresh mapped fit against an unrelated historical ordinary fit. Each pair of learned/stratified roots must use exactly the same saved leaf tensors. Use a separate directory and immutable source/checkpoint/input manifests.\n\nEvaluate these four K=512 cells:\n\n| Cell | Leaf | Root |\n|---|---|---|\n| A00 | Ordinary | Current stratified selection |\n| A01 | Ordinary | Frozen learned merger |\n| A10 | Anchored map | Current stratified selection |\n| A11 | Anchored map | Frozen learned merger |\n\nFresh joint512 and selected512 references accompany the primary comparison. Complete leaf concatenations remain unequal-budget diagnostics. Report raw-query serving, both complete leaf-compilation costs, rebuild/removal times, logical task/shared state, resident-merger-inclusive state and exact structural export checks. Increased compilation cost or absence of a useful final-quality improvement remains a negative result.\n\n## Analysis and stopping rule\n\nFor each order/state report merger gains A01-A00 and A11-A10, local leaf effects A10-A00 and A11-A01, interaction A11-A10-A01+A00, and net A11-A00. Bootstrap the eight dataset clusters (10,000 percentile draws, seed 2027); there is only one optimization seed in this initial diagnostic, explicitly limiting repeatability evidence. These are development comparisons.\n\nAdvance the variant only if fourth-arrival class-sorted net gain is at least one AUC point with a positive lower interval endpoint, the class-sorted fourth-arrival mean compatibility interaction is positive, both IID net-effect lower bounds exceed -1 point, class-sorted post-removal mean net gain is nonnegative, removal/export checks pass, and median complete root work remains at most 10% of fresh joint compilation. If it meets this screen, extend the same locked recipe to seeds 42 and 43 before any natural-group confirmation; do not tune the method from that confirmation. If it fails, retain the negative result and stop this method search, using the evidence to support an empirical account of teacher guidance and composition limits.\n\nStructural removal remains conditional on fixed calibration, global class vocabulary and synthetic-trained shared weights. Every target-task leaf/anchor/teacher sees only its own shard. No previous root or cross-shard target-data adaptation enters reconstruction.\n",
+    "timing_repeats": 5,
+    "timing_scope": "isolated GPU; warm raw-query batch1/batch1000, complete root rebuild/removal, local encoding+teacher+optimization for each fresh recipe; both fits include on-device input/gradient audit reductions; hashes/audit CPU reads excluded",
+    "compile_cost_scope": "Four-leaf historical compilation total per recipe repeated on both state rows; removal never recompiles survivor leaves. Shared compiler weights required for mapped compilation even with selection root.",
+    "statistical_scope": "Previously inspected development tasks; seed41 initial screen or a separate unchanged seeds42/43 repeatability extension; no natural-group confirmation.",
+    "screening": {
+      "classsorted_arrival_net_min_gain_points": 1.0,
+      "classsorted_arrival_net_ci_lower_above": 0.0,
+      "classsorted_arrival_interaction_mean_above": 0.0,
+      "iid_net_ci_lower_margin_points": -1.0,
+      "classsorted_removal_net_min_gain_points": 0.0,
+      "median_root_work_to_joint_compile_max_ratio": 0.1,
+      "nonzero_blend_required": true,
+      "positive_training_step_required": true
+    },
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "protocol_id": "6d06cf1977479278"
+  },
+  "audit": {
+    "experiment_protocol_sha256": "b245056dff2468682f32c48baacd384e63c649f0a852b7ae6d4990bb2fcff4a4",
+    "results_sha256": "b3268ce58f68cd64542b137194169efe62a8da639cc7c496b6497634e99d892a",
+    "conditions": 1,
+    "metric_cells": 16,
+    "fresh_artifacts": 2,
+    "source_leaf_pairs": 4,
+    "max_saved_probability_metric_error": 1.1102230246251565e-16,
+    "fresh_verification": {
+      "status": "complete",
+      "protocol_id": "6d06cf1977479278",
+      "merger_precision": "cuda_bfloat16_rebuild_cpu_full_precision_v1",
+      "expected_conditions": 1,
+      "expected_artifacts": 2,
+      "verified_artifacts": 2,
+      "exact_condition_state_grid": true,
+      "all_passed": true,
+      "smoke": true,
+      "max_logprob_error": 0.0,
+      "tolerance": 1e-06,
+      "checks_jsonl_sha256": "924f0e076b923e3f784bf25743485456d8667d5d227f6b377f5e215d2c0c5e3a",
+      "verification_protocol_sha256": "a61e2377d1f5d26b9ec950e957ead634affe3a7f71bac3d20871676fa2164a1e",
+      "experiment_protocol_sha256": "b245056dff2468682f32c48baacd384e63c649f0a852b7ae6d4990bb2fcff4a4",
+      "expected_grid_sha256": "9588687138638d61f08d1139f041047c94482841c454ce8bf89964e98aca770a",
+      "results_sha256": "b3268ce58f68cd64542b137194169efe62a8da639cc7c496b6497634e99d892a",
+      "loaded_training_dataset": false,
+      "heldout_probe_only": true,
+      "scope": "Saved paired ordinary/mapped leaf artifacts, fitted fixed calibration, immutable manifests, shared weights and held-out probes only; no leaf optimizer or training dataset access."
+    },
+    "probability_artifacts": [
+      "./results/review_revision/learned_merge_pilot/composition_smoke/probabilities/APSFailure--s41--iid.npz"
+    ],
+    "analyzer_sha256": "2b4c1b2140df99e03b8f1461ea4f8be2bd28ad47bb8182e6529bf21a1c4bb06d"
+  },
+  "screening": {
+    "applicable": false,
+    "mandatory_integrity_passed": true,
+    "nonzero_blend": true,
+    "trained_checkpoint": true,
+    "screening_passed": false,
+    "reason": "A smoke run cannot advance the scientific diagnostic."
+  },
+  "factorial_contrasts": {
+    "iid/fourth_arrival/merger_on_ordinary_A01_minus_A00": {
+      "mean_delta_points": 0.07425322471149576,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.07425322471149576
+      }
+    },
+    "iid/fourth_arrival/merger_on_mapped_A11_minus_A10": {
+      "mean_delta_points": 0.07991061326092508,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.07991061326092508
+      }
+    },
+    "iid/fourth_arrival/leaf_at_current_A10_minus_A00": {
+      "mean_delta_points": -0.015557818510980592,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.015557818510980592
+      }
+    },
+    "iid/fourth_arrival/leaf_at_learned_A11_minus_A01": {
+      "mean_delta_points": -0.009900429961551271,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.009900429961551271
+      }
+    },
+    "iid/fourth_arrival/interaction_A11_minus_A10_minus_A01_plus_A00": {
+      "mean_delta_points": 0.005657388549429321,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.005657388549429321
+      }
+    },
+    "iid/fourth_arrival/net_A11_minus_A00": {
+      "mean_delta_points": 0.06435279474994449,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.06435279474994449
+      }
+    },
+    "iid/after_removal/merger_on_ordinary_A01_minus_A00": {
+      "mean_delta_points": 0.09193256392848737,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.09193256392848737
+      }
+    },
+    "iid/after_removal/merger_on_mapped_A11_minus_A10": {
+      "mean_delta_points": 0.07142453043675889,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.07142453043675889
+      }
+    },
+    "iid/after_removal/leaf_at_current_A10_minus_A00": {
+      "mean_delta_points": -0.0021215207060332197,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.0021215207060332197
+      }
+    },
+    "iid/after_removal/leaf_at_learned_A11_minus_A01": {
+      "mean_delta_points": -0.022629554197761692,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.022629554197761692
+      }
+    },
+    "iid/after_removal/interaction_A11_minus_A10_minus_A01_plus_A00": {
+      "mean_delta_points": -0.020508033491728472,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.020508033491728472
+      }
+    },
+    "iid/after_removal/net_A11_minus_A00": {
+      "mean_delta_points": 0.06930300973072567,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.06930300973072567
+      }
+    }
+  },
+  "reference_contrasts": {
+    "iid/fourth_arrival/A11_minus_A00": {
+      "mean_delta_points": 0.06435279474994449,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.06435279474994449
+      }
+    },
+    "iid/fourth_arrival/A11_minus_A01": {
+      "mean_delta_points": -0.009900429961551271,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.009900429961551271
+      }
+    },
+    "iid/fourth_arrival/A11_minus_A10": {
+      "mean_delta_points": 0.07991061326092508,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.07991061326092508
+      }
+    },
+    "iid/fourth_arrival/A11_minus_selected_rows_512": {
+      "mean_delta_points": 2.224060873500766,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 2.224060873500766
+      }
+    },
+    "iid/fourth_arrival/A11_minus_joint_recompile_512": {
+      "mean_delta_points": -0.09476125820323533,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.09476125820323533
+      }
+    },
+    "iid/fourth_arrival/A11_minus_ordinary_union": {
+      "mean_delta_points": -0.20295881421137363,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.20295881421137363
+      }
+    },
+    "iid/fourth_arrival/A11_minus_mapped_union": {
+      "mean_delta_points": -0.2008372935053182,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.2008372935053182
+      }
+    },
+    "iid/after_removal/A11_minus_A00": {
+      "mean_delta_points": 0.06930300973072567,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.06930300973072567
+      }
+    },
+    "iid/after_removal/A11_minus_A01": {
+      "mean_delta_points": -0.022629554197761692,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.022629554197761692
+      }
+    },
+    "iid/after_removal/A11_minus_A10": {
+      "mean_delta_points": 0.07142453043675889,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 0.07142453043675889
+      }
+    },
+    "iid/after_removal/A11_minus_selected_rows_512": {
+      "mean_delta_points": 2.7947499434261225,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 1,
+      "ties": 0,
+      "losses": 0,
+      "per_dataset_delta_points": {
+        "APSFailure": 2.7947499434261225
+      }
+    },
+    "iid/after_removal/A11_minus_joint_recompile_512": {
+      "mean_delta_points": -0.3352002715546365,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.3352002715546365
+      }
+    },
+    "iid/after_removal/A11_minus_ordinary_union": {
+      "mean_delta_points": -0.2496322697442821,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.2496322697442821
+      }
+    },
+    "iid/after_removal/A11_minus_mapped_union": {
+      "mean_delta_points": -0.2567040054310632,
+      "ci95_low_points": null,
+      "ci95_high_points": null,
+      "datasets": 1,
+      "wins": 0,
+      "ties": 0,
+      "losses": 1,
+      "per_dataset_delta_points": {
+        "APSFailure": -0.2567040054310632
+      }
+    }
+  },
+  "root_timing_ratios": {
+    "iid/fourth_arrival/A00": {
+      "median_paired_ratio": 0.0002915157739680965,
+      "mean_paired_ratio": 0.0002915157739680965,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.0002915157739680965,
+      "p95_paired_ratio": 0.0002915157739680965,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.0002915157739680965
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "timer": "rebuild_seconds",
+      "numerator_arm": "A00",
+      "denominator": "fresh complete joint compilation"
+    },
+    "iid/fourth_arrival/A01": {
+      "median_paired_ratio": 0.0006714178495936293,
+      "mean_paired_ratio": 0.0006714178495936293,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.0006714178495936293,
+      "p95_paired_ratio": 0.0006714178495936293,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.0006714178495936293
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "timer": "rebuild_seconds",
+      "numerator_arm": "A01",
+      "denominator": "fresh complete joint compilation"
+    },
+    "iid/fourth_arrival/A10": {
+      "median_paired_ratio": 0.00028955287063484243,
+      "mean_paired_ratio": 0.00028955287063484243,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.00028955287063484243,
+      "p95_paired_ratio": 0.00028955287063484243,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.00028955287063484243
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "timer": "rebuild_seconds",
+      "numerator_arm": "A10",
+      "denominator": "fresh complete joint compilation"
+    },
+    "iid/fourth_arrival/A11": {
+      "median_paired_ratio": 0.0006672659178553882,
+      "mean_paired_ratio": 0.0006672659178553882,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.0006672659178553882,
+      "p95_paired_ratio": 0.0006672659178553882,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.0006672659178553882
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "timer": "rebuild_seconds",
+      "numerator_arm": "A11",
+      "denominator": "fresh complete joint compilation"
+    },
+    "iid/after_removal/A00": {
+      "median_paired_ratio": 0.00034008177948878683,
+      "mean_paired_ratio": 0.00034008177948878683,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.00034008177948878683,
+      "p95_paired_ratio": 0.00034008177948878683,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.00034008177948878683
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "timer": "removal_seconds",
+      "numerator_arm": "A00",
+      "denominator": "fresh complete joint compilation"
+    },
+    "iid/after_removal/A01": {
+      "median_paired_ratio": 0.0007341655668601778,
+      "mean_paired_ratio": 0.0007341655668601778,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.0007341655668601778,
+      "p95_paired_ratio": 0.0007341655668601778,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.0007341655668601778
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "timer": "removal_seconds",
+      "numerator_arm": "A01",
+      "denominator": "fresh complete joint compilation"
+    },
+    "iid/after_removal/A10": {
+      "median_paired_ratio": 0.0003396607166045533,
+      "mean_paired_ratio": 0.0003396607166045533,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.0003396607166045533,
+      "p95_paired_ratio": 0.0003396607166045533,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.0003396607166045533
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "timer": "removal_seconds",
+      "numerator_arm": "A10",
+      "denominator": "fresh complete joint compilation"
+    },
+    "iid/after_removal/A11": {
+      "median_paired_ratio": 0.0007332039357731953,
+      "mean_paired_ratio": 0.0007332039357731953,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.0007332039357731953,
+      "p95_paired_ratio": 0.0007332039357731953,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.0007332039357731953
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "timer": "removal_seconds",
+      "numerator_arm": "A11",
+      "denominator": "fresh complete joint compilation"
+    }
+  },
+  "leaf_compilation_ratios": {
+    "iid/fourth_arrival": {
+      "median_paired_ratio": 0.9909505214209406,
+      "mean_paired_ratio": 0.9909505214209406,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.9909505214209406,
+      "p95_paired_ratio": 0.9909505214209406,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.9909505214209406
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "mapped leaves",
+      "denominator": "ordinary leaves",
+      "timer": "sum of all four complete historical leaf compilations"
+    },
+    "iid/after_removal": {
+      "median_paired_ratio": 0.9909505214209406,
+      "mean_paired_ratio": 0.9909505214209406,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.9909505214209406,
+      "p95_paired_ratio": 0.9909505214209406,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.9909505214209406
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "mapped leaves",
+      "denominator": "ordinary leaves",
+      "timer": "sum of all four complete historical leaf compilations"
+    }
+  },
+  "serving_latency_ratios": {
+    "iid/fourth_arrival/A01_over_A00/batch1_seconds": {
+      "median_paired_ratio": 1.0172092277020401,
+      "mean_paired_ratio": 1.0172092277020401,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0172092277020401,
+      "p95_paired_ratio": 1.0172092277020401,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0172092277020401
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A01",
+      "denominator_arm": "A00",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A01_over_A00/batch1000_seconds": {
+      "median_paired_ratio": 1.0394805739975956,
+      "mean_paired_ratio": 1.0394805739975956,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0394805739975956,
+      "p95_paired_ratio": 1.0394805739975956,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0394805739975956
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A01",
+      "denominator_arm": "A00",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A10_over_A00/batch1_seconds": {
+      "median_paired_ratio": 0.9873032345494187,
+      "mean_paired_ratio": 0.9873032345494187,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.9873032345494187,
+      "p95_paired_ratio": 0.9873032345494187,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.9873032345494187
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A10",
+      "denominator_arm": "A00",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A10_over_A00/batch1000_seconds": {
+      "median_paired_ratio": 1.038006338886245,
+      "mean_paired_ratio": 1.038006338886245,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.038006338886245,
+      "p95_paired_ratio": 1.038006338886245,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.038006338886245
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A10",
+      "denominator_arm": "A00",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_A00/batch1_seconds": {
+      "median_paired_ratio": 1.0126591450983278,
+      "mean_paired_ratio": 1.0126591450983278,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0126591450983278,
+      "p95_paired_ratio": 1.0126591450983278,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0126591450983278
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "A00",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_A00/batch1000_seconds": {
+      "median_paired_ratio": 1.048674551761858,
+      "mean_paired_ratio": 1.048674551761858,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.048674551761858,
+      "p95_paired_ratio": 1.048674551761858,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.048674551761858
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "A00",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_joint_recompile_512/batch1_seconds": {
+      "median_paired_ratio": 0.9720022953218733,
+      "mean_paired_ratio": 0.9720022953218733,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.9720022953218733,
+      "p95_paired_ratio": 0.9720022953218733,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.9720022953218733
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "joint_recompile_512",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_joint_recompile_512/batch1000_seconds": {
+      "median_paired_ratio": 1.029874437411718,
+      "mean_paired_ratio": 1.029874437411718,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.029874437411718,
+      "p95_paired_ratio": 1.029874437411718,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.029874437411718
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "joint_recompile_512",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_selected_rows_512/batch1_seconds": {
+      "median_paired_ratio": 1.020259077243973,
+      "mean_paired_ratio": 1.020259077243973,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.020259077243973,
+      "p95_paired_ratio": 1.020259077243973,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.020259077243973
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "selected_rows_512",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_selected_rows_512/batch1000_seconds": {
+      "median_paired_ratio": 1.003243644167174,
+      "mean_paired_ratio": 1.003243644167174,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.003243644167174,
+      "p95_paired_ratio": 1.003243644167174,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.003243644167174
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "selected_rows_512",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_ordinary_union/batch1_seconds": {
+      "median_paired_ratio": 0.474506302064562,
+      "mean_paired_ratio": 0.474506302064562,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.474506302064562,
+      "p95_paired_ratio": 0.474506302064562,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.474506302064562
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "ordinary_union",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_ordinary_union/batch1000_seconds": {
+      "median_paired_ratio": 0.5308549463772358,
+      "mean_paired_ratio": 0.5308549463772358,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.5308549463772358,
+      "p95_paired_ratio": 0.5308549463772358,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.5308549463772358
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "ordinary_union",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_mapped_union/batch1_seconds": {
+      "median_paired_ratio": 0.48251215224472016,
+      "mean_paired_ratio": 0.48251215224472016,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.48251215224472016,
+      "p95_paired_ratio": 0.48251215224472016,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.48251215224472016
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "mapped_union",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/fourth_arrival/A11_over_mapped_union/batch1000_seconds": {
+      "median_paired_ratio": 0.5309423525966758,
+      "mean_paired_ratio": 0.5309423525966758,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.5309423525966758,
+      "p95_paired_ratio": 0.5309423525966758,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.5309423525966758
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "mapped_union",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A01_over_A00/batch1_seconds": {
+      "median_paired_ratio": 1.0540289957030142,
+      "mean_paired_ratio": 1.0540289957030142,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0540289957030142,
+      "p95_paired_ratio": 1.0540289957030142,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0540289957030142
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A01",
+      "denominator_arm": "A00",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A01_over_A00/batch1000_seconds": {
+      "median_paired_ratio": 1.036962772588708,
+      "mean_paired_ratio": 1.036962772588708,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.036962772588708,
+      "p95_paired_ratio": 1.036962772588708,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.036962772588708
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A01",
+      "denominator_arm": "A00",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A10_over_A00/batch1_seconds": {
+      "median_paired_ratio": 0.9569938123170706,
+      "mean_paired_ratio": 0.9569938123170706,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.9569938123170706,
+      "p95_paired_ratio": 0.9569938123170706,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.9569938123170706
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A10",
+      "denominator_arm": "A00",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A10_over_A00/batch1000_seconds": {
+      "median_paired_ratio": 1.0005002235599603,
+      "mean_paired_ratio": 1.0005002235599603,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0005002235599603,
+      "p95_paired_ratio": 1.0005002235599603,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0005002235599603
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A10",
+      "denominator_arm": "A00",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_A00/batch1_seconds": {
+      "median_paired_ratio": 1.0135131477612982,
+      "mean_paired_ratio": 1.0135131477612982,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0135131477612982,
+      "p95_paired_ratio": 1.0135131477612982,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0135131477612982
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "A00",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_A00/batch1000_seconds": {
+      "median_paired_ratio": 1.0338706606993693,
+      "mean_paired_ratio": 1.0338706606993693,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0338706606993693,
+      "p95_paired_ratio": 1.0338706606993693,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0338706606993693
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "A00",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_joint_recompile_512/batch1_seconds": {
+      "median_paired_ratio": 1.0229270080862642,
+      "mean_paired_ratio": 1.0229270080862642,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0229270080862642,
+      "p95_paired_ratio": 1.0229270080862642,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0229270080862642
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "joint_recompile_512",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_joint_recompile_512/batch1000_seconds": {
+      "median_paired_ratio": 0.9578366162111442,
+      "mean_paired_ratio": 0.9578366162111442,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.9578366162111442,
+      "p95_paired_ratio": 0.9578366162111442,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.9578366162111442
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "joint_recompile_512",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_selected_rows_512/batch1_seconds": {
+      "median_paired_ratio": 1.0562136891635654,
+      "mean_paired_ratio": 1.0562136891635654,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0562136891635654,
+      "p95_paired_ratio": 1.0562136891635654,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0562136891635654
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "selected_rows_512",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_selected_rows_512/batch1000_seconds": {
+      "median_paired_ratio": 1.0095573964854525,
+      "mean_paired_ratio": 1.0095573964854525,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 1.0095573964854525,
+      "p95_paired_ratio": 1.0095573964854525,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 1.0095573964854525
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "selected_rows_512",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_ordinary_union/batch1_seconds": {
+      "median_paired_ratio": 0.6146475004418525,
+      "mean_paired_ratio": 0.6146475004418525,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.6146475004418525,
+      "p95_paired_ratio": 0.6146475004418525,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.6146475004418525
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "ordinary_union",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_ordinary_union/batch1000_seconds": {
+      "median_paired_ratio": 0.6359476509464899,
+      "mean_paired_ratio": 0.6359476509464899,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.6359476509464899,
+      "p95_paired_ratio": 0.6359476509464899,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.6359476509464899
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "ordinary_union",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_mapped_union/batch1_seconds": {
+      "median_paired_ratio": 0.6192920727644102,
+      "mean_paired_ratio": 0.6192920727644102,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.6192920727644102,
+      "p95_paired_ratio": 0.6192920727644102,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.6192920727644102
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "mapped_union",
+      "timer": "batch1_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    },
+    "iid/after_removal/A11_over_mapped_union/batch1000_seconds": {
+      "median_paired_ratio": 0.6475517869052123,
+      "mean_paired_ratio": 0.6475517869052123,
+      "ci95_low_ratio": null,
+      "ci95_high_ratio": null,
+      "max_paired_ratio": 0.6475517869052123,
+      "p95_paired_ratio": 0.6475517869052123,
+      "datasets": 1,
+      "paired_conditions": 1,
+      "per_dataset_mean_ratio": {
+        "APSFailure": 0.6475517869052123
+      },
+      "bootstrap_unit": "dataset; retain all declared seed ratios before median",
+      "numerator_arm": "A11",
+      "denominator_arm": "mapped_union",
+      "timer": "batch1000_seconds",
+      "query_scope": "warm raw-query serving, including encoding"
+    }
+  },
+  "arm_means": [
+    {
+      "order": "iid",
+      "state": "after_removal",
+      "arm": "A00",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 11616.0,
+      "n_leaves": 3.0,
+      "rebuild_seconds": 0.0017532268539071,
+      "removal_seconds": 0.0017710679676383,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.189639156218618,
+      "retained_task_bytes": 4301841.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": 4309655.0,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 4301841.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9881760579316587,
+      "accuracy": 0.985,
+      "log_loss": 0.0519349450327765,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.016370435943827,
+      "batch1000_seconds": 0.0230315539520233
+    },
+    {
+      "order": "iid",
+      "state": "after_removal",
+      "arm": "A01",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 11616.0,
+      "n_leaves": 3.0,
+      "rebuild_seconds": 0.0038089498411864,
+      "removal_seconds": 0.0038233660161495,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.189639156218618,
+      "retained_task_bytes": 4301841.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": 4313118.0,
+      "shared_merger_bytes": 37902336.0,
+      "resident_merger_instance_bytes": 37902336.0,
+      "task_plus_resident_merger_bytes": 42204177.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9890953835709436,
+      "accuracy": 0.9855,
+      "log_loss": 0.0482633497236478,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0172549141570925,
+      "batch1000_seconds": 0.0238828640431165
+    },
+    {
+      "order": "iid",
+      "state": "after_removal",
+      "arm": "A10",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 11616.0,
+      "n_leaves": 3.0,
+      "rebuild_seconds": 0.0017466521821916,
+      "removal_seconds": 0.0017688751686364,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.034081884892657,
+      "retained_task_bytes": 4301841.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": 4309657.0,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 4301841.0,
+      "leaf_compile_shared_merger_bytes": 37902336.0,
+      "auc": 0.9881548427245984,
+      "accuracy": 0.9845,
+      "log_loss": 0.05194591970201,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0156664059031754,
+      "batch1000_seconds": 0.0230430748779326
+    },
+    {
+      "order": "iid",
+      "state": "after_removal",
+      "arm": "A11",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 11616.0,
+      "n_leaves": 3.0,
+      "rebuild_seconds": 0.0037931730039417,
+      "removal_seconds": 0.0038183580618351,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.034081884892657,
+      "retained_task_bytes": 4301841.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": 4313118.0,
+      "shared_merger_bytes": 37902336.0,
+      "resident_merger_instance_bytes": 37902336.0,
+      "task_plus_resident_merger_bytes": 42204177.0,
+      "leaf_compile_shared_merger_bytes": 37902336.0,
+      "auc": 0.988869088028966,
+      "accuracy": 0.9845,
+      "log_loss": 0.0472374270277158,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0165916520636528,
+      "batch1000_seconds": 0.0238116479013115
+    },
+    {
+      "order": "iid",
+      "state": "after_removal",
+      "arm": "joint_recompile_512",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 11616.0,
+      "n_leaves": 3.0,
+      "rebuild_seconds": null,
+      "removal_seconds": null,
+      "joint_compile_seconds": 5.207770820008591,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": null,
+      "retained_task_bytes": 17135899.0,
+      "retained_raw_bytes": 15985930.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": null,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 17135899.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9922210907445124,
+      "accuracy": 0.987,
+      "log_loss": 0.0484694181571104,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0162197810132056,
+      "batch1000_seconds": 0.0248598221223801
+    },
+    {
+      "order": "iid",
+      "state": "after_removal",
+      "arm": "mapped_union",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 1536.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 11616.0,
+      "n_leaves": 3.0,
+      "rebuild_seconds": null,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.034081884892657,
+      "retained_task_bytes": 3251217.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 3151872.0,
+      "artifact_bytes": null,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 3251217.0,
+      "leaf_compile_shared_merger_bytes": 37902336.0,
+      "auc": 0.9914361280832766,
+      "accuracy": 0.9895,
+      "log_loss": 0.0462461782689414,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0267913199495524,
+      "batch1000_seconds": 0.0367718047928065
+    },
+    {
+      "order": "iid",
+      "state": "after_removal",
+      "arm": "ordinary_union",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 1536.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 11616.0,
+      "n_leaves": 3.0,
+      "rebuild_seconds": null,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.189639156218618,
+      "retained_task_bytes": 3251217.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 3151872.0,
+      "artifact_bytes": null,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 3251217.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9913654107264088,
+      "accuracy": 0.989,
+      "log_loss": 0.0465289741374952,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0269937680568546,
+      "batch1000_seconds": 0.0374427798669785
+    },
+    {
+      "order": "iid",
+      "state": "after_removal",
+      "arm": "selected_rows_512",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 11616.0,
+      "n_leaves": 3.0,
+      "rebuild_seconds": null,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": null,
+      "retained_task_bytes": 17135899.0,
+      "retained_raw_bytes": 15985930.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": null,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 17135899.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9609215885947048,
+      "accuracy": 0.982,
+      "log_loss": 0.0778570056719005,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0157086129765957,
+      "batch1000_seconds": 0.0235862249974161
+    },
+    {
+      "order": "iid",
+      "state": "fourth_arrival",
+      "arm": "A00",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 15488.0,
+      "n_leaves": 4.0,
+      "rebuild_seconds": 0.0017940590623766,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.189639156218618,
+      "retained_task_bytes": 5352465.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": 5360915.0,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 5352465.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9893499660556686,
+      "accuracy": 0.9845,
+      "log_loss": 0.0498230710354273,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0157570778392255,
+      "batch1000_seconds": 0.0225852348376065
+    },
+    {
+      "order": "iid",
+      "state": "fourth_arrival",
+      "arm": "A01",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 15488.0,
+      "n_leaves": 4.0,
+      "rebuild_seconds": 0.0041320689488202,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.189639156218618,
+      "retained_task_bytes": 5352465.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": 5364394.0,
+      "shared_merger_bytes": 37902336.0,
+      "resident_merger_instance_bytes": 37902336.0,
+      "task_plus_resident_merger_bytes": 43254801.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9900924983027836,
+      "accuracy": 0.985,
+      "log_loss": 0.0461456981119752,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0160282449796795,
+      "batch1000_seconds": 0.0234769128728657
+    },
+    {
+      "order": "iid",
+      "state": "fourth_arrival",
+      "arm": "A10",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 15488.0,
+      "n_leaves": 4.0,
+      "rebuild_seconds": 0.0017819788772612,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.034081884892657,
+      "retained_task_bytes": 5352465.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": 5360915.0,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 5352465.0,
+      "leaf_compile_shared_merger_bytes": 37902336.0,
+      "auc": 0.9891943878705588,
+      "accuracy": 0.9855,
+      "log_loss": 0.0499580476084859,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0155570139177143,
+      "batch1000_seconds": 0.02344361692667
+    },
+    {
+      "order": "iid",
+      "state": "fourth_arrival",
+      "arm": "A11",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 15488.0,
+      "n_leaves": 4.0,
+      "rebuild_seconds": 0.0041065169498324,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.034081884892657,
+      "retained_task_bytes": 5352465.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": 5364392.0,
+      "shared_merger_bytes": 37902336.0,
+      "resident_merger_instance_bytes": 37902336.0,
+      "task_plus_resident_merger_bytes": 43254801.0,
+      "leaf_compile_shared_merger_bytes": 37902336.0,
+      "auc": 0.989993494003168,
+      "accuracy": 0.9855,
+      "log_loss": 0.0453503563786236,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0159565489739179,
+      "batch1000_seconds": 0.0236845610197633
+    },
+    {
+      "order": "iid",
+      "state": "fourth_arrival",
+      "arm": "joint_recompile_512",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 15488.0,
+      "n_leaves": 4.0,
+      "rebuild_seconds": null,
+      "removal_seconds": null,
+      "joint_compile_seconds": 6.154243518132716,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": null,
+      "retained_task_bytes": 22463771.0,
+      "retained_raw_bytes": 21313802.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": null,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 22463771.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9909411065852004,
+      "accuracy": 0.9885,
+      "log_loss": 0.0491183468888582,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0164161638822406,
+      "batch1000_seconds": 0.0229975229594856
+    },
+    {
+      "order": "iid",
+      "state": "fourth_arrival",
+      "arm": "mapped_union",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 2048.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 15488.0,
+      "n_leaves": 4.0,
+      "rebuild_seconds": null,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.034081884892657,
+      "retained_task_bytes": 4301841.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 4202496.0,
+      "artifact_bytes": null,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 4301841.0,
+      "leaf_compile_shared_merger_bytes": 37902336.0,
+      "auc": 0.9920018669382212,
+      "accuracy": 0.99,
+      "log_loss": 0.0453928688355519,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0330697349272668,
+      "batch1000_seconds": 0.0446085359435528
+    },
+    {
+      "order": "iid",
+      "state": "fourth_arrival",
+      "arm": "ordinary_union",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 2048.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 15488.0,
+      "n_leaves": 4.0,
+      "rebuild_seconds": null,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": 17.189639156218618,
+      "retained_task_bytes": 4301841.0,
+      "retained_raw_bytes": 0.0,
+      "serving_context_bytes": 4202496.0,
+      "artifact_bytes": null,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 4301841.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9920230821452818,
+      "accuracy": 0.9905,
+      "log_loss": 0.04572914610787,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.0336276860907673,
+      "batch1000_seconds": 0.0446158808190375
+    },
+    {
+      "order": "iid",
+      "state": "fourth_arrival",
+      "arm": "selected_rows_512",
+      "fold": 0.0,
+      "seed": 41.0,
+      "k": 512.0,
+      "n_classes": 2.0,
+      "n_test": 2000.0,
+      "n_retained_rows": 15488.0,
+      "n_leaves": 4.0,
+      "rebuild_seconds": null,
+      "removal_seconds": null,
+      "joint_compile_seconds": null,
+      "ordinary_leaf_compile_seconds": 17.189639156218618,
+      "mapped_leaf_compile_seconds": 17.034081884892657,
+      "leaf_compile_seconds": null,
+      "retained_task_bytes": 22463771.0,
+      "retained_raw_bytes": 21313802.0,
+      "serving_context_bytes": 1050624.0,
+      "artifact_bytes": null,
+      "shared_merger_bytes": 0.0,
+      "resident_merger_instance_bytes": 0.0,
+      "task_plus_resident_merger_bytes": 22463771.0,
+      "leaf_compile_shared_merger_bytes": 0.0,
+      "auc": 0.9677528852681604,
+      "accuracy": 0.982,
+      "log_loss": 0.0751177589344638,
+      "auc_classes_evaluable": 2.0,
+      "batch1_seconds": 0.015639703022316,
+      "batch1000_seconds": 0.0236079851165413
+    }
+  ],
+  "bootstrap": {
+    "unit": "dataset",
+    "resamples": 10000,
+    "seed": 2027,
+    "interval": "95% percentile; unadjusted across declared contrasts",
+    "seeds": [
+      41
+    ],
+    "datasets": 1,
+    "quality_seed_averaging": "within dataset"
+  },
+  "scope": "Eight previously inspected development tasks, one optimization seed. Dataset resampling does not establish optimization repeatability. Passing permits only the locked seeds42/43 extension, before any natural-group confirmation.",
+  "timing_scope": "Root rebuild/removal includes complete root work through warm ready state and excludes leaf fitting. Complete ordinary and mapped four-leaf historical compilation is reported separately on both states; removal does not refit survivors. Matching slots and steps does not match training compute.",
+  "memory_scope": "Logical task state and logical shared checkpoint are distinct from actual task-plus-resident-merger state; shared prediction backbone is excluded. Union contexts use a larger serving budget.",
+  "input_directory": "./results/review_revision/learned_merge_pilot/composition_smoke"
+}

@@ -1,0 +1,7 @@
+\subsection{Numerical sensitivity and retained teacher-control failures}
+\label{app:teacher-sensitivity}
+All task-level teacher and quality results are in Appendices~\ref{app:teacher-per-dataset} and~\ref{app:confirmatory-per-dataset}.
+
+All 630 saved TabPFN v1 CE, CE+KL and smoothing contexts are rescored uniformly with raw FP32 probabilities at temperature 0.8. Full-test native inference changes individual AUC by at most 0.005761 points; the four aggregate contrasts and intervals agree with the common runtime at reported precision. Native/common probability parity fails on one of 630 contexts under each of the two original 128-query diagnostics (Is-this-a-good-customer, seed 43, embedding CE). These contexts remain in the analysis; arbitrary query-batch equality is not established. The archive retains the tolerance, errors and complete sensitivity tables.
+
+The original harness mixed normalized smoothing scores with raw CE/CE+KL scores. The reported results correct this by using one convention for all objectives. Uniform clipping and float64 renormalization leaves teacher-minus-smoothing contrasts unchanged at reported precision; embedding LS-minus-CE becomes $-0.57$ points ($[-1.21,-0.0027]$), versus $-0.59$ ($[-1.22,-0.03]$) under raw FP32. The largest individual-context scoring shift is 0.877396 points. Original ledgers and all rescored predictions remain preserved.

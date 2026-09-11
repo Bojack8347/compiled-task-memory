@@ -1,0 +1,50 @@
+{
+  "immutable_smoke": null,
+  "condition_key": "Diabetes130US--s42--iid",
+  "dataset": "Diabetes130US",
+  "order": "iid",
+  "seed": 42,
+  "fixture": {
+    "file": "results/review_revision/failure_mechanism/prepared/Diabetes130US--s42--iid.npz",
+    "sha256": "b0da6bd9557a00c1111ba69e3ef5537f96c22de5c129db3f63e11fba8bece6c7",
+    "metadata_sha256": "3d8a22091e6c06c9f7770b81d2f81cea0db573c44b795085847a51bc2815991f"
+  },
+  "teacher": {
+    "mean_correct_probability": 0.838233232498169,
+    "entropy": 0.2983957529067993,
+    "mean_mixed_target_correct_probability": 0.9191166758537292,
+    "shard_n_classes_present": 2,
+    "local_panel_n_classes_present": 2,
+    "shard_class_counts": [
+      3524,
+      348
+    ],
+    "local_initialization_overlap": 72,
+    "sample_sha256": "4adb83f425da8f6ae50676373c52fc744a0f51c789c12d680d62b46bfb946360",
+    "sampled_prefix_sha256": "939bfdb12be65129527586bab7fc2881b099c21c7b2454bc450f964eb4d2d616"
+  },
+  "initial_prediction_max_error": 0.0,
+  "arms": [
+    "kl_nested",
+    "ce2_nested",
+    "kl_fixed512",
+    "ce2_fixed512",
+    "kl_nested_lr003",
+    "kl_nested_replay"
+  ],
+  "files": {
+    "kl_nested_replay.npz": "adf55075311d591414b55ebb83719de13cfe3fa81b2fa2cb81d9f761ea50bfb9",
+    "kl_nested.npz": "70817f57a2aab41b2dc4aa76f017017ef79720f8554453ac6934dccc445d553b",
+    "kl_nested.json": "1f50438371fce1847bd095ded9ff031624bdd8a8d661d577f2b43e7351f73466",
+    "kl_nested_lr003.npz": "389ca6d17dfd811274e945e30d34a1c33b26b476d709b8c372584a86079bec68",
+    "ce2_fixed512.npz": "c5f2859b29a8ca6903b576d9decb4ffaa797453bbcd0b4f2726525fd2e8c9183",
+    "kl_nested_lr003.json": "4caa2de6c4773ed2f26fbf459a2618f9b7d2de761cdf47a2799703cb6a6756b1",
+    "kl_fixed512.json": "893afea092bd3b5ba203d38cb273431ef0b8ad1ab2df71c9d118954de2d38591",
+    "kl_fixed512.npz": "2712d1ade996b4c4aaade5c8e055e522936060fc044fb39d583467e1c56ce29a",
+    "ce2_nested.json": "72da494c3514815d2326ce55d763dab75b8c8cb755fed3996f7d279e041a509c",
+    "kl_nested_replay.json": "f51ac6268cc7208cb7ce34959ad3c114b862c5240bc02ad2ca26f181e708dcd3",
+    "inputs.npz": "092da0d479b08b134b1b46e90bb8ead89840f45f44371b67b78d5463f0ca789a",
+    "ce2_nested.npz": "1ba83eba1d4bb4976bc72f63b656d0c291b0a2de25b5face37ffdf27ff63602f",
+    "ce2_fixed512.json": "837a5eaec5cfaadac3ab065b4e2f728fec56dd2d93c8c4da9ded5cb4a7975f10"
+  }
+}

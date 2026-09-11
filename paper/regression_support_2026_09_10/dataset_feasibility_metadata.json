@@ -1,0 +1,2139 @@
+{
+  "created_utc": "2026-09-10T11:53:52Z",
+  "scope": "CPU feasibility from metadata and training targets only; no performance selection or model execution; not an experimental protocol seal",
+  "universe_source": "results/review_revision/cache/tabarena_regression/train_only_frames_v1_723ca435bbf8a615/build_status.json",
+  "universe_source_sha256": "d29984cfe213a3204ec8031f6f97a0efdad6e0489b3bba9ebbe835297da14cc9",
+  "source_code_reviewed": {
+    "benchmark_grand_reg.py": "8a42e17b852222b664ab5f674db5fa0dd57491dff41679fe80f0f3a4d488b3e9",
+    "benchmark_regression_pilot.py": "b33e2b4fb782e6312a15a1384a01c0a172049582d07aa7956c800e4e526081bb",
+    "benchmark_grand_reg_kl.py": "35163863bde0dfaced2607cb54c219991ff3e3431e99c40838c73f3f31ac8848",
+    "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374"
+  },
+  "provisional_partition_rule": "official repeat0/fold0/sample0; numeric finite targets float32; original qcut training cap16000seed2027; qcut-stratified512cal seed2027; lexsort(target,uniformtie) seed41/42/43; four equal-as-possible shards",
+  "provisional_donor_rule": "later-shard target strictly above first-shard maximum; equal boundary targets excluded",
+  "provisional_outgoing_rule": "exclude512distinct first-shard initialization members; count nfirst-512 without selecting initializer",
+  "eligible": [
+    "Food_Delivery_Time",
+    "QSAR-TID-11",
+    "diamonds",
+    "houses",
+    "miami_housing",
+    "physiochemical_protein",
+    "superconductivity",
+    "wine_quality"
+  ],
+  "records": [
+    {
+      "dataset": "Another-Dataset-on-used-Fiat-500",
+      "dataset_id": 46907,
+      "task_id": 363615,
+      "target": "price",
+      "raw_rows": 1538,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 1025,
+      "capped_train_rows": 1025,
+      "official_finite_test_rows": 513,
+      "loader_default_test_cap4000_rows": 513,
+      "historical_main_test_cap2000_rows": 513,
+      "training_target_min": 2900.0,
+      "training_target_max": 11100.0,
+      "training_target_unique_values": 189,
+      "training_largest_tie_count": 55,
+      "training_duplicate_target_rows": 836,
+      "training_quantile_bin_counts": [
+        111,
+        95,
+        104,
+        103,
+        100,
+        104,
+        105,
+        98,
+        105,
+        100
+      ],
+      "calibration_target_mean": 8583.697265625,
+      "calibration_target_std": 1958.5353404614054,
+      "calibration_target_unique_values": 146,
+      "capped_train_raw_rows_sha256": "aa622e9dde0fecda05748b8eb6c0659df364ae8409b47d17762b5327653a1cd7",
+      "official_test_raw_rows_sha256": "ee876d380dc26dfd3ff2d3a8cce6c2aaa028f80428b95cfa7f809124cdf914c9",
+      "calibration_positions_sha256": "30563c31b6742264fb72f665f1f9b5009543aa86bd469903b663cc0a0a6dabd2",
+      "eligible": false,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            129,
+            128,
+            128,
+            128
+          ],
+          "first_target_min": 3390.0,
+          "first_target_max": 7300.0,
+          "first_target_mean": 5719.232558139535,
+          "first_target_std": 907.5069906974677,
+          "first_target_unique_values": 58,
+          "first_largest_tie_count": 10,
+          "boundary_equal_targets_in_later_shards": 4,
+          "strictly_higher_target_donors": 380,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 6,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            124,
+            128,
+            128
+          ],
+          "boundary_ties_by_source_quartile": [
+            4,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            129,
+            128,
+            128,
+            128
+          ],
+          "first_target_min": 3390.0,
+          "first_target_max": 7300.0,
+          "first_target_mean": 5719.232558139535,
+          "first_target_std": 907.5069906974677,
+          "first_target_unique_values": 58,
+          "first_largest_tie_count": 10,
+          "boundary_equal_targets_in_later_shards": 4,
+          "strictly_higher_target_donors": 380,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 6,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            124,
+            128,
+            128
+          ],
+          "boundary_ties_by_source_quartile": [
+            4,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            129,
+            128,
+            128,
+            128
+          ],
+          "first_target_min": 3390.0,
+          "first_target_max": 7300.0,
+          "first_target_mean": 5719.232558139535,
+          "first_target_std": 907.5069906974677,
+          "first_target_unique_values": 58,
+          "first_largest_tie_count": 10,
+          "boundary_equal_targets_in_later_shards": 4,
+          "strictly_higher_target_donors": 380,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 6,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            124,
+            128,
+            128
+          ],
+          "boundary_ties_by_source_quartile": [
+            4,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46907/dataset_46907.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363615/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363615/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46907/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46907/dataset_46907.pq": "fdef3ec544a9bf6c4c877afaa182af308a9e48ecbea9b37d22d9dc8fd6c1249e",
+        ".cache/openml/org/openml/www/tasks/363615/task.xml": "4651a98a7878d855baddf8e9f6159f5ebbd0c2c7b058e5ee37c51195c517e8de",
+        ".cache/openml/org/openml/www/tasks/363615/datasplits.arff": "b32663476ec1c81af3acd74ca0a7da597d660ad28cbabb14a12dbaeeeed86539",
+        ".cache/openml/org/openml/www/datasets/46907/description.xml": "9efdd5654115a277fcafd3e79349eb2b42156c72ce4214b9f20b7c57ff002b86"
+      },
+      "calibration_sample_std_plus_1e6": 1960.45077990498,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -2.8991787622949046,
+        "max": 1.2835327263339718,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "Food_Delivery_Time",
+      "dataset_id": 46928,
+      "task_id": 363672,
+      "target": "Time_taken(min)",
+      "raw_rows": 45451,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 30300,
+      "capped_train_rows": 16000,
+      "official_finite_test_rows": 15151,
+      "loader_default_test_cap4000_rows": 4000,
+      "historical_main_test_cap2000_rows": 2000,
+      "training_target_min": 10.0,
+      "training_target_max": 54.0,
+      "training_target_unique_values": 45,
+      "training_largest_tie_count": 719,
+      "training_duplicate_target_rows": 15955,
+      "training_quantile_bin_counts": [
+        1919,
+        1840,
+        1226,
+        1716,
+        1318,
+        2115,
+        1101,
+        1686,
+        1479,
+        1600
+      ],
+      "calibration_target_mean": 26.27734375,
+      "calibration_target_std": 9.52224135612703,
+      "calibration_target_unique_values": 43,
+      "capped_train_raw_rows_sha256": "1d49e938989155aad92b0712ebae7370b95d24e73d3b2863a1ca848b5e0b00c8",
+      "official_test_raw_rows_sha256": "7f2da5e92820653dd9451a4bb3a42599fc38a09ac92b707bfdf019b01b36fde1",
+      "calibration_positions_sha256": "cf9be4587f6fbd698bebe7cb0f3485ea9b7523d251d4bb35f8ce30bcbfc759d8",
+      "eligible": true,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "first_target_min": 10.0,
+          "first_target_max": 19.0,
+          "first_target_mean": 15.196022727272727,
+          "first_target_std": 2.573015300191715,
+          "first_target_unique_values": 10,
+          "first_largest_tie_count": 608,
+          "boundary_equal_targets_in_later_shards": 370,
+          "strictly_higher_target_donors": 11246,
+          "outgoing_noninitializer_rows": 3360,
+          "requested_1pct": 39,
+          "requested_5pct": 194,
+          "available_1pct": 39,
+          "available_5pct": 194,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3502,
+            3872,
+            3872
+          ],
+          "boundary_ties_by_source_quartile": [
+            370,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "first_target_min": 10.0,
+          "first_target_max": 19.0,
+          "first_target_mean": 15.196022727272727,
+          "first_target_std": 2.573015300191715,
+          "first_target_unique_values": 10,
+          "first_largest_tie_count": 608,
+          "boundary_equal_targets_in_later_shards": 370,
+          "strictly_higher_target_donors": 11246,
+          "outgoing_noninitializer_rows": 3360,
+          "requested_1pct": 39,
+          "requested_5pct": 194,
+          "available_1pct": 39,
+          "available_5pct": 194,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3502,
+            3872,
+            3872
+          ],
+          "boundary_ties_by_source_quartile": [
+            370,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "first_target_min": 10.0,
+          "first_target_max": 19.0,
+          "first_target_mean": 15.196022727272727,
+          "first_target_std": 2.573015300191715,
+          "first_target_unique_values": 10,
+          "first_largest_tie_count": 608,
+          "boundary_equal_targets_in_later_shards": 370,
+          "strictly_higher_target_donors": 11246,
+          "outgoing_noninitializer_rows": 3360,
+          "requested_1pct": 39,
+          "requested_5pct": 194,
+          "available_1pct": 39,
+          "available_5pct": 194,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3502,
+            3872,
+            3872
+          ],
+          "boundary_ties_by_source_quartile": [
+            370,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46928/dataset_46928.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363672/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363672/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46928/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46928/dataset_46928.pq": "6e0c67b2857816548bee0cb159893443ad1a575a5af133cd1505696e75b12e54",
+        ".cache/openml/org/openml/www/tasks/363672/task.xml": "4028e73c0b806bdf2fd12eb9ac6c6a685bcdfcc989d7becefae4282e5f12a291",
+        ".cache/openml/org/openml/www/tasks/363672/datasplits.arff": "7be430ab221f2b7e5bacf3ab91b2a48cd7d3722295b9315927e63ac6b5eeb285",
+        ".cache/openml/org/openml/www/datasets/46928/description.xml": "7665f26f8162ce885033998cbf6f22747bc99e6c7369124d4a64a5264546284a"
+      },
+      "calibration_sample_std_plus_1e6": 9.531555063835548,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -1.7077322263771209,
+        "max": 2.908513465466385,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "QSAR-TID-11",
+      "dataset_id": 46953,
+      "task_id": 363697,
+      "target": "MEDIAN_PXC50",
+      "raw_rows": 5742,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 3828,
+      "capped_train_rows": 3828,
+      "official_finite_test_rows": 1914,
+      "loader_default_test_cap4000_rows": 1914,
+      "historical_main_test_cap2000_rows": 1914,
+      "training_target_min": 3.494999885559082,
+      "training_target_max": 11.0,
+      "training_target_unique_values": 1104,
+      "training_largest_tie_count": 234,
+      "training_duplicate_target_rows": 2724,
+      "training_quantile_bin_counts": [
+        383,
+        386,
+        385,
+        377,
+        401,
+        367,
+        381,
+        382,
+        388,
+        378
+      ],
+      "calibration_target_mean": 6.21892187744379,
+      "calibration_target_std": 1.5436853747228976,
+      "calibration_target_unique_values": 318,
+      "capped_train_raw_rows_sha256": "d35b3fe105d80e18c70c6de9f679d5128b93c0ed10c2b08c7049b9d47315c03f",
+      "official_test_raw_rows_sha256": "87fc24ff859d5b8a17686fbe9a9cc901466f4780c0793497e210141fa696edf3",
+      "calibration_positions_sha256": "4a70e7492b8b20472bce3d7b3c674fb49adf65544b5666e915539c65a9f6db39",
+      "eligible": true,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            829,
+            829,
+            829,
+            829
+          ],
+          "first_target_min": 3.494999885559082,
+          "first_target_max": 5.0,
+          "first_target_mean": 4.544324517106262,
+          "first_target_std": 0.31737361166317246,
+          "first_target_unique_values": 166,
+          "first_largest_tie_count": 211,
+          "boundary_equal_targets_in_later_shards": 31,
+          "strictly_higher_target_donors": 2456,
+          "outgoing_noninitializer_rows": 317,
+          "requested_1pct": 8,
+          "requested_5pct": 41,
+          "available_1pct": 8,
+          "available_5pct": 41,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            798,
+            829,
+            829
+          ],
+          "boundary_ties_by_source_quartile": [
+            31,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            829,
+            829,
+            829,
+            829
+          ],
+          "first_target_min": 3.494999885559082,
+          "first_target_max": 5.0,
+          "first_target_mean": 4.544324517106262,
+          "first_target_std": 0.31737361166317246,
+          "first_target_unique_values": 166,
+          "first_largest_tie_count": 211,
+          "boundary_equal_targets_in_later_shards": 31,
+          "strictly_higher_target_donors": 2456,
+          "outgoing_noninitializer_rows": 317,
+          "requested_1pct": 8,
+          "requested_5pct": 41,
+          "available_1pct": 8,
+          "available_5pct": 41,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            798,
+            829,
+            829
+          ],
+          "boundary_ties_by_source_quartile": [
+            31,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            829,
+            829,
+            829,
+            829
+          ],
+          "first_target_min": 3.494999885559082,
+          "first_target_max": 5.0,
+          "first_target_mean": 4.544324517106262,
+          "first_target_std": 0.31737361166317246,
+          "first_target_unique_values": 166,
+          "first_largest_tie_count": 211,
+          "boundary_equal_targets_in_later_shards": 31,
+          "strictly_higher_target_donors": 2456,
+          "outgoing_noninitializer_rows": 317,
+          "requested_1pct": 8,
+          "requested_5pct": 41,
+          "available_1pct": 8,
+          "available_5pct": 41,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            798,
+            829,
+            829
+          ],
+          "boundary_ties_by_source_quartile": [
+            31,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46953/dataset_46953.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363697/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363697/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46953/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46953/dataset_46953.pq": "6eff745d9b25126f825fd951a3ab0349f74c41a9366fc892f73fa024cdc0dadc",
+        ".cache/openml/org/openml/www/tasks/363697/task.xml": "c161c482e212a7b4f9cfaeef6cfd33db67dff1f9c0a70be8dae015ed7fd04ef5",
+        ".cache/openml/org/openml/www/tasks/363697/datasplits.arff": "a9c2076eea9f13339491dcff3f4587b4907ff67fcb2af089d8801aaa14404057",
+        ".cache/openml/org/openml/www/datasets/46953/description.xml": "1f72800b1eec318be6637f065d428aa4e87afaa153983a27d16d551f409e8cc7"
+      },
+      "calibration_sample_std_plus_1e6": 1.5451960918316179,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -1.762832566225218,
+        "max": 3.094156235464521,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "QSAR_fish_toxicity",
+      "dataset_id": 46954,
+      "task_id": 363698,
+      "target": "LC50",
+      "raw_rows": 907,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 604,
+      "capped_train_rows": 604,
+      "official_finite_test_rows": 303,
+      "loader_default_test_cap4000_rows": 303,
+      "historical_main_test_cap2000_rows": 303,
+      "training_target_min": 0.05299999937415123,
+      "training_target_max": 9.612000465393066,
+      "training_target_unique_values": 576,
+      "training_largest_tie_count": 3,
+      "training_duplicate_target_rows": 28,
+      "training_quantile_bin_counts": [
+        61,
+        60,
+        60,
+        62,
+        59,
+        60,
+        61,
+        60,
+        60,
+        61
+      ],
+      "calibration_target_mean": 4.050500002740591,
+      "calibration_target_std": 1.4386682973322251,
+      "calibration_target_unique_values": 491,
+      "capped_train_raw_rows_sha256": "0357943e702dd976dcbe586970fb2e9062407c349ec329f9f3d5af22f7ce7712",
+      "official_test_raw_rows_sha256": "619e85f02b8050aef8d124a8d4dce7db5b4469f20d42b14ca8c3cc332b3a2673",
+      "calibration_positions_sha256": "6264dbae31ff52edde85362e1dd056b3251a999861762a82dc52db87bb28a889",
+      "eligible": false,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            23,
+            23,
+            23,
+            23
+          ],
+          "first_target_min": 0.5339999794960022,
+          "first_target_max": 3.181999921798706,
+          "first_target_mean": 2.229695649250694,
+          "first_target_std": 0.7507387276718094,
+          "first_target_unique_values": 23,
+          "first_largest_tie_count": 1,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 69,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 1,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            23,
+            23,
+            23
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            23,
+            23,
+            23,
+            23
+          ],
+          "first_target_min": 0.5339999794960022,
+          "first_target_max": 3.181999921798706,
+          "first_target_mean": 2.229695649250694,
+          "first_target_std": 0.7507387276718094,
+          "first_target_unique_values": 23,
+          "first_largest_tie_count": 1,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 69,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 1,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            23,
+            23,
+            23
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            23,
+            23,
+            23,
+            23
+          ],
+          "first_target_min": 0.5339999794960022,
+          "first_target_max": 3.181999921798706,
+          "first_target_mean": 2.229695649250694,
+          "first_target_std": 0.7507387276718094,
+          "first_target_unique_values": 23,
+          "first_largest_tie_count": 1,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 69,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 1,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            23,
+            23,
+            23
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46954/dataset_46954.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363698/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363698/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46954/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46954/dataset_46954.pq": "ccf8655ae2a13062a436cd7e95c7594710576d7655ef148c320da6266ef5626c",
+        ".cache/openml/org/openml/www/tasks/363698/task.xml": "65b728c011a9241d973817204a77d84415c49abf9260f3075a343d9ff02e7c3c",
+        ".cache/openml/org/openml/www/tasks/363698/datasplits.arff": "19be9685c74a063bd93423cf5dd5f5ef8243bb1965de6c6c56694dbaa9f4a0ed",
+        ".cache/openml/org/openml/www/datasets/46954/description.xml": "eca16deba2d00a97d8ab9d66660d21f9ffa453d506e1c8059562ca79f548e418"
+      },
+      "calibration_sample_std_plus_1e6": 1.4400763082282415,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -2.7758945692847727,
+        "max": 3.8619484473672894,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "airfoil_self_noise",
+      "dataset_id": 46904,
+      "task_id": 363612,
+      "target": "scaled-sound-pressure",
+      "raw_rows": 1503,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 1002,
+      "capped_train_rows": 1002,
+      "official_finite_test_rows": 501,
+      "loader_default_test_cap4000_rows": 501,
+      "historical_main_test_cap2000_rows": 501,
+      "training_target_min": 103.37999725341797,
+      "training_target_max": 140.98699951171875,
+      "training_target_unique_values": 979,
+      "training_largest_tie_count": 2,
+      "training_duplicate_target_rows": 23,
+      "training_quantile_bin_counts": [
+        101,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        101
+      ],
+      "calibration_target_mean": 124.69768553972244,
+      "calibration_target_std": 6.878685264614353,
+      "calibration_target_unique_values": 504,
+      "capped_train_raw_rows_sha256": "12f5ecde8f3db0855a18eb916864b3d724edbc5e3253ba4b338acf61069290ba",
+      "official_test_raw_rows_sha256": "ac41dd4a9a78ef870427c6535f47a0448fb46a71b37013ab923c65dfef844e80",
+      "calibration_positions_sha256": "69cc85c25087199b5a25c699542bd1b47ab9bae4f97cb8344a82e0a27eb00874",
+      "eligible": false,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            123,
+            123,
+            122,
+            122
+          ],
+          "first_target_min": 106.11100006103516,
+          "first_target_max": 120.41899871826172,
+          "first_target_mean": 115.38916251329871,
+          "first_target_std": 3.635777287369054,
+          "first_target_unique_values": 122,
+          "first_largest_tie_count": 2,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 367,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 6,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            123,
+            122,
+            122
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            123,
+            123,
+            122,
+            122
+          ],
+          "first_target_min": 106.11100006103516,
+          "first_target_max": 120.41899871826172,
+          "first_target_mean": 115.38916251329871,
+          "first_target_std": 3.635777287369054,
+          "first_target_unique_values": 122,
+          "first_largest_tie_count": 2,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 367,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 6,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            123,
+            122,
+            122
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            123,
+            123,
+            122,
+            122
+          ],
+          "first_target_min": 106.11100006103516,
+          "first_target_max": 120.41899871826172,
+          "first_target_mean": 115.38916251329871,
+          "first_target_std": 3.635777287369054,
+          "first_target_unique_values": 122,
+          "first_largest_tie_count": 2,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 367,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 6,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            123,
+            122,
+            122
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46904/dataset_46904.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363612/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363612/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46904/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46904/dataset_46904.pq": "d98c8cf8b64d81cbd43aabd76222f4b54ae02f4cb2b67d4fb1c4ee9f309509d8",
+        ".cache/openml/org/openml/www/tasks/363612/task.xml": "3b6e76ba5eb39f7a08d16f39279546247cdbf3e0fd86b9629c87fd9a038d987d",
+        ".cache/openml/org/openml/www/tasks/363612/datasplits.arff": "266eb71df63f999f5eb67967aa347932d51dba412e2a7930f09c1233829a450a",
+        ".cache/openml/org/openml/www/datasets/46904/description.xml": "63953b4c335cb5628aa4302362c4322f59c671aab39c92c8672b110615fb7b13"
+      },
+      "calibration_sample_std_plus_1e6": 6.885413586774384,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -3.096065039179613,
+        "max": 2.3657713173955286,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "concrete_compressive_strength",
+      "dataset_id": 46917,
+      "task_id": 363625,
+      "target": "ConcreteCompressiveStrength",
+      "raw_rows": 1030,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 686,
+      "capped_train_rows": 686,
+      "official_finite_test_rows": 344,
+      "loader_default_test_cap4000_rows": 344,
+      "historical_main_test_cap2000_rows": 344,
+      "training_target_min": 2.331807851791382,
+      "training_target_max": 82.59922790527344,
+      "training_target_unique_values": 628,
+      "training_largest_tie_count": 5,
+      "training_duplicate_target_rows": 58,
+      "training_quantile_bin_counts": [
+        69,
+        69,
+        68,
+        69,
+        68,
+        69,
+        68,
+        69,
+        68,
+        69
+      ],
+      "calibration_target_mean": 35.8465800746344,
+      "calibration_target_std": 16.542283679190298,
+      "calibration_target_unique_values": 475,
+      "capped_train_raw_rows_sha256": "6fba47cb3784491aa4380316931bcaebd432a949e637d7155a9602580740f2b1",
+      "official_test_raw_rows_sha256": "fe40f2ae607d89a68104effd789e72dfc8b4d3eeb39786eacd312eae20cee63b",
+      "calibration_positions_sha256": "e92f9ebf65c43c68f9f4ea7845fcbf90f7dad7619a06af4e014964fe52ebac4f",
+      "eligible": false,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            44,
+            44,
+            43,
+            43
+          ],
+          "first_target_min": 4.82771110534668,
+          "first_target_max": 23.511131286621094,
+          "first_target_mean": 15.160166967998851,
+          "first_target_std": 5.030683390338169,
+          "first_target_unique_values": 44,
+          "first_largest_tie_count": 1,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 130,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 2,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            44,
+            43,
+            43
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            44,
+            44,
+            43,
+            43
+          ],
+          "first_target_min": 4.82771110534668,
+          "first_target_max": 23.511131286621094,
+          "first_target_mean": 15.160166967998851,
+          "first_target_std": 5.030683390338169,
+          "first_target_unique_values": 44,
+          "first_largest_tie_count": 1,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 130,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 2,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            44,
+            43,
+            43
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            44,
+            44,
+            43,
+            43
+          ],
+          "first_target_min": 4.82771110534668,
+          "first_target_max": 23.511131286621094,
+          "first_target_mean": 15.160166967998851,
+          "first_target_std": 5.030683390338169,
+          "first_target_unique_values": 44,
+          "first_largest_tie_count": 1,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 130,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 2,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            44,
+            43,
+            43
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46917/dataset_46917.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363625/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363625/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46917/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46917/dataset_46917.pq": "c5853f3c8e7e10524d81878cd2b0d61d8129242467a814187f4d015b4895df21",
+        ".cache/openml/org/openml/www/tasks/363625/task.xml": "ee2d2ce29919d8a158460cb686a09bdb77dd63259e34332d59fe9f0ed528a175",
+        ".cache/openml/org/openml/www/tasks/363625/datasplits.arff": "3f3a17de4d19bade7466313cd803f7a0f6c750dc9d54e4e77d183846b4b70a0f",
+        ".cache/openml/org/openml/www/datasets/46917/description.xml": "b287db67f090b12f69dab1463e7b11bf618c418ea09f1f86994a086bc2e63fa8"
+      },
+      "calibration_sample_std_plus_1e6": 16.558462955603822,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -2.024026765811662,
+        "max": 2.8234895929647084,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "diamonds",
+      "dataset_id": 46923,
+      "task_id": 363631,
+      "target": "price",
+      "raw_rows": 53940,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 35960,
+      "capped_train_rows": 16000,
+      "official_finite_test_rows": 17980,
+      "loader_default_test_cap4000_rows": 4000,
+      "historical_main_test_cap2000_rows": 2000,
+      "training_target_min": 334.0,
+      "training_target_max": 18806.0,
+      "training_target_unique_values": 6631,
+      "training_largest_tie_count": 46,
+      "training_duplicate_target_rows": 9369,
+      "training_quantile_bin_counts": [
+        1600,
+        1603,
+        1597,
+        1608,
+        1592,
+        1600,
+        1600,
+        1600,
+        1600,
+        1600
+      ],
+      "calibration_target_mean": 3947.2578125,
+      "calibration_target_std": 4007.3529648753447,
+      "calibration_target_unique_values": 472,
+      "capped_train_raw_rows_sha256": "1ca170830ccf7ef54c2deddaee46699158cd5e26dcf34738b63992f83cb0d41d",
+      "official_test_raw_rows_sha256": "bc9f00d93394e9a4f0a4900fc2a4ba7ee9e68e776ef8f2f7792b10dd544ae078",
+      "calibration_positions_sha256": "e9941909d225bf7fcf36341c9cfe210db0fd72305d63565c081b3bc1e4603eab",
+      "eligible": true,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "first_target_min": 334.0,
+          "first_target_max": 955.0,
+          "first_target_mean": 687.7262396694215,
+          "first_target_std": 150.06215638335303,
+          "first_target_unique_values": 556,
+          "first_largest_tie_count": 44,
+          "boundary_equal_targets_in_later_shards": 1,
+          "strictly_higher_target_donors": 11615,
+          "outgoing_noninitializer_rows": 3360,
+          "requested_1pct": 39,
+          "requested_5pct": 194,
+          "available_1pct": 39,
+          "available_5pct": 194,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3871,
+            3872,
+            3872
+          ],
+          "boundary_ties_by_source_quartile": [
+            1,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "first_target_min": 334.0,
+          "first_target_max": 955.0,
+          "first_target_mean": 687.7262396694215,
+          "first_target_std": 150.06215638335303,
+          "first_target_unique_values": 556,
+          "first_largest_tie_count": 44,
+          "boundary_equal_targets_in_later_shards": 1,
+          "strictly_higher_target_donors": 11615,
+          "outgoing_noninitializer_rows": 3360,
+          "requested_1pct": 39,
+          "requested_5pct": 194,
+          "available_1pct": 39,
+          "available_5pct": 194,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3871,
+            3872,
+            3872
+          ],
+          "boundary_ties_by_source_quartile": [
+            1,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "first_target_min": 334.0,
+          "first_target_max": 955.0,
+          "first_target_mean": 687.7262396694215,
+          "first_target_std": 150.06215638335303,
+          "first_target_unique_values": 556,
+          "first_largest_tie_count": 44,
+          "boundary_equal_targets_in_later_shards": 1,
+          "strictly_higher_target_donors": 11615,
+          "outgoing_noninitializer_rows": 3360,
+          "requested_1pct": 39,
+          "requested_5pct": 194,
+          "available_1pct": 39,
+          "available_5pct": 194,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3871,
+            3872,
+            3872
+          ],
+          "boundary_ties_by_source_quartile": [
+            1,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46923/dataset_46923.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363631/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363631/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46923/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46923/dataset_46923.pq": "e0a0bbe26b698317d32f299c6df5a1042a915eb216483c6571dd99b8557e126a",
+        ".cache/openml/org/openml/www/tasks/363631/task.xml": "d49ce975ebdcf8cadd5128c6384d619679f6370de43b1e9a46fd1256c4debb43",
+        ".cache/openml/org/openml/www/tasks/363631/datasplits.arff": "1c6787392a313464d7715581f6edf94457b631cca24d37e7188edcf66f424853",
+        ".cache/openml/org/openml/www/datasets/46923/description.xml": "6ab0f264566a21c08df25a6a6ddc84203b68e66f59808a58dbd0e3109540ecd5"
+      },
+      "calibration_sample_std_plus_1e6": 4011.272138415824,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -0.9007760350877085,
+        "max": 3.704246851067098,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "healthcare_insurance_expenses",
+      "dataset_id": 46931,
+      "task_id": 363675,
+      "target": "charges",
+      "raw_rows": 1338,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 892,
+      "capped_train_rows": 892,
+      "official_finite_test_rows": 446,
+      "loader_default_test_cap4000_rows": 446,
+      "historical_main_test_cap2000_rows": 446,
+      "training_target_min": 1121.8739013671875,
+      "training_target_max": 63770.4296875,
+      "training_target_unique_values": 892,
+      "training_largest_tie_count": 1,
+      "training_duplicate_target_rows": 0,
+      "training_quantile_bin_counts": [
+        90,
+        89,
+        89,
+        89,
+        89,
+        89,
+        89,
+        89,
+        89,
+        90
+      ],
+      "calibration_target_mean": 13524.097361087799,
+      "calibration_target_std": 12427.559210604264,
+      "calibration_target_unique_values": 512,
+      "capped_train_raw_rows_sha256": "5c74efe8282962c2dfc2a74607098e01538fdb3bbc5ba5bfa799f8ce84de648a",
+      "official_test_raw_rows_sha256": "c62175f05f2ea22256522297134d74725dcc955b1db06d88c44b6a700284ff6b",
+      "calibration_positions_sha256": "d0a76311e55d144aad95507e60cd0e6470e551717d891fd99505eb0769d9b470",
+      "eligible": false,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            95,
+            95,
+            95,
+            95
+          ],
+          "first_target_min": 1135.940673828125,
+          "first_target_max": 4686.388671875,
+          "first_target_mean": 2894.1146432976975,
+          "first_target_std": 1069.4557901033188,
+          "first_target_unique_values": 95,
+          "first_largest_tie_count": 1,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 285,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 5,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            95,
+            95,
+            95
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            95,
+            95,
+            95,
+            95
+          ],
+          "first_target_min": 1135.940673828125,
+          "first_target_max": 4686.388671875,
+          "first_target_mean": 2894.1146432976975,
+          "first_target_std": 1069.4557901033188,
+          "first_target_unique_values": 95,
+          "first_largest_tie_count": 1,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 285,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 5,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            95,
+            95,
+            95
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            95,
+            95,
+            95,
+            95
+          ],
+          "first_target_min": 1135.940673828125,
+          "first_target_max": 4686.388671875,
+          "first_target_mean": 2894.1146432976975,
+          "first_target_std": 1069.4557901033188,
+          "first_target_unique_values": 95,
+          "first_largest_tie_count": 1,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 285,
+          "outgoing_noninitializer_rows": 0,
+          "requested_1pct": 1,
+          "requested_5pct": 5,
+          "available_1pct": 0,
+          "available_5pct": 0,
+          "eligible": false,
+          "strict_donors_by_source_quartile": [
+            95,
+            95,
+            95
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46931/dataset_46931.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363675/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363675/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46931/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46931/dataset_46931.pq": "39ae8fca2934ba3e31d8176ae1ea2dd5eed0e5c0c77fbfe146317876286c1521",
+        ".cache/openml/org/openml/www/tasks/363675/task.xml": "5e2dc6588fba8959eb189a341a231b03f8978c31524194ab6766840825f9c1d6",
+        ".cache/openml/org/openml/www/tasks/363675/datasplits.arff": "494617797a4398f3051f302e9f690df8fb4b349b48958c4d417eda15414fd88b",
+        ".cache/openml/org/openml/www/datasets/46931/description.xml": "08cd18d1128f81bcff3fd6ded08785975313b567b18db3533a66f379deec4f60"
+      },
+      "calibration_sample_std_plus_1e6": 12439.713306646625,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -0.9969862772556034,
+        "max": 4.039187325930191,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "houses",
+      "dataset_id": 46934,
+      "task_id": 363678,
+      "target": "LnMedianHouseValue",
+      "raw_rows": 20640,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 13760,
+      "capped_train_rows": 13760,
+      "official_finite_test_rows": 6880,
+      "loader_default_test_cap4000_rows": 4000,
+      "historical_main_test_cap2000_rows": 2000,
+      "training_target_min": 9.769956588745117,
+      "training_target_max": 13.12236499786377,
+      "training_target_unique_values": 3521,
+      "training_largest_tie_count": 648,
+      "training_duplicate_target_rows": 10239,
+      "training_quantile_bin_counts": [
+        1376,
+        1381,
+        1376,
+        1375,
+        1372,
+        1384,
+        1369,
+        1376,
+        1375,
+        1376
+      ],
+      "calibration_target_mean": 12.090166015550494,
+      "calibration_target_std": 0.5621527093182939,
+      "calibration_target_unique_values": 439,
+      "capped_train_raw_rows_sha256": "31a594d6afa865d9b1a17d4e975fd61de520985cf562dbabb4aa59c92a0f22d9",
+      "official_test_raw_rows_sha256": "2355278041acdf24f4d8de8eb3532d5980b5e3ff555282817f44de633cd3448e",
+      "calibration_positions_sha256": "3c4ed22f603ac79ba26cc15cff235ca73f12f3bf4c5c1fb2516df681359b996c",
+      "eligible": true,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3312,
+            3312,
+            3312,
+            3312
+          ],
+          "first_target_min": 9.769956588745117,
+          "first_target_max": 11.695246696472168,
+          "first_target_mean": 11.339249263063145,
+          "first_target_std": 0.2626411958711663,
+          "first_target_unique_values": 744,
+          "first_largest_tie_count": 68,
+          "boundary_equal_targets_in_later_shards": 3,
+          "strictly_higher_target_donors": 9933,
+          "outgoing_noninitializer_rows": 2800,
+          "requested_1pct": 33,
+          "requested_5pct": 166,
+          "available_1pct": 33,
+          "available_5pct": 166,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3309,
+            3312,
+            3312
+          ],
+          "boundary_ties_by_source_quartile": [
+            3,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3312,
+            3312,
+            3312,
+            3312
+          ],
+          "first_target_min": 9.769956588745117,
+          "first_target_max": 11.695246696472168,
+          "first_target_mean": 11.339249263063145,
+          "first_target_std": 0.2626411958711663,
+          "first_target_unique_values": 744,
+          "first_largest_tie_count": 68,
+          "boundary_equal_targets_in_later_shards": 3,
+          "strictly_higher_target_donors": 9933,
+          "outgoing_noninitializer_rows": 2800,
+          "requested_1pct": 33,
+          "requested_5pct": 166,
+          "available_1pct": 33,
+          "available_5pct": 166,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3309,
+            3312,
+            3312
+          ],
+          "boundary_ties_by_source_quartile": [
+            3,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3312,
+            3312,
+            3312,
+            3312
+          ],
+          "first_target_min": 9.769956588745117,
+          "first_target_max": 11.695246696472168,
+          "first_target_mean": 11.339249263063145,
+          "first_target_std": 0.2626411958711663,
+          "first_target_unique_values": 744,
+          "first_largest_tie_count": 68,
+          "boundary_equal_targets_in_later_shards": 3,
+          "strictly_higher_target_donors": 9933,
+          "outgoing_noninitializer_rows": 2800,
+          "requested_1pct": 33,
+          "requested_5pct": 166,
+          "available_1pct": 33,
+          "available_5pct": 166,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3309,
+            3312,
+            3312
+          ],
+          "boundary_ties_by_source_quartile": [
+            3,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46934/dataset_46934.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363678/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363678/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46934/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46934/dataset_46934.pq": "450e15e660005e5f286d69a1651e99aab276420bc8557c82bad86a3d1d084090",
+        ".cache/openml/org/openml/www/tasks/363678/task.xml": "1c0e804096d1559b7bf6d519f68657edb740cbb5aa1462e6be2096da72552e68",
+        ".cache/openml/org/openml/www/tasks/363678/datasplits.arff": "94cd663542680058406a14b6485788844f2782ef19614aa734efdad98e172e04",
+        ".cache/openml/org/openml/www/datasets/46934/description.xml": "f789781c14cf07f2b8e934f9ce02e47f9c5cf3ab5025a23e8742669ad9c9b3a1"
+      },
+      "calibration_sample_std_plus_1e6": 0.5627034920504932,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -4.123325089649838,
+        "max": 1.8343568093951919,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "miami_housing",
+      "dataset_id": 46942,
+      "task_id": 363686,
+      "target": "SALE_PRC",
+      "raw_rows": 13776,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 9184,
+      "capped_train_rows": 9184,
+      "official_finite_test_rows": 4592,
+      "loader_default_test_cap4000_rows": 4000,
+      "historical_main_test_cap2000_rows": 2000,
+      "training_target_min": 72000.0,
+      "training_target_max": 2650000.0,
+      "training_target_unique_values": 1703,
+      "training_largest_tie_count": 127,
+      "training_duplicate_target_rows": 7481,
+      "training_quantile_bin_counts": [
+        920,
+        917,
+        975,
+        878,
+        913,
+        910,
+        949,
+        904,
+        899,
+        919
+      ],
+      "calibration_target_mean": 392584.017578125,
+      "calibration_target_std": 290846.93363165983,
+      "calibration_target_unique_values": 301,
+      "capped_train_raw_rows_sha256": "75bb25746f6c0d38a97b0e4cc8f18f8d0c70e34f94c6e04bc9d3ed35dc43a0a5",
+      "official_test_raw_rows_sha256": "09af810c50eec2e685ab9c197c7a204fc13c1393dbaa9308fc9b520dedc0d010",
+      "calibration_positions_sha256": "c9b9672f2573dd7619428efc6e6e80180ce5395711fd3e658bc0494d28b55911",
+      "eligible": true,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            2168,
+            2168,
+            2168,
+            2168
+          ],
+          "first_target_min": 72000.0,
+          "first_target_max": 235000.0,
+          "first_target_mean": 180609.37269372694,
+          "first_target_std": 39798.54189719097,
+          "first_target_unique_values": 342,
+          "first_largest_tie_count": 91,
+          "boundary_equal_targets_in_later_shards": 46,
+          "strictly_higher_target_donors": 6458,
+          "outgoing_noninitializer_rows": 1656,
+          "requested_1pct": 22,
+          "requested_5pct": 108,
+          "available_1pct": 22,
+          "available_5pct": 108,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            2122,
+            2168,
+            2168
+          ],
+          "boundary_ties_by_source_quartile": [
+            46,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            2168,
+            2168,
+            2168,
+            2168
+          ],
+          "first_target_min": 72000.0,
+          "first_target_max": 235000.0,
+          "first_target_mean": 180609.37269372694,
+          "first_target_std": 39798.54189719097,
+          "first_target_unique_values": 342,
+          "first_largest_tie_count": 91,
+          "boundary_equal_targets_in_later_shards": 46,
+          "strictly_higher_target_donors": 6458,
+          "outgoing_noninitializer_rows": 1656,
+          "requested_1pct": 22,
+          "requested_5pct": 108,
+          "available_1pct": 22,
+          "available_5pct": 108,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            2122,
+            2168,
+            2168
+          ],
+          "boundary_ties_by_source_quartile": [
+            46,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            2168,
+            2168,
+            2168,
+            2168
+          ],
+          "first_target_min": 72000.0,
+          "first_target_max": 235000.0,
+          "first_target_mean": 180609.37269372694,
+          "first_target_std": 39798.54189719097,
+          "first_target_unique_values": 342,
+          "first_largest_tie_count": 91,
+          "boundary_equal_targets_in_later_shards": 46,
+          "strictly_higher_target_donors": 6458,
+          "outgoing_noninitializer_rows": 1656,
+          "requested_1pct": 22,
+          "requested_5pct": 108,
+          "available_1pct": 22,
+          "available_5pct": 108,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            2122,
+            2168,
+            2168
+          ],
+          "boundary_ties_by_source_quartile": [
+            46,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46942/dataset_46942.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363686/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363686/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46942/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46942/dataset_46942.pq": "eb38dc11f87c375ca4a66222ce03cb7cd1d0e38084d9a91d4635f09900dfb898",
+        ".cache/openml/org/openml/www/tasks/363686/task.xml": "e1b9946d4422565beac9dc185164c02f86a0bd1379c9e9f09bfd9705f6928f72",
+        ".cache/openml/org/openml/www/tasks/363686/datasplits.arff": "ff6cf25f064b9c28fdfca54243668af27463a0f4599bf706312a3c341f7fd7d1",
+        ".cache/openml/org/openml/www/datasets/46942/description.xml": "b3c5a431c8afa36642bbbc71ccd82f122f322e1a6991245295787e1d357fda3c"
+      },
+      "calibration_sample_std_plus_1e6": 291131.3805795005,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -1.1011661365394505,
+        "max": 7.753942491285073,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "physiochemical_protein",
+      "dataset_id": 46949,
+      "task_id": 363693,
+      "target": "ResidualSize",
+      "raw_rows": 45730,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 30486,
+      "capped_train_rows": 16000,
+      "official_finite_test_rows": 15244,
+      "loader_default_test_cap4000_rows": 4000,
+      "historical_main_test_cap2000_rows": 2000,
+      "training_target_min": 0.0,
+      "training_target_max": 20.99799919128418,
+      "training_target_unique_values": 9534,
+      "training_largest_tie_count": 109,
+      "training_duplicate_target_rows": 6466,
+      "training_quantile_bin_counts": [
+        1600,
+        1601,
+        1599,
+        1601,
+        1599,
+        1601,
+        1599,
+        1600,
+        1601,
+        1599
+      ],
+      "calibration_target_mean": 7.719519526988734,
+      "calibration_target_std": 6.14830459664211,
+      "calibration_target_unique_values": 497,
+      "capped_train_raw_rows_sha256": "7b43dcae5d19ffff2c77ba41d979381f7278a88c88546569c2bea93db815a903",
+      "official_test_raw_rows_sha256": "2bf04325b173bd8d8dd6887c1189069dc89a2ad6f7a8a28ebf2071f9281e1642",
+      "calibration_positions_sha256": "2e9f7e83400043e5b343dc3d0151303b069f814e3ccfabfbcf14ec5be60fa3a4",
+      "eligible": true,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "first_target_min": 0.0,
+          "first_target_max": 2.2869999408721924,
+          "first_target_mean": 1.5847326961599968,
+          "first_target_std": 0.5189369873386562,
+          "first_target_unique_values": 1408,
+          "first_largest_tie_count": 107,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 11616,
+          "outgoing_noninitializer_rows": 3360,
+          "requested_1pct": 39,
+          "requested_5pct": 194,
+          "available_1pct": 39,
+          "available_5pct": 194,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3872,
+            3872,
+            3872
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "first_target_min": 0.0,
+          "first_target_max": 2.2869999408721924,
+          "first_target_mean": 1.5847326961599968,
+          "first_target_std": 0.5189369873386562,
+          "first_target_unique_values": 1408,
+          "first_largest_tie_count": 107,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 11616,
+          "outgoing_noninitializer_rows": 3360,
+          "requested_1pct": 39,
+          "requested_5pct": 194,
+          "available_1pct": 39,
+          "available_5pct": 194,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3872,
+            3872,
+            3872
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "first_target_min": 0.0,
+          "first_target_max": 2.2869999408721924,
+          "first_target_mean": 1.5847326961599968,
+          "first_target_std": 0.5189369873386562,
+          "first_target_unique_values": 1408,
+          "first_largest_tie_count": 107,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 11616,
+          "outgoing_noninitializer_rows": 3360,
+          "requested_1pct": 39,
+          "requested_5pct": 194,
+          "available_1pct": 39,
+          "available_5pct": 194,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3872,
+            3872,
+            3872
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46949/dataset_46949.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363693/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363693/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46949/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46949/dataset_46949.pq": "46732a883605311a85cc743e61980fb2766a1374e2bb7a40bd0727f15e845429",
+        ".cache/openml/org/openml/www/tasks/363693/task.xml": "ec4496fd2af9307ebefe12b8dfadffa569481abbc6cfb26eb173df1b5ce954af",
+        ".cache/openml/org/openml/www/tasks/363693/datasplits.arff": "8a404621daffccdca9198dbc2b6bdedb081b175f42d1d0a6c9448d58c7487ac8",
+        ".cache/openml/org/openml/www/datasets/46949/description.xml": "bb3f9220df4d28ee529588598736bb40f153d5044f836f69eb462ba49ab6f94c"
+      },
+      "calibration_sample_std_plus_1e6": 6.154318609909688,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -1.2543256234018756,
+        "max": 2.1575872986027127,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "superconductivity",
+      "dataset_id": 46961,
+      "task_id": 363705,
+      "target": "critical_temp",
+      "raw_rows": 21263,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 14175,
+      "capped_train_rows": 14175,
+      "official_finite_test_rows": 7088,
+      "loader_default_test_cap4000_rows": 4000,
+      "historical_main_test_cap2000_rows": 2000,
+      "training_target_min": 0.0002099999983329326,
+      "training_target_max": 185.0,
+      "training_target_unique_values": 2573,
+      "training_largest_tie_count": 104,
+      "training_duplicate_target_rows": 11602,
+      "training_quantile_bin_counts": [
+        1454,
+        1381,
+        1422,
+        1421,
+        1428,
+        1404,
+        1440,
+        1390,
+        1419,
+        1416
+      ],
+      "calibration_target_mean": 34.892513852901175,
+      "calibration_target_std": 34.895121926792726,
+      "calibration_target_unique_values": 392,
+      "capped_train_raw_rows_sha256": "9b5799646ddb64c2a697dfcb34a4274e4aa7d167b15620342c71abf6a5612494",
+      "official_test_raw_rows_sha256": "ab60b2642365a4b52e93fe65a6b24600da37a8d17e575718c187ebf88aadd0e0",
+      "calibration_positions_sha256": "75f9044f961bc0bebb71ba6fff31a507fce1c6f2e5075e9d0bd873380c6dcc12",
+      "eligible": true,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3416,
+            3416,
+            3416,
+            3415
+          ],
+          "first_target_min": 0.0002099999983329326,
+          "first_target_max": 5.329999923706055,
+          "first_target_mean": 2.52850410196607,
+          "first_target_std": 1.495863861719469,
+          "first_target_unique_values": 782,
+          "first_largest_tie_count": 57,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 10247,
+          "outgoing_noninitializer_rows": 2904,
+          "requested_1pct": 34,
+          "requested_5pct": 171,
+          "available_1pct": 34,
+          "available_5pct": 171,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3416,
+            3416,
+            3415
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3416,
+            3416,
+            3416,
+            3415
+          ],
+          "first_target_min": 0.0002099999983329326,
+          "first_target_max": 5.329999923706055,
+          "first_target_mean": 2.52850410196607,
+          "first_target_std": 1.495863861719469,
+          "first_target_unique_values": 782,
+          "first_largest_tie_count": 57,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 10247,
+          "outgoing_noninitializer_rows": 2904,
+          "requested_1pct": 34,
+          "requested_5pct": 171,
+          "available_1pct": 34,
+          "available_5pct": 171,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3416,
+            3416,
+            3415
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3416,
+            3416,
+            3416,
+            3415
+          ],
+          "first_target_min": 0.0002099999983329326,
+          "first_target_max": 5.329999923706055,
+          "first_target_mean": 2.52850410196607,
+          "first_target_std": 1.495863861719469,
+          "first_target_unique_values": 782,
+          "first_largest_tie_count": 57,
+          "boundary_equal_targets_in_later_shards": 0,
+          "strictly_higher_target_donors": 10247,
+          "outgoing_noninitializer_rows": 2904,
+          "requested_1pct": 34,
+          "requested_5pct": 171,
+          "available_1pct": 34,
+          "available_5pct": 171,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            3416,
+            3416,
+            3415
+          ],
+          "boundary_ties_by_source_quartile": [
+            0,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46961/dataset_46961.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363705/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363705/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46961/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46961/dataset_46961.pq": "5dd5598eb8039c9ad2c485202769a7840b7f06babcbfc700aa2e0d4712d12426",
+        ".cache/openml/org/openml/www/tasks/363705/task.xml": "014f357d80bf4e03d6fbba3e6f978826a651c099a7e6a77050daa65dcfb7ace5",
+        ".cache/openml/org/openml/www/tasks/363705/datasplits.arff": "6999c31011f7044479c4aae7c386f1ea42cd08936a85ca217aaae53a03ab8491",
+        ".cache/openml/org/openml/www/datasets/46961/description.xml": "a325f84d0d9545d1a0383e872c22f6ba1db08d870aecf41016dfe482054184ba"
+      },
+      "calibration_sample_std_plus_1e6": 34.929250193557316,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -0.9989422521110606,
+        "max": 4.297472328071505,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    },
+    {
+      "dataset": "wine_quality",
+      "dataset_id": 46964,
+      "task_id": 363708,
+      "target": "median_wine_quality",
+      "raw_rows": 6497,
+      "nonfinite_targets_removed": 0,
+      "float32_targets_all_finite": true,
+      "official_finite_train_rows": 4331,
+      "capped_train_rows": 4331,
+      "official_finite_test_rows": 2166,
+      "loader_default_test_cap4000_rows": 2166,
+      "historical_main_test_cap2000_rows": 2000,
+      "training_target_min": 3.0,
+      "training_target_max": 9.0,
+      "training_target_unique_values": 7,
+      "training_largest_tie_count": 1884,
+      "training_duplicate_target_rows": 4324,
+      "training_quantile_bin_counts": [
+        3482,
+        849
+      ],
+      "calibration_target_mean": 5.841796875,
+      "calibration_target_std": 0.861713349229449,
+      "calibration_target_unique_values": 6,
+      "capped_train_raw_rows_sha256": "5fa9b912e765766abd9936661a97d4eb508d6de7c42b35ccc53b3302d2b1c858",
+      "official_test_raw_rows_sha256": "669506fd7fab10e59cba6a8ab5a19c8ff565b671dfd40fbe33b29f484ada05f8",
+      "calibration_positions_sha256": "8a2f05311d0ac19eccb5bdb9c378dd2afcdab1f10dda9edca8fad7ef70c6c9cc",
+      "eligible": true,
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            955,
+            955,
+            955,
+            954
+          ],
+          "first_target_min": 3.0,
+          "first_target_max": 5.0,
+          "first_target_mean": 4.826178010471204,
+          "first_target_std": 0.44267812960146946,
+          "first_target_unique_values": 3,
+          "first_largest_tie_count": 814,
+          "boundary_equal_targets_in_later_shards": 469,
+          "strictly_higher_target_donors": 2395,
+          "outgoing_noninitializer_rows": 443,
+          "requested_1pct": 10,
+          "requested_5pct": 48,
+          "available_1pct": 10,
+          "available_5pct": 48,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            486,
+            955,
+            954
+          ],
+          "boundary_ties_by_source_quartile": [
+            469,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            955,
+            955,
+            955,
+            954
+          ],
+          "first_target_min": 3.0,
+          "first_target_max": 5.0,
+          "first_target_mean": 4.826178010471204,
+          "first_target_std": 0.44267812960146946,
+          "first_target_unique_values": 3,
+          "first_largest_tie_count": 814,
+          "boundary_equal_targets_in_later_shards": 469,
+          "strictly_higher_target_donors": 2395,
+          "outgoing_noninitializer_rows": 443,
+          "requested_1pct": 10,
+          "requested_5pct": 48,
+          "available_1pct": 10,
+          "available_5pct": 48,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            486,
+            955,
+            954
+          ],
+          "boundary_ties_by_source_quartile": [
+            469,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            955,
+            955,
+            955,
+            954
+          ],
+          "first_target_min": 3.0,
+          "first_target_max": 5.0,
+          "first_target_mean": 4.826178010471204,
+          "first_target_std": 0.44267812960146946,
+          "first_target_unique_values": 3,
+          "first_largest_tie_count": 814,
+          "boundary_equal_targets_in_later_shards": 469,
+          "strictly_higher_target_donors": 2395,
+          "outgoing_noninitializer_rows": 443,
+          "requested_1pct": 10,
+          "requested_5pct": 48,
+          "available_1pct": 10,
+          "available_5pct": 48,
+          "eligible": true,
+          "strict_donors_by_source_quartile": [
+            486,
+            955,
+            954
+          ],
+          "boundary_ties_by_source_quartile": [
+            469,
+            0,
+            0
+          ],
+          "balanced_5pct_donor_capacity_sufficient": true
+        }
+      ],
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46964/dataset_46964.pq",
+        "task_xml": ".cache/openml/org/openml/www/tasks/363708/task.xml",
+        "splits_arff": ".cache/openml/org/openml/www/tasks/363708/datasplits.arff",
+        "description_xml": ".cache/openml/org/openml/www/datasets/46964/description.xml"
+      },
+      "source_sha256": {
+        ".cache/openml/org/openml/www/datasets/46964/dataset_46964.pq": "d34509cc5ecaca4dfe35ea0eb72211f20aed8b88b6f727ab4a5d4bf4943277ee",
+        ".cache/openml/org/openml/www/tasks/363708/task.xml": "f0c255652c8d6b42e81a718ab192bcae438ef6f20c77df17f6c2b14dbb1d8d4f",
+        ".cache/openml/org/openml/www/tasks/363708/datasplits.arff": "a8d15a50fd2a7cfaf13bbe54ee2f91211a3a1406d9afb4e6642df68243250c15",
+        ".cache/openml/org/openml/www/datasets/46964/description.xml": "b03799d2386a0c2beb73406d12e336c16d75e3c57faa334346476202274cb6cb"
+      },
+      "calibration_sample_std_plus_1e6": 0.8625571008726574,
+      "calibration_normalized_training": {
+        "method": "float64 mean and sampleSD(ddof1)+1e-6 of calibration targetvalues; diagnostic normalization only",
+        "min": -3.2946188398715015,
+        "max": 3.661442380805648,
+        "below_minus10": 0,
+        "above_plus10": 0,
+        "outside_bin_fraction": 0.0
+      }
+    }
+  ],
+  "extra_training_diagnostics": "Per-source-quartile strictdonor counts and calibration-normalized trainingtarget tails; no test outcomes read."
+}

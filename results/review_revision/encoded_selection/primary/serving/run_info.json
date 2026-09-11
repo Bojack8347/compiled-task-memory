@@ -1,0 +1,38 @@
+{
+  "started_unix": 1788930985.3799968,
+  "pid": 331736,
+  "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+  "torch": "2.11.0+cu130",
+  "numpy": "2.5.2",
+  "pandas": "2.3.3",
+  "nvidia_before": {
+    "returncode": 0,
+    "stdout": "Wed Sep  9 01:16:25 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.173.02             Driver Version: 580.173.02     CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GB10                    On  |   0000000F:01:00.0 Off |                  N/A |\n| N/A   50C    P8              4W /  N/A  | Not Supported          |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            2907      G   /usr/lib/xorg/Xorg                       18MiB |\n|    0   N/A  N/A            4021      G   /usr/bin/gnome-shell                      6MiB |\n+-----------------------------------------------------------------------------------------+\n",
+    "stderr": ""
+  },
+  "source_protocol_sha256": "bce993379dc789d30defad693d911048a5814a47d78c21e6ef6d67cae82c4d09",
+  "serving_protocol_sha256": "9abb2aba8a506acf5e518d7462ab3cc7ca8b1fcf326c8f76116600be09439636",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": null,
+    "OMP_NUM_THREADS": "10",
+    "OPENBLAS_NUM_THREADS": "10",
+    "MKL_NUM_THREADS": "10"
+  },
+  "actual_loaded_checkpoint": {
+    "path": "./.cache/huggingface/hub/models--Layer6--TabDPT/blobs/06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd",
+    "sha256": "06680220fd66c4524051706b98c1c659a674d19d3a766cd0bb276505e99faccd"
+  },
+  "device_name": "NVIDIA GB10",
+  "runtime": {
+    "d": 512,
+    "max_features": 128,
+    "num_threads": 10
+  },
+  "finished_unix": 1788931295.1256635,
+  "nvidia_after": {
+    "returncode": 0,
+    "stdout": "Wed Sep  9 01:21:35 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.173.02             Driver Version: 580.173.02     CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GB10                    On  |   0000000F:01:00.0 Off |                  N/A |\n| N/A   66C    P0             44W /  N/A  | Not Supported          |     77%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A            2907      G   /usr/lib/xorg/Xorg                       18MiB |\n|    0   N/A  N/A            4021      G   /usr/bin/gnome-shell                      6MiB |\n|    0   N/A  N/A          331736      C   .venv/bin/python                        486MiB |\n+-----------------------------------------------------------------------------------------+\n",
+    "stderr": ""
+  },
+  "completed": true
+}

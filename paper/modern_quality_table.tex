@@ -1,0 +1,12 @@
+\begin{table}[t]
+\centering\small
+\caption{Clean modern-backbone comparison: mean AUC over the same 35 datasets, with three seeds. Compact arms use $K=512$; both optimization arms use 100 steps. All arms use the complete outer training pool.}
+\label{tab:clean}
+\begin{tabular}{@{}lcc@{}}\toprule
+Context / objective & TabDPT & TabICLv2 \\\midrule
+Full context & 0.8524 & 0.8560 \\
+Selected rows & 0.8155 & 0.8226 \\
+CE memory & 0.8162 & 0.8193 \\
+CE+KL memory & 0.8386 & 0.8447 \\\bottomrule
+\end{tabular}
+\end{table}

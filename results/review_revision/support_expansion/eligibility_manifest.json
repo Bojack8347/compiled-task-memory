@@ -1,0 +1,5716 @@
+{
+  "created_utc": "2026-09-10T05:25:11Z",
+  "selection_basis": "source metadata, official training labels and fixed partition structure only; no model outcomes",
+  "scope": "extension on benchmark-seen datasets; prospective six-task cohort remains separate",
+  "main_35_protocol": "results/review_revision/matched_context/da511c696d054bb4/protocol.json",
+  "main_35_protocol_sha256": "c153cad5a207d52cd98ad87fd16da1a8b23984a8c7d9b3cbc9d017c29278ded0",
+  "old_8_protocol": "results/review_revision/encoded_selection/primary/protocol.json",
+  "old_8_protocol_sha256": "bce993379dc789d30defad693d911048a5814a47d78c21e6ef6d67cae82c4d09",
+  "total_datasets": 35,
+  "eligible_datasets": 20,
+  "additional_datasets": [
+    "bank-marketing",
+    "churn",
+    "coil2000_insurance_policies",
+    "credit_card_clients_default",
+    "customer_satisfaction_in_airline",
+    "heloc",
+    "in_vehicle_coupon_recommendation",
+    "jm1",
+    "kddcup09_appetency",
+    "online_shoppers_intention",
+    "polish_companies_bankruptcy",
+    "taiwanese_bankruptcy_prediction"
+  ],
+  "previous_eight_count": 8,
+  "excluded_count": 15,
+  "records": [
+    {
+      "dataset": "APSFailure",
+      "dataset_id": 46908,
+      "task_id": 363616,
+      "target": "AirPressureSystemFailure",
+      "previous_eight": true,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46908/dataset_46908.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46908/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46908/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363616/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363616/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "b43f3448ca335258b2b813adea6104daa8cd3e18d5ed62243da43065a4fb4504",
+        "description": "0db5b9b226f131cb78dc56333deda86bb1d44202305641bd3d6146864fd0732f",
+        "features": "d642d0ebbc0795482fcbbdfc6a5ae77050e6166e3afd962067169e9fc335464e",
+        "task": "535a76fdb07f39bfb9f188d347a5a74831ef148cff7db2e06162ec53d06a171c",
+        "splits": "248095ec9fcada1021859ee0fbf1974b78fbb3dcc32622b50148462b2c7daa15"
+      },
+      "n_classes": 2,
+      "n_train": 16000,
+      "n_test": 25334,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        15711,
+        289
+      ],
+      "label_vocabulary": [
+        "neg",
+        "pos"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3592,
+              280
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 280,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3592,
+              280
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 280,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3592,
+              280
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 280,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        }
+      ],
+      "train_global_positions_sha256": "6a960d7588d2a0533b2cfefc185bade2a75fdcb195e3027531d061a8266e4cff",
+      "test_selected_positions_sha256": "ea55ada72d016d260d336d1801de82a99cb50f0bb185066634eac23ebe05439f",
+      "calibration_positions_sha256": "44503a3ac09fdb32912739753c68a1bbc4f15e46a4faeb4d3c72982692ce8456"
+    },
+    {
+      "dataset": "Amazon_employee_access",
+      "dataset_id": 46905,
+      "task_id": 363613,
+      "target": "ResourceApproved",
+      "previous_eight": true,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46905/dataset_46905.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46905/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46905/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363613/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363613/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "d1be0e14e9f48fd596aa5767fbd6b0f0d4b430902ffdf06b0e78e9e29a805f63",
+        "description": "9136804a46c96eb1217fa2800e4ef00ac09750223aef709f2497265bbd2711e9",
+        "features": "50acaa04360b8cdd1999ecfdd20e77de161d74c75b36bf20f96ddc2d4c197cb9",
+        "task": "02267d5bec1d2bb8ec4598c7b49fb4b5fa907a4838abcd293bb18d4f2d732916",
+        "splits": "fd1a8de6385321a6a6325ccee7a78f09c8cf42ea2797936d88231d44cc8d617b"
+      },
+      "n_classes": 2,
+      "n_train": 16000,
+      "n_test": 10923,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        15074,
+        926
+      ],
+      "label_vocabulary": [
+        "Yes",
+        "No"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2976,
+              896
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 896,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2976,
+              896
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 896,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2976,
+              896
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 896,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        }
+      ],
+      "train_global_positions_sha256": "a7a06a922514fbc9959c772d1dc0cb9be9e9de3bba113421adc9429741d12a39",
+      "test_selected_positions_sha256": "ecb8f855eb789eb928b871a2034942ac74469929318ecbc4f42d3dedbf6f3b4f",
+      "calibration_positions_sha256": "b99997b81bf8f3af1cdaab81f6c32d864eb2e147ea57796fb103132e053743bb"
+    },
+    {
+      "dataset": "Bank_Customer_Churn",
+      "dataset_id": 46911,
+      "task_id": 363619,
+      "target": "churn",
+      "previous_eight": true,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46911/dataset_46911.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46911/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46911/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363619/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363619/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "6f3d4f9bd184d860799df33d8101fcc708dd54bc4e07e27ab810b84c2f821611",
+        "description": "3d0b0d090963e4981e3bffc00facc33b718e71943a698a0cfb092994223e101e",
+        "features": "8b62211adcc844aa02288aa1f75f59898cf7e6d81a26179fa8e5a2fa4a32482d",
+        "task": "8e29279ccfe7ae3a9af59838e029190f183b126085829e89213ad6ce0a93c75d",
+        "splits": "8d3ac56798489457412ba8c475982221aafbe33868b2dc4c2e19266ca7a04e17"
+      },
+      "n_classes": 2,
+      "n_train": 6666,
+      "n_test": 3334,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        5308,
+        1358
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            1539,
+            1539,
+            1538,
+            1538
+          ],
+          "shard_class_counts": [
+            [
+              1539,
+              0
+            ],
+            [
+              1539,
+              0
+            ],
+            [
+              1538,
+              0
+            ],
+            [
+              284,
+              1254
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1027,
+          "class_one_donors": 1254,
+          "requested_doses": {
+            "0.01": 15,
+            "0.05": 77
+          },
+          "available_doses": {
+            "0.01": 15,
+            "0.05": 77
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            1539,
+            1539,
+            1538,
+            1538
+          ],
+          "shard_class_counts": [
+            [
+              1539,
+              0
+            ],
+            [
+              1539,
+              0
+            ],
+            [
+              1538,
+              0
+            ],
+            [
+              284,
+              1254
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1027,
+          "class_one_donors": 1254,
+          "requested_doses": {
+            "0.01": 15,
+            "0.05": 77
+          },
+          "available_doses": {
+            "0.01": 15,
+            "0.05": 77
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            1539,
+            1539,
+            1538,
+            1538
+          ],
+          "shard_class_counts": [
+            [
+              1539,
+              0
+            ],
+            [
+              1539,
+              0
+            ],
+            [
+              1538,
+              0
+            ],
+            [
+              284,
+              1254
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1027,
+          "class_one_donors": 1254,
+          "requested_doses": {
+            "0.01": 15,
+            "0.05": 77
+          },
+          "available_doses": {
+            "0.01": 15,
+            "0.05": 77
+          }
+        }
+      ],
+      "train_global_positions_sha256": "25c7c70894b53044c78cf945b63f0defc18c7a324c8b7895a7087cac35963699",
+      "test_selected_positions_sha256": "da85acddad7b30c8074d8582cce99c54048b266afeefd9f170b7ebad9e64c37d",
+      "calibration_positions_sha256": "8bbe761bca81453a01c6443816319174ec02074125d19bd746a774dc4e5e4a06"
+    },
+    {
+      "dataset": "Bioresponse",
+      "dataset_id": 46912,
+      "task_id": 363620,
+      "target": "MoleculeElicitsResponse",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46912/dataset_46912.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46912/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46912/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363620/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363620/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "44ec2028029fc3a234e63483dbcd69455c70c353a7a6c1df8952fff823dc096e",
+        "description": "f88fabfda015c5642bc9396a1c36d472a54d8d0a82af3f614c7109e0422d6768",
+        "features": "499b1a68c94c8368e7cbd86beae1f59f3b509b2071e7a977b1d862da1993928a",
+        "task": "fd707148e04c41bcc7dbc01cce108c2686c790e8b1102c1483c16c7e092b7e9b",
+        "splits": "764bc21cc554ce73eb645d44c20f3fa61c7ff993f7eeba8c2b5ceee267bf1b59"
+      },
+      "n_classes": 2,
+      "n_train": 2500,
+      "n_test": 1251,
+      "n_evaluated_test": 1251,
+      "training_class_counts": [
+        1356,
+        1144
+      ],
+      "label_vocabulary": [
+        "Yes",
+        "No"
+      ],
+      "eligible": false,
+      "reason": "insufficient_rows_for_four_distinct_512_slot_shards",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            497,
+            497,
+            497,
+            497
+          ],
+          "shard_class_counts": [
+            [
+              497,
+              0
+            ],
+            [
+              497,
+              0
+            ],
+            [
+              84,
+              413
+            ],
+            [
+              0,
+              497
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 910,
+          "requested_doses": {
+            "0.01": 5,
+            "0.05": 25
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            497,
+            497,
+            497,
+            497
+          ],
+          "shard_class_counts": [
+            [
+              497,
+              0
+            ],
+            [
+              497,
+              0
+            ],
+            [
+              84,
+              413
+            ],
+            [
+              0,
+              497
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 910,
+          "requested_doses": {
+            "0.01": 5,
+            "0.05": 25
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            497,
+            497,
+            497,
+            497
+          ],
+          "shard_class_counts": [
+            [
+              497,
+              0
+            ],
+            [
+              497,
+              0
+            ],
+            [
+              84,
+              413
+            ],
+            [
+              0,
+              497
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 910,
+          "requested_doses": {
+            "0.01": 5,
+            "0.05": 25
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "9fd83365421afc2871e0b4fb7cb4dfc49222fec557eee6bbe3a000d08cc353d0",
+      "test_selected_positions_sha256": "e484d37eca7fc629b35f65088c873dfbf0307fdcb2c8ac539915dd313d8b544a",
+      "calibration_positions_sha256": "c4d3993fdc989827316323bdf305b96f695615aec9bdd99f21e24d98706f61ea"
+    },
+    {
+      "dataset": "Diabetes130US",
+      "dataset_id": 46922,
+      "task_id": 363630,
+      "target": "EarlyReadmission",
+      "previous_eight": true,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46922/dataset_46922.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46922/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46922/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363630/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363630/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "ef4db493d52450dec9e3dbb9e633c8b735a5ab459ba446cfff7e8d1c752b4e18",
+        "description": "7a5e31f2e33487f194e8a034d9bcd7d96a192837066af0151f51eea5c72a31ea",
+        "features": "3f3fa4f771aca039dcfd70d89cf96950692123092fa8f9f73dbbe4f727f51fb5",
+        "task": "145cce9da2d4640c02c90b48281bffd8d0bc48c6d2108d533ead7ee857211a40",
+        "splits": "bb183d3c72c52de7c428b9e5ce72057659dfcabda7e3bef51a3fdb98917d432d"
+      },
+      "n_classes": 2,
+      "n_train": 16000,
+      "n_test": 23840,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        14592,
+        1408
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2509,
+              1363
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 1363,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2509,
+              1363
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 1363,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2509,
+              1363
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 1363,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        }
+      ],
+      "train_global_positions_sha256": "5840e1274ec2bbb42c1dd42fcf07b8e14f97c1487be2bc52d20f0af7662e205b",
+      "test_selected_positions_sha256": "da8610564e354aeaa9d90a3c309f2f2bd9df78d65cb08f235b6f0f06f41d1ec3",
+      "calibration_positions_sha256": "6520d8fc97cb5c8b134532eb1753a21b3721fab3d082d9bf0fed53b06cabc1cd"
+    },
+    {
+      "dataset": "E-CommereShippingData",
+      "dataset_id": 46924,
+      "task_id": 363632,
+      "target": "ArrivedLate",
+      "previous_eight": true,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46924/dataset_46924.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46924/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46924/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363632/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363632/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "a66d12fb54521e405bd98321a1b89bd0c076144a609e0bb56059b15309ba932e",
+        "description": "4e28529d85fc827491357f09e5158eeeb32062a0e85d20241cfee75cbe8e42bc",
+        "features": "3c8de9ca92fe8e86e37e7d625f069ce8b6a8c1592d8042a0d0f866ac25eccfe2",
+        "task": "4c5812f3dcb4dcf2ea4769fa83e3a80b355a36c9bc3aff8c15901da7c0d6c807",
+        "splits": "e009d41940b7393745e47ad67a7ce6c75b4c6858ea1d0b66ee8532ac2713ceb5"
+      },
+      "n_classes": 2,
+      "n_train": 7332,
+      "n_test": 3667,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        2957,
+        4375
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            1705,
+            1705,
+            1705,
+            1705
+          ],
+          "shard_class_counts": [
+            [
+              1705,
+              0
+            ],
+            [
+              1046,
+              659
+            ],
+            [
+              0,
+              1705
+            ],
+            [
+              0,
+              1705
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1193,
+          "class_one_donors": 4069,
+          "requested_doses": {
+            "0.01": 17,
+            "0.05": 85
+          },
+          "available_doses": {
+            "0.01": 17,
+            "0.05": 85
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            1705,
+            1705,
+            1705,
+            1705
+          ],
+          "shard_class_counts": [
+            [
+              1705,
+              0
+            ],
+            [
+              1046,
+              659
+            ],
+            [
+              0,
+              1705
+            ],
+            [
+              0,
+              1705
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1193,
+          "class_one_donors": 4069,
+          "requested_doses": {
+            "0.01": 17,
+            "0.05": 85
+          },
+          "available_doses": {
+            "0.01": 17,
+            "0.05": 85
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            1705,
+            1705,
+            1705,
+            1705
+          ],
+          "shard_class_counts": [
+            [
+              1705,
+              0
+            ],
+            [
+              1046,
+              659
+            ],
+            [
+              0,
+              1705
+            ],
+            [
+              0,
+              1705
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1193,
+          "class_one_donors": 4069,
+          "requested_doses": {
+            "0.01": 17,
+            "0.05": 85
+          },
+          "available_doses": {
+            "0.01": 17,
+            "0.05": 85
+          }
+        }
+      ],
+      "train_global_positions_sha256": "d5f5380039e51d96e1c849feea43c93d48f46c95a9219d83ee11e8dfa91414fb",
+      "test_selected_positions_sha256": "f5e0af07ce0d928ebe07057d575d016dd45a0cca5c5d035d0ceb527826282850",
+      "calibration_positions_sha256": "a8f00d8b7fd54be9f56d4a4ab779ec6788b936222a3596915a99521995a35bc8"
+    },
+    {
+      "dataset": "Fitness_Club",
+      "dataset_id": 46927,
+      "task_id": 363671,
+      "target": "attended",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46927/dataset_46927.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46927/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46927/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363671/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363671/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "24ad1662eeaa9ebf3f269dd86631d2466cc136075a0af6de8b7b18384459e617",
+        "description": "613982b0d5214602b433685b97aaa18f22cc2a2e7db2ae52f9b5d99c8f395890",
+        "features": "77a457f4ad5979e66f2f4693482d1c2b9493874488700fa97ab83200363abedb",
+        "task": "f133640f5844ad5f44e696d23d4cad6f5430f07206a5ca3c62046f4e6f322292",
+        "splits": "1cc81a0ec8b78e739cc600e915bb30fd5229779e56789c4e03c0a04e805950e6"
+      },
+      "n_classes": 2,
+      "n_train": 1000,
+      "n_test": 500,
+      "n_evaluated_test": 500,
+      "training_class_counts": [
+        302,
+        698
+      ],
+      "label_vocabulary": [
+        "Yes",
+        "No"
+      ],
+      "eligible": false,
+      "reason": "insufficient_rows_for_four_distinct_512_slot_shards",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            122,
+            122,
+            122,
+            122
+          ],
+          "shard_class_counts": [
+            [
+              122,
+              0
+            ],
+            [
+              25,
+              97
+            ],
+            [
+              0,
+              122
+            ],
+            [
+              0,
+              122
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 341,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 6
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            122,
+            122,
+            122,
+            122
+          ],
+          "shard_class_counts": [
+            [
+              122,
+              0
+            ],
+            [
+              25,
+              97
+            ],
+            [
+              0,
+              122
+            ],
+            [
+              0,
+              122
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 341,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 6
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            122,
+            122,
+            122,
+            122
+          ],
+          "shard_class_counts": [
+            [
+              122,
+              0
+            ],
+            [
+              25,
+              97
+            ],
+            [
+              0,
+              122
+            ],
+            [
+              0,
+              122
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 341,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 6
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "a1d046446294df677eb03a17e3f2d0ea3a218848d2616372a2e975628595a97b",
+      "test_selected_positions_sha256": "569b5bd5c5db6f0d8284fe0a4043caa997fbf4c4db681942ced3873ebd6803f7",
+      "calibration_positions_sha256": "2ad9aac523cb1f9e80dcd17a12cc77133905af7914afa7f73f822495f088809c"
+    },
+    {
+      "dataset": "GiveMeSomeCredit",
+      "dataset_id": 46929,
+      "task_id": 363673,
+      "target": "FinancialDistressNextTwoYears",
+      "previous_eight": true,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46929/dataset_46929.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46929/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46929/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363673/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363673/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "bd4eeb5341b179a4caaa48a6e673f8198014455608f5afe21a3f6f1a900498f9",
+        "description": "af97130fe69d8c7ca9808cb2b5ae32ea49015e079020b97bd6fbffa6fd4ef2ad",
+        "features": "ea12b37269347846f4bbb7695f8964162024804c6fc8253c302e00c34268d797",
+        "task": "e99d689da012002cafa8d7c6a451e4fe8cf74dc311999f06f7c3f80e0fc16c6e",
+        "splits": "baf88a57ad38ee1be65f269e131131fc0554094b91b224bbe2d79ed04961b371"
+      },
+      "n_classes": 2,
+      "n_train": 16000,
+      "n_test": 50000,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        14931,
+        1069
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2837,
+              1035
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 1035,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2837,
+              1035
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 1035,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2837,
+              1035
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 1035,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        }
+      ],
+      "train_global_positions_sha256": "304332e21b71336ae73fa7b918f90491ac3e9d3dcce2a153067d5fd839e199cc",
+      "test_selected_positions_sha256": "3565261a2df1caeb0ab244970bd2600cfee9bc25b921710e36f9eb7afdfd3445",
+      "calibration_positions_sha256": "5b60dde9007829fb42482afc6a864a4d1e707b775a76d80e8f0faee213593eda"
+    },
+    {
+      "dataset": "HR_Analytics_Job_Change_of_Data_Scientis",
+      "dataset_id": 46935,
+      "task_id": 363679,
+      "target": "LookingForJobChange",
+      "previous_eight": true,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46935/dataset_46935.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46935/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46935/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363679/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363679/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "78a3794c05892d9af21223e83d3ee797a2feae80a4bd0c1bd501a6c8b504e998",
+        "description": "aa940390a2a3f836dd3ccec353d25f165f2e984fe6a1200ca53db76475f5fa84",
+        "features": "ab96092bb8b27497f1a8bf5630964d871c4bbd57e15742ae74bc6cd2f9d9a8b0",
+        "task": "76587145e556dad5c5f7dcfba374f6e92c5e6de103eab2306893d3855a62ccd5",
+        "splits": "12dfd11fc403ad90f6313bcb983260c6741dc552ab7e8b2d9855886553a60bb4"
+      },
+      "n_classes": 2,
+      "n_train": 12772,
+      "n_test": 6386,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        9587,
+        3185
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3065,
+            3065,
+            3065,
+            3065
+          ],
+          "shard_class_counts": [
+            [
+              3065,
+              0
+            ],
+            [
+              3065,
+              0
+            ],
+            [
+              3065,
+              0
+            ],
+            [
+              8,
+              3057
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 2553,
+          "class_one_donors": 3057,
+          "requested_doses": {
+            "0.01": 31,
+            "0.05": 153
+          },
+          "available_doses": {
+            "0.01": 31,
+            "0.05": 153
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3065,
+            3065,
+            3065,
+            3065
+          ],
+          "shard_class_counts": [
+            [
+              3065,
+              0
+            ],
+            [
+              3065,
+              0
+            ],
+            [
+              3065,
+              0
+            ],
+            [
+              8,
+              3057
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 2553,
+          "class_one_donors": 3057,
+          "requested_doses": {
+            "0.01": 31,
+            "0.05": 153
+          },
+          "available_doses": {
+            "0.01": 31,
+            "0.05": 153
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3065,
+            3065,
+            3065,
+            3065
+          ],
+          "shard_class_counts": [
+            [
+              3065,
+              0
+            ],
+            [
+              3065,
+              0
+            ],
+            [
+              3065,
+              0
+            ],
+            [
+              8,
+              3057
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 2553,
+          "class_one_donors": 3057,
+          "requested_doses": {
+            "0.01": 31,
+            "0.05": 153
+          },
+          "available_doses": {
+            "0.01": 31,
+            "0.05": 153
+          }
+        }
+      ],
+      "train_global_positions_sha256": "ac04e6a8f3183882c5ff82a07b4da3649d0296f697843d22e25ffdcb3ab87464",
+      "test_selected_positions_sha256": "9da2e63435c6a928d834ec611932775d76b9a9de5bbb92a4f4c2682666a78ee9",
+      "calibration_positions_sha256": "814a09b59ebf8aeca1fab406d2d0a29d5811b34ae876a26bbe815bf78eccee23"
+    },
+    {
+      "dataset": "Is-this-a-good-customer",
+      "dataset_id": 46938,
+      "task_id": 363682,
+      "target": "bad_client_target",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46938/dataset_46938.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46938/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46938/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363682/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363682/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "3aaa17c39e531131573284fcdcf511c1a763d4593ff9d8b87f61536af912ddcf",
+        "description": "dbe413448e88b4e3c8ec62c555ee907cbe3a17d5c44ab7aaae1dda0ae762ea90",
+        "features": "2269895c6d6adc2933c5360eb2b6e19d5aa3aa218a0685f6b3af052c1358274c",
+        "task": "61db05796bb7a2d3a371c43c9fddb1fa9d54c476402402aad3bbcf25003f5573",
+        "splits": "602b06ab19ba2aa186d914b39573f3440f2ae477c87f72aadfe4d8b1c79a3aa8"
+      },
+      "n_classes": 2,
+      "n_train": 1148,
+      "n_test": 575,
+      "n_evaluated_test": 575,
+      "training_class_counts": [
+        1018,
+        130
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": false,
+      "reason": "insufficient_rows_for_four_distinct_512_slot_shards",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            159,
+            159,
+            159,
+            159
+          ],
+          "shard_class_counts": [
+            [
+              159,
+              0
+            ],
+            [
+              159,
+              0
+            ],
+            [
+              159,
+              0
+            ],
+            [
+              87,
+              72
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 72,
+          "requested_doses": {
+            "0.01": 2,
+            "0.05": 8
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            159,
+            159,
+            159,
+            159
+          ],
+          "shard_class_counts": [
+            [
+              159,
+              0
+            ],
+            [
+              159,
+              0
+            ],
+            [
+              159,
+              0
+            ],
+            [
+              87,
+              72
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 72,
+          "requested_doses": {
+            "0.01": 2,
+            "0.05": 8
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            159,
+            159,
+            159,
+            159
+          ],
+          "shard_class_counts": [
+            [
+              159,
+              0
+            ],
+            [
+              159,
+              0
+            ],
+            [
+              159,
+              0
+            ],
+            [
+              87,
+              72
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 72,
+          "requested_doses": {
+            "0.01": 2,
+            "0.05": 8
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "3e82d4bff571071a508aca80e25693c9c270757b58715d90d31341e4a7c1236d",
+      "test_selected_positions_sha256": "c777ade3bdebb711fc6f57367264787bafa5c20c017131bb7fc239d611e53e09",
+      "calibration_positions_sha256": "d1e465ef3ac8a57722d78ffca00f17b97f061d65d6f374988ac12fd20bd0f399"
+    },
+    {
+      "dataset": "MIC",
+      "dataset_id": 46980,
+      "task_id": 363711,
+      "target": "LET_IS",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46980/dataset_46980.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46980/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46980/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363711/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363711/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "c11fbe1287697050d5bfb4b99bec749cb6ec59518feb86af573dedd55515cb30",
+        "description": "d29ab2c7be23804b7dd85251acdb24c33507a6fc9fe04e8514cfbe515c8bd9de",
+        "features": "9aeb9d7ad103e0c3b85bed2fe1ac4e01558735b1201a27cc45951e21ad38f353",
+        "task": "a59fb05be3a3d8f3a5f2ad5b27f8d08ba4542f1e86698c5aed3be88f6470a1b6",
+        "splits": "534c74f4da6e639f4c623dc9c3c6989279e00bf6b9aa74f0dfb2a18f793f58ce"
+      },
+      "n_classes": 8,
+      "n_train": 1132,
+      "n_test": 567,
+      "n_evaluated_test": 567,
+      "training_class_counts": [
+        952,
+        73,
+        36,
+        18,
+        18,
+        8,
+        12,
+        15
+      ],
+      "label_vocabulary": [
+        "alive",
+        "cardiogenic_shock",
+        "myocardial_rupture",
+        "asystole",
+        "ventricular_fibrillation",
+        "thromboembolism",
+        "pulmonary_edema",
+        "progress_congestive_heart_failure"
+      ],
+      "eligible": false,
+      "reason": "multiclass_target",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            155,
+            155,
+            155,
+            155
+          ],
+          "shard_class_counts": [
+            [
+              155,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              155,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              155,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              56,
+              40,
+              20,
+              10,
+              10,
+              4,
+              7,
+              8
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 40,
+          "requested_doses": {
+            "0.01": 2,
+            "0.05": 8
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            155,
+            155,
+            155,
+            155
+          ],
+          "shard_class_counts": [
+            [
+              155,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              155,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              155,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              56,
+              40,
+              20,
+              10,
+              10,
+              4,
+              7,
+              8
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 40,
+          "requested_doses": {
+            "0.01": 2,
+            "0.05": 8
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            155,
+            155,
+            155,
+            155
+          ],
+          "shard_class_counts": [
+            [
+              155,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              155,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              155,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              56,
+              40,
+              20,
+              10,
+              10,
+              4,
+              7,
+              8
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 40,
+          "requested_doses": {
+            "0.01": 2,
+            "0.05": 8
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "f8002eabed216be73273049c44117c38ad359a839a597cd9c24bbec1dc887f74",
+      "test_selected_positions_sha256": "f17587bf54e1ac7cfc93e688432e61b8b7bae65b2b7949ae8cb30a1554888388",
+      "calibration_positions_sha256": "34ffe0e3f8c8bfdff6840d74fef4bd4d400f5ea31c2d44f86e89c622462fec9f"
+    },
+    {
+      "dataset": "Marketing_Campaign",
+      "dataset_id": 46940,
+      "task_id": 363684,
+      "target": "Response",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46940/dataset_46940.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46940/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46940/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363684/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363684/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "e468d6379be297953dac8780594ccdd98af606a6c5bd7ee43408365a27a360a6",
+        "description": "85e22924d24826d478b2939a6cde0c5d932adf75cf80553d73cfae9650d85f62",
+        "features": "59e45770fcdb3fc4467196aa73fc4591f64112247a20b912c2578181d6fc81fc",
+        "task": "53e703e3d9450463cb42e94a8b9fcb8dc7edd0afafc4f99991bc5d41d2f203fd",
+        "splits": "aab7701ec1345ed03a81e58acb9519150088b75f295f7560d27fa42b97ac1c21"
+      },
+      "n_classes": 2,
+      "n_train": 1493,
+      "n_test": 747,
+      "n_evaluated_test": 747,
+      "training_class_counts": [
+        1270,
+        223
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": false,
+      "reason": "insufficient_rows_for_four_distinct_512_slot_shards",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            246,
+            245,
+            245,
+            245
+          ],
+          "shard_class_counts": [
+            [
+              246,
+              0
+            ],
+            [
+              245,
+              0
+            ],
+            [
+              245,
+              0
+            ],
+            [
+              98,
+              147
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 147,
+          "requested_doses": {
+            "0.01": 2,
+            "0.05": 12
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            246,
+            245,
+            245,
+            245
+          ],
+          "shard_class_counts": [
+            [
+              246,
+              0
+            ],
+            [
+              245,
+              0
+            ],
+            [
+              245,
+              0
+            ],
+            [
+              98,
+              147
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 147,
+          "requested_doses": {
+            "0.01": 2,
+            "0.05": 12
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            246,
+            245,
+            245,
+            245
+          ],
+          "shard_class_counts": [
+            [
+              246,
+              0
+            ],
+            [
+              245,
+              0
+            ],
+            [
+              245,
+              0
+            ],
+            [
+              98,
+              147
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 147,
+          "requested_doses": {
+            "0.01": 2,
+            "0.05": 12
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "6edfe11f48eed4a540d8d6e7c62df9597f085ea4182d15273700947cbd44fff3",
+      "test_selected_positions_sha256": "fe0e40a9562ef0c7da7dcf09b404dff80542087d91d2ebf77acb75ecd6c42241",
+      "calibration_positions_sha256": "96486d97832ca6eeb2be7b546eee9be16bef7bde09d40c0e27c65f97933f1ad6"
+    },
+    {
+      "dataset": "NATICUSdroid",
+      "dataset_id": 46969,
+      "task_id": 363689,
+      "target": "Malware",
+      "previous_eight": true,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46969/dataset_46969.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46969/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46969/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363689/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363689/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "8f328b5d8912578b7bbf702e0eeeba46a3891ba3e858bba920603dddf7292885",
+        "description": "ec7bb4a9071a3e2ee5d33becd64a2a0595af2d5b3a90b58fc5e0461e3d83bc71",
+        "features": "45029ef076da84b9ec17020fc0f5048c8e89a7623d4719f76e5294ccc846cadd",
+        "task": "cdc7b7180ddf66f5d5797fa2b4209e59d963475d4ba25d95e95f2d66e2cd2aff",
+        "splits": "fa15df1db0e0593a85994e881e189afcb3e990ecd72445c28bb722babb12e6d2"
+      },
+      "n_classes": 2,
+      "n_train": 4994,
+      "n_test": 2497,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        1750,
+        3244
+      ],
+      "label_vocabulary": [
+        "Yes",
+        "No"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            1121,
+            1121,
+            1120,
+            1120
+          ],
+          "shard_class_counts": [
+            [
+              1121,
+              0
+            ],
+            [
+              450,
+              671
+            ],
+            [
+              0,
+              1120
+            ],
+            [
+              0,
+              1120
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 609,
+          "class_one_donors": 2911,
+          "requested_doses": {
+            "0.01": 11,
+            "0.05": 56
+          },
+          "available_doses": {
+            "0.01": 11,
+            "0.05": 56
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            1121,
+            1121,
+            1120,
+            1120
+          ],
+          "shard_class_counts": [
+            [
+              1121,
+              0
+            ],
+            [
+              450,
+              671
+            ],
+            [
+              0,
+              1120
+            ],
+            [
+              0,
+              1120
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 609,
+          "class_one_donors": 2911,
+          "requested_doses": {
+            "0.01": 11,
+            "0.05": 56
+          },
+          "available_doses": {
+            "0.01": 11,
+            "0.05": 56
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            1121,
+            1121,
+            1120,
+            1120
+          ],
+          "shard_class_counts": [
+            [
+              1121,
+              0
+            ],
+            [
+              450,
+              671
+            ],
+            [
+              0,
+              1120
+            ],
+            [
+              0,
+              1120
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 609,
+          "class_one_donors": 2911,
+          "requested_doses": {
+            "0.01": 11,
+            "0.05": 56
+          },
+          "available_doses": {
+            "0.01": 11,
+            "0.05": 56
+          }
+        }
+      ],
+      "train_global_positions_sha256": "aa2dbd00c902b80da9393e6f97c9199a22c5f49b8132905fdc3a492292521f40",
+      "test_selected_positions_sha256": "da499d4a3ee1792bcf33f160b3343721b45fb62d375816e382a676d885858fdc",
+      "calibration_positions_sha256": "df0aee846dbb250ae996b4abba09e91f4a0b7e01a2d76b2806b01cd09fb8ba87"
+    },
+    {
+      "dataset": "SDSS17",
+      "dataset_id": 46955,
+      "task_id": 363699,
+      "target": "ObjectType",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46955/dataset_46955.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46955/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46955/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363699/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363699/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "668a363a27266198aa6c0da81e338e52aa91d1ca0f06a3bfc487f041f392f042",
+        "description": "257064d5f7f99221be753ca8c73a183a927b1aab13796cc3ce4f12a2762fd32e",
+        "features": "d96b9dbf1200b84568626ba9e6ed8c84429b283d58ab36dcd2f322c3e2f6f756",
+        "task": "c3e95e131a9671baa153c4e23c40e0d34b30ecda6ad181b491a5a6ba255626b8",
+        "splits": "32ebe9de2fa0b2b2a1cc5e506e7ff1197c80fc731584adbd1b9288c56e185de3"
+      },
+      "n_classes": 3,
+      "n_train": 16000,
+      "n_test": 26018,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        3371,
+        2869,
+        9760
+      ],
+      "label_vocabulary": [
+        "STAR",
+        "QSO",
+        "GALAXY"
+      ],
+      "eligible": false,
+      "reason": "multiclass_target",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3263,
+              609,
+              0
+            ],
+            [
+              0,
+              2168,
+              1704
+            ],
+            [
+              0,
+              0,
+              3872
+            ],
+            [
+              0,
+              0,
+              3872
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 2168,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3263,
+              609,
+              0
+            ],
+            [
+              0,
+              2168,
+              1704
+            ],
+            [
+              0,
+              0,
+              3872
+            ],
+            [
+              0,
+              0,
+              3872
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 2168,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3263,
+              609,
+              0
+            ],
+            [
+              0,
+              2168,
+              1704
+            ],
+            [
+              0,
+              0,
+              3872
+            ],
+            [
+              0,
+              0,
+              3872
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 2168,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "aa7194691f3ab4538df98fe088d9d1ccfc45b62a22f374330c321805dd5d8cd6",
+      "test_selected_positions_sha256": "5d826abc5e1ea32cbd99732852c7dd01fc494a1a318c800b51fbe757e9b58d1f",
+      "calibration_positions_sha256": "f5cdbc28c8cd75a29bd80624e9f8d692e6a2f0678c13bd5b41553c439b46442c"
+    },
+    {
+      "dataset": "bank-marketing",
+      "dataset_id": 46910,
+      "task_id": 363618,
+      "target": "SubscribeTermDeposit",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46910/dataset_46910.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46910/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46910/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363618/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363618/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "6ff0f63c357ed5e31ab264621ed8f78290951cf9823017b9555b84efd1efcddc",
+        "description": "af8b45b0e15ab8efec9996929a46fb0ff4e62303445e472319912983954b12d8",
+        "features": "4920859a7d1bb1a2638891cfd92b040ef8affd58c89f305e6919bbf683388b65",
+        "task": "cf9dc68f60601446e5e40e9c5af64f08305f72389840f638ea5a1c4a06f40f96",
+        "splits": "23f3bdbfac922624f67253f14396abddf65cac6c3df6462551628544d19a1141"
+      },
+      "n_classes": 2,
+      "n_train": 16000,
+      "n_test": 15071,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        14128,
+        1872
+      ],
+      "label_vocabulary": [
+        "no",
+        "yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2060,
+              1812
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 1812,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2060,
+              1812
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 1812,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              2060,
+              1812
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 1812,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        }
+      ],
+      "train_global_positions_sha256": "d18dd348be96a0f62971b15a60164e096b4aa96d01235ba9a95b051024f2fd7d",
+      "test_selected_positions_sha256": "e07635eb58f641c7aa1933e027433867acdf53db6f19caa66f3cfbca41590b6a",
+      "calibration_positions_sha256": "63aa500f0d10a8dfb40d218a14b0db2258c48390ef6671c57d86e327cd002645"
+    },
+    {
+      "dataset": "churn",
+      "dataset_id": 46915,
+      "task_id": 363623,
+      "target": "CustomerChurned",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46915/dataset_46915.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46915/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46915/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363623/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363623/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "22960d2796ac7ec4fa7f2ba775095746ba82d42b3e4e798d3a4adb5b0a1907d7",
+        "description": "b58c684e28282f8d1b90e87033905acaceceade5bd8dc31a18ac5e1ee5d2c74f",
+        "features": "89e7dfbbd1094e2d624060de0fd0f71decb58888a1b6139a402f44de0cec2aa1",
+        "task": "56f54cd622c0b7de50866e920c58b54a0c6d87c3edb82e9c915b4d3855a1455f",
+        "splits": "f25454e6da408c210b001b2d6d81d24757817ec505f0d1caf8553618dd864803"
+      },
+      "n_classes": 2,
+      "n_train": 3333,
+      "n_test": 1667,
+      "n_evaluated_test": 1667,
+      "training_class_counts": [
+        2862,
+        471
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            706,
+            705,
+            705,
+            705
+          ],
+          "shard_class_counts": [
+            [
+              706,
+              0
+            ],
+            [
+              705,
+              0
+            ],
+            [
+              705,
+              0
+            ],
+            [
+              306,
+              399
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 194,
+          "class_one_donors": 399,
+          "requested_doses": {
+            "0.01": 7,
+            "0.05": 35
+          },
+          "available_doses": {
+            "0.01": 7,
+            "0.05": 35
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            706,
+            705,
+            705,
+            705
+          ],
+          "shard_class_counts": [
+            [
+              706,
+              0
+            ],
+            [
+              705,
+              0
+            ],
+            [
+              705,
+              0
+            ],
+            [
+              306,
+              399
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 194,
+          "class_one_donors": 399,
+          "requested_doses": {
+            "0.01": 7,
+            "0.05": 35
+          },
+          "available_doses": {
+            "0.01": 7,
+            "0.05": 35
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            706,
+            705,
+            705,
+            705
+          ],
+          "shard_class_counts": [
+            [
+              706,
+              0
+            ],
+            [
+              705,
+              0
+            ],
+            [
+              705,
+              0
+            ],
+            [
+              306,
+              399
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 194,
+          "class_one_donors": 399,
+          "requested_doses": {
+            "0.01": 7,
+            "0.05": 35
+          },
+          "available_doses": {
+            "0.01": 7,
+            "0.05": 35
+          }
+        }
+      ],
+      "train_global_positions_sha256": "eb63439dd8e7de346769d6d283ecf222a477ccc9d801bb607721092d6b5d0109",
+      "test_selected_positions_sha256": "9ca915e9f3974a49824eda2ca3dbd1869fb7c4ea3ba46b9f98e24bbe0fbb3a35",
+      "calibration_positions_sha256": "578a959985b197df14e1eef41873377b6b70e7d40ac8aa8d2a6f31544405f242"
+    },
+    {
+      "dataset": "coil2000_insurance_policies",
+      "dataset_id": 46916,
+      "task_id": 363624,
+      "target": "MobileHomePolicy",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46916/dataset_46916.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46916/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46916/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363624/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363624/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "0ee5db0a99138321d9384ffc3db18e068da6a9f215ab7922bc7f0bc2f18b6796",
+        "description": "63bc18545d39215808101d4ad699f04f16c85e354aa16736c11ec5ddac41cee6",
+        "features": "d1e1b48c65894956d9b40f7205383637ec8abb07ed121942bf5606d87585b3ee",
+        "task": "98240b3bab058603d7a735f4f516ba71cf3dcdde5c28467a4bbedf1ad7163b6b",
+        "splits": "2049b946c8bf721f13648788585a90a0e5d8ced04377c32a053e75c1145fd6fc"
+      },
+      "n_classes": 2,
+      "n_train": 6548,
+      "n_test": 3274,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        6157,
+        391
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            1509,
+            1509,
+            1509,
+            1509
+          ],
+          "shard_class_counts": [
+            [
+              1509,
+              0
+            ],
+            [
+              1509,
+              0
+            ],
+            [
+              1509,
+              0
+            ],
+            [
+              1149,
+              360
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 997,
+          "class_one_donors": 360,
+          "requested_doses": {
+            "0.01": 15,
+            "0.05": 75
+          },
+          "available_doses": {
+            "0.01": 15,
+            "0.05": 75
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            1509,
+            1509,
+            1509,
+            1509
+          ],
+          "shard_class_counts": [
+            [
+              1509,
+              0
+            ],
+            [
+              1509,
+              0
+            ],
+            [
+              1509,
+              0
+            ],
+            [
+              1149,
+              360
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 997,
+          "class_one_donors": 360,
+          "requested_doses": {
+            "0.01": 15,
+            "0.05": 75
+          },
+          "available_doses": {
+            "0.01": 15,
+            "0.05": 75
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            1509,
+            1509,
+            1509,
+            1509
+          ],
+          "shard_class_counts": [
+            [
+              1509,
+              0
+            ],
+            [
+              1509,
+              0
+            ],
+            [
+              1509,
+              0
+            ],
+            [
+              1149,
+              360
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 997,
+          "class_one_donors": 360,
+          "requested_doses": {
+            "0.01": 15,
+            "0.05": 75
+          },
+          "available_doses": {
+            "0.01": 15,
+            "0.05": 75
+          }
+        }
+      ],
+      "train_global_positions_sha256": "7c9f2f7508f082d7fc85e7864d3eb5cc044eb9de5b8ceda291287d615aaab9da",
+      "test_selected_positions_sha256": "d8777162baaa59fe6f644d4ba5a9840945555c89d548ab367f8b7d7a000c91a7",
+      "calibration_positions_sha256": "0c038018942dcbd841735bfbcfb57931c035e5c7ca7f7f413f10bd48b688f29a"
+    },
+    {
+      "dataset": "credit-g",
+      "dataset_id": 46918,
+      "task_id": 363626,
+      "target": "good_or_bad_customer",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46918/dataset_46918.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46918/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46918/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363626/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363626/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "bb071acb26470d6f7b6d0c8aa8fcfac7ced2d2172bee74f41fbbd82e4e84f31a",
+        "description": "36e95aa387ca1c1d5b44162188acdc7d328abd98f2a65b3d53a69e11b2778e54",
+        "features": "a1edf8910a5ddb8c8a6bede539dbe45ebd817137c96d67f88b9e33966a2a8805",
+        "task": "18ca85d3200fa6b89d89d57dc86d684abd14df9ede5aa47095b8a1b317849d5a",
+        "splits": "8eaeca1e8b783d94604a04a2ce4af14c4d643ca6d88249741cbe87cee4a541eb"
+      },
+      "n_classes": 2,
+      "n_train": 666,
+      "n_test": 334,
+      "n_evaluated_test": 334,
+      "training_class_counts": [
+        200,
+        466
+      ],
+      "label_vocabulary": [
+        "bad",
+        "good"
+      ],
+      "eligible": false,
+      "reason": "insufficient_rows_for_four_distinct_512_slot_shards",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            39,
+            39,
+            38,
+            38
+          ],
+          "shard_class_counts": [
+            [
+              39,
+              0
+            ],
+            [
+              7,
+              32
+            ],
+            [
+              0,
+              38
+            ],
+            [
+              0,
+              38
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 108,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 2
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            39,
+            39,
+            38,
+            38
+          ],
+          "shard_class_counts": [
+            [
+              39,
+              0
+            ],
+            [
+              7,
+              32
+            ],
+            [
+              0,
+              38
+            ],
+            [
+              0,
+              38
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 108,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 2
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            39,
+            39,
+            38,
+            38
+          ],
+          "shard_class_counts": [
+            [
+              39,
+              0
+            ],
+            [
+              7,
+              32
+            ],
+            [
+              0,
+              38
+            ],
+            [
+              0,
+              38
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 108,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 2
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "95691fe6eeef09d3e460ba97895a48db4de137f0f098cc3ef137c0b99c697239",
+      "test_selected_positions_sha256": "b06eb9f6c9e90cdbf780c6b3d7526766b20de963426d0bc50ba3536c9a919671",
+      "calibration_positions_sha256": "a22dc5c212a575c73b86b66478e342382891e5ced5f0cf2d45f40aa8ec244cc0"
+    },
+    {
+      "dataset": "credit_card_clients_default",
+      "dataset_id": 46919,
+      "task_id": 363627,
+      "target": "DefaultOnPaymentNextMonth",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46919/dataset_46919.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46919/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46919/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363627/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363627/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "b49c5ab1e36de1a512f30523be95e996070327acf79d503745686bcdf2fc6e77",
+        "description": "6251487a3ce9c08bbade2b9f24b70d256cea9c31e5bca5aba0e0605b6232b0a8",
+        "features": "8ea8dc039bf257d903659fb76f711fcd39e3d49669f5b33e0bb5e89750c3da4a",
+        "task": "e85e0a6f7c3c76459405a2b0d5ac5e0b92c02430069dbe27064cb8f03246dca5",
+        "splits": "b7c08e2d431bd2a702a45dce759ccb77b73f41a43fc9eb57bb9b22a1aaca8074"
+      },
+      "n_classes": 2,
+      "n_train": 16000,
+      "n_test": 10000,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        12461,
+        3539
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              446,
+              3426
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 3426,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              446,
+              3426
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 3426,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              446,
+              3426
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 3426,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        }
+      ],
+      "train_global_positions_sha256": "e03a497e887beab07a777ec5e41fcd69f5a4f2814e2132241aca9dcd792289a3",
+      "test_selected_positions_sha256": "97e91de1f67e6e5a73365d67a4f6f7d61d5f0b587855891a92370cc382aea297",
+      "calibration_positions_sha256": "48c9b3938fbab4edf6bea4b6546e302c253356837e3741c62ab2238e2de1a6d3"
+    },
+    {
+      "dataset": "customer_satisfaction_in_airline",
+      "dataset_id": 46920,
+      "task_id": 363628,
+      "target": "satisfaction",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46920/dataset_46920.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46920/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46920/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363628/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363628/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "fe1e17384dba5214792d92b2a32786374730726f9fcf384cfd55b37f7912990b",
+        "description": "6ae13d079088138c559e7211956800cdb9b2333873ab408444e6cf1a05c633ee",
+        "features": "3855ff7334ad72ffe7a520060d56b8088f3559e995623ab4dc54fd0fbe24b141",
+        "task": "1af7ca740af33c54775695c1b4a4f479b4698c3887bf8fa370c75aa2e6c3f2fc",
+        "splits": "6c381da831abe3ce79ba85378fe0c6f729ea7713077e71041780036238c095c8"
+      },
+      "n_classes": 2,
+      "n_train": 16000,
+      "n_test": 43294,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        7243,
+        8757
+      ],
+      "label_vocabulary": [
+        "dissatisfied",
+        "satisfied"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3139,
+              733
+            ],
+            [
+              0,
+              3872
+            ],
+            [
+              0,
+              3872
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 8477,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3139,
+              733
+            ],
+            [
+              0,
+              3872
+            ],
+            [
+              0,
+              3872
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 8477,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3139,
+              733
+            ],
+            [
+              0,
+              3872
+            ],
+            [
+              0,
+              3872
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 8477,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        }
+      ],
+      "train_global_positions_sha256": "018127e418bf49742b3d06e303c26efc620b2b2c4f24ffe2cf01e50a1de3a569",
+      "test_selected_positions_sha256": "2d2be35389050a4a55909d038cae4eb4970388ba2ef690baea089556e233d2a4",
+      "calibration_positions_sha256": "d5f8ddd42dde529f71fbd1f26eca4eaf6ae592a3fa04da394bf17c2b5a49c58e"
+    },
+    {
+      "dataset": "hazelnut-spread-contaminant-detection",
+      "dataset_id": 46930,
+      "task_id": 363674,
+      "target": "Contaminated",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46930/dataset_46930.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46930/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46930/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363674/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363674/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "e77e8942836e009170196386614de7e378cde967787bef2445e241aaaa98791e",
+        "description": "0d0520208bea724dc1fc17ec7b53aa63d68c8b23f2f5dcd84a13c81de7654da1",
+        "features": "cf70c6f481fb89d2be3139493e049e8781fbc511ebc73fcaab66fb745740f277",
+        "task": "d912758502143789738e1aaf2c354d1c148942e2642b12cf2159bf0dec9a10d7",
+        "splits": "ada6a5b96eb8ba57039500a4ee68478527bec7b5609140f503936d58038346cb"
+      },
+      "n_classes": 2,
+      "n_train": 1600,
+      "n_test": 800,
+      "n_evaluated_test": 800,
+      "training_class_counts": [
+        800,
+        800
+      ],
+      "label_vocabulary": [
+        "0",
+        "1"
+      ],
+      "eligible": false,
+      "reason": "insufficient_rows_for_four_distinct_512_slot_shards",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            272,
+            272,
+            272,
+            272
+          ],
+          "shard_class_counts": [
+            [
+              272,
+              0
+            ],
+            [
+              272,
+              0
+            ],
+            [
+              0,
+              272
+            ],
+            [
+              0,
+              272
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 0,
+          "eligible_outgoing": 0,
+          "class_one_donors": 544,
+          "requested_doses": {
+            "0.01": 3,
+            "0.05": 14
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            272,
+            272,
+            272,
+            272
+          ],
+          "shard_class_counts": [
+            [
+              272,
+              0
+            ],
+            [
+              272,
+              0
+            ],
+            [
+              0,
+              272
+            ],
+            [
+              0,
+              272
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 0,
+          "eligible_outgoing": 0,
+          "class_one_donors": 544,
+          "requested_doses": {
+            "0.01": 3,
+            "0.05": 14
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            272,
+            272,
+            272,
+            272
+          ],
+          "shard_class_counts": [
+            [
+              272,
+              0
+            ],
+            [
+              272,
+              0
+            ],
+            [
+              0,
+              272
+            ],
+            [
+              0,
+              272
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 0,
+          "eligible_outgoing": 0,
+          "class_one_donors": 544,
+          "requested_doses": {
+            "0.01": 3,
+            "0.05": 14
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "5b2587e1ac7c9fae47d06cbd14ae8f6efab06b0b3a54ba29c09a017b89213f78",
+      "test_selected_positions_sha256": "af2131516816e53bc4909e70d24fe48a07c19a26468cebd4c723ccaa7475a33a",
+      "calibration_positions_sha256": "c18c9354773b5dff859590eeb75cd0e10e62736f2c286accf8a037d0eaef7b87"
+    },
+    {
+      "dataset": "heloc",
+      "dataset_id": 46932,
+      "task_id": 363676,
+      "target": "RiskPerformance",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46932/dataset_46932.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46932/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46932/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363676/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363676/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "65cec2870c8bebfcd83c3923a3486155955faf5d64e3fc5b8e0ff6630eb85531",
+        "description": "0752948da30238d5fa0042de86d76995f700563d61ad3147292a8b8ceb5edab3",
+        "features": "d5e2de2a7c25ec4efd135b1ee0c6273e06af6cc71a4cf21712709bbd2384ef6a",
+        "task": "ef1d831c1ebfb98f2a9392ae9b4574213fd12fb43a9c5661661fc7693515b75f",
+        "splits": "dfd1379141cb2ae455308031790883096c36a616437e469ac2681f0399c7a19b"
+      },
+      "n_classes": 2,
+      "n_train": 6972,
+      "n_test": 3487,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        3639,
+        3333
+      ],
+      "label_vocabulary": [
+        "Bad",
+        "Good"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            1615,
+            1615,
+            1615,
+            1615
+          ],
+          "shard_class_counts": [
+            [
+              1615,
+              0
+            ],
+            [
+              1615,
+              0
+            ],
+            [
+              142,
+              1473
+            ],
+            [
+              0,
+              1615
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1103,
+          "class_one_donors": 3088,
+          "requested_doses": {
+            "0.01": 16,
+            "0.05": 81
+          },
+          "available_doses": {
+            "0.01": 16,
+            "0.05": 81
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            1615,
+            1615,
+            1615,
+            1615
+          ],
+          "shard_class_counts": [
+            [
+              1615,
+              0
+            ],
+            [
+              1615,
+              0
+            ],
+            [
+              142,
+              1473
+            ],
+            [
+              0,
+              1615
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1103,
+          "class_one_donors": 3088,
+          "requested_doses": {
+            "0.01": 16,
+            "0.05": 81
+          },
+          "available_doses": {
+            "0.01": 16,
+            "0.05": 81
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            1615,
+            1615,
+            1615,
+            1615
+          ],
+          "shard_class_counts": [
+            [
+              1615,
+              0
+            ],
+            [
+              1615,
+              0
+            ],
+            [
+              142,
+              1473
+            ],
+            [
+              0,
+              1615
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1103,
+          "class_one_donors": 3088,
+          "requested_doses": {
+            "0.01": 16,
+            "0.05": 81
+          },
+          "available_doses": {
+            "0.01": 16,
+            "0.05": 81
+          }
+        }
+      ],
+      "train_global_positions_sha256": "6c2b8b62f3e68140206ea88488153a04f6a89306c14648f77f062bbb05d0dcce",
+      "test_selected_positions_sha256": "0749b3a4740387fa9190f10d9b968b6eb6ef8f04fc06870a4393ce115688af67",
+      "calibration_positions_sha256": "60b91f9460cc45a91f35bf6fa1a5b91f9c366475855e00d1acee11fdf9168d87"
+    },
+    {
+      "dataset": "hiva_agnostic",
+      "dataset_id": 46933,
+      "task_id": 363677,
+      "target": "CompoundActivity",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46933/dataset_46933.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46933/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46933/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363677/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363677/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "f282b74d988af35e616c390efe0ec159a1baf99b44e208a0795db7f55f1eb04c",
+        "description": "2ecffa1aab25809d96f9b5ec4f83db2dce86f5da1f0d740cc0208f3a2b3e3965",
+        "features": "f2b4a02a6368748190d88feacef4665da210557905823bc043b50f1b222f3d4d",
+        "task": "67dfea30d8b32f3a5b0cce0dcb6d59e134fa36b3ccb8056d1c5d3774b9172757",
+        "splits": "3e00b9e902258493147745e265d17069a37784d9471c99bd17890428033cab8a"
+      },
+      "n_classes": 3,
+      "n_train": 2563,
+      "n_test": 1282,
+      "n_evaluated_test": 1282,
+      "training_class_counts": [
+        62,
+        2473,
+        28
+      ],
+      "label_vocabulary": [
+        "CM",
+        "CI",
+        "CA"
+      ],
+      "eligible": false,
+      "reason": "multiclass_target",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            513,
+            513,
+            513,
+            512
+          ],
+          "shard_class_counts": [
+            [
+              50,
+              463,
+              0
+            ],
+            [
+              0,
+              513,
+              0
+            ],
+            [
+              0,
+              513,
+              0
+            ],
+            [
+              0,
+              490,
+              22
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 1516,
+          "requested_doses": {
+            "0.01": 5,
+            "0.05": 26
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            513,
+            513,
+            513,
+            512
+          ],
+          "shard_class_counts": [
+            [
+              50,
+              463,
+              0
+            ],
+            [
+              0,
+              513,
+              0
+            ],
+            [
+              0,
+              513,
+              0
+            ],
+            [
+              0,
+              490,
+              22
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 1516,
+          "requested_doses": {
+            "0.01": 5,
+            "0.05": 26
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            513,
+            513,
+            513,
+            512
+          ],
+          "shard_class_counts": [
+            [
+              50,
+              463,
+              0
+            ],
+            [
+              0,
+              513,
+              0
+            ],
+            [
+              0,
+              513,
+              0
+            ],
+            [
+              0,
+              490,
+              22
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 1516,
+          "requested_doses": {
+            "0.01": 5,
+            "0.05": 26
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "8b357166ea1416f98191d4c2a26827d3f3a19b51e70caa97db0b3180fe72aa87",
+      "test_selected_positions_sha256": "6f9728585b85cc17a55619f4e221bbab67ae9e39e485102a8e7273dc399fe072",
+      "calibration_positions_sha256": "0dfc5e7df851e5ffad6276b51e6644ee97e26022aab9bae40472eb0092424ee6"
+    },
+    {
+      "dataset": "in_vehicle_coupon_recommendation",
+      "dataset_id": 46937,
+      "task_id": 363681,
+      "target": "AcceptCoupon",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46937/dataset_46937.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46937/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46937/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363681/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363681/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "283ffe518c4d0f7ff119896002716d64de4962c4346aec752a128bc92d644962",
+        "description": "45e6b1117f1a3515cfdfa22a18d52a4625385a19d69b055b1b18a20ba2a34e20",
+        "features": "806319e6d05a3e00bed91dbaf1e1671076bd83a8d81bc9fcf004149c3a47fc43",
+        "task": "6f89f4422dbef920922b81c529123624b07932d60022f95d3bb58aeada534c23",
+        "splits": "a9c6a3170aaabae73b91ca31f2b38f3dc7ae9da2de9c6e2074c6eee8de2ae19e"
+      },
+      "n_classes": 2,
+      "n_train": 8456,
+      "n_test": 4228,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        4806,
+        3650
+      ],
+      "label_vocabulary": [
+        "Yes",
+        "No"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            1986,
+            1986,
+            1986,
+            1986
+          ],
+          "shard_class_counts": [
+            [
+              1986,
+              0
+            ],
+            [
+              1986,
+              0
+            ],
+            [
+              543,
+              1443
+            ],
+            [
+              0,
+              1986
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1474,
+          "class_one_donors": 3429,
+          "requested_doses": {
+            "0.01": 20,
+            "0.05": 99
+          },
+          "available_doses": {
+            "0.01": 20,
+            "0.05": 99
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            1986,
+            1986,
+            1986,
+            1986
+          ],
+          "shard_class_counts": [
+            [
+              1986,
+              0
+            ],
+            [
+              1986,
+              0
+            ],
+            [
+              543,
+              1443
+            ],
+            [
+              0,
+              1986
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1474,
+          "class_one_donors": 3429,
+          "requested_doses": {
+            "0.01": 20,
+            "0.05": 99
+          },
+          "available_doses": {
+            "0.01": 20,
+            "0.05": 99
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            1986,
+            1986,
+            1986,
+            1986
+          ],
+          "shard_class_counts": [
+            [
+              1986,
+              0
+            ],
+            [
+              1986,
+              0
+            ],
+            [
+              543,
+              1443
+            ],
+            [
+              0,
+              1986
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1474,
+          "class_one_donors": 3429,
+          "requested_doses": {
+            "0.01": 20,
+            "0.05": 99
+          },
+          "available_doses": {
+            "0.01": 20,
+            "0.05": 99
+          }
+        }
+      ],
+      "train_global_positions_sha256": "4349161045a0be5f41b7801ae836b70366f839c570491b4da5807becb6927f03",
+      "test_selected_positions_sha256": "887f96916ee5698220f4b66bf65ec9676e3e5234944f7aa519cbf89ffc85e651",
+      "calibration_positions_sha256": "427bf6967eebfe86acd15840a90407bac33c403a24df6a73e88d78f46b7e4911"
+    },
+    {
+      "dataset": "jm1",
+      "dataset_id": 46979,
+      "task_id": 363712,
+      "target": "defects",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46979/dataset_46979.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46979/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46979/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363712/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363712/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "fe4cf507abfccad54b41207526ff81d1edebf5970ba89ddc47435fdfcb80a5b0",
+        "description": "de612d3826f3ea65f6cf1169619a93b17f20e2b95e84fa9480639a7922b1d9d5",
+        "features": "9686e13fe035c5118500d44dc6c717ec73fedc2b1fa89c2b9f1bad7f43c03901",
+        "task": "e60c2bbb873c093f910cfb3671b5acc465d5e5da4a2033698de4f81b8dda2fbe",
+        "splits": "db3ea5ac729726780ffe2b2c7adf7ae6d1fce5d45a51fd47ff227761a05418a0"
+      },
+      "n_classes": 2,
+      "n_train": 7256,
+      "n_test": 3629,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        5852,
+        1404
+      ],
+      "label_vocabulary": [
+        "False",
+        "True"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            1686,
+            1686,
+            1686,
+            1686
+          ],
+          "shard_class_counts": [
+            [
+              1686,
+              0
+            ],
+            [
+              1686,
+              0
+            ],
+            [
+              1686,
+              0
+            ],
+            [
+              381,
+              1305
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1174,
+          "class_one_donors": 1305,
+          "requested_doses": {
+            "0.01": 17,
+            "0.05": 84
+          },
+          "available_doses": {
+            "0.01": 17,
+            "0.05": 84
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            1686,
+            1686,
+            1686,
+            1686
+          ],
+          "shard_class_counts": [
+            [
+              1686,
+              0
+            ],
+            [
+              1686,
+              0
+            ],
+            [
+              1686,
+              0
+            ],
+            [
+              381,
+              1305
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1174,
+          "class_one_donors": 1305,
+          "requested_doses": {
+            "0.01": 17,
+            "0.05": 84
+          },
+          "available_doses": {
+            "0.01": 17,
+            "0.05": 84
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            1686,
+            1686,
+            1686,
+            1686
+          ],
+          "shard_class_counts": [
+            [
+              1686,
+              0
+            ],
+            [
+              1686,
+              0
+            ],
+            [
+              1686,
+              0
+            ],
+            [
+              381,
+              1305
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1174,
+          "class_one_donors": 1305,
+          "requested_doses": {
+            "0.01": 17,
+            "0.05": 84
+          },
+          "available_doses": {
+            "0.01": 17,
+            "0.05": 84
+          }
+        }
+      ],
+      "train_global_positions_sha256": "737c02c6434c07496120989d14484be75c6cbc168a4e77ee34704d9a52bfe86c",
+      "test_selected_positions_sha256": "e125ae19567a618a9b73578a23170b18ed30960fba436fe1f31918e06b967011",
+      "calibration_positions_sha256": "0c01b17c2b1cc71c0cdf80615e45f63e4540ceed3c12783ceb421169cdd78376"
+    },
+    {
+      "dataset": "kddcup09_appetency",
+      "dataset_id": 46939,
+      "task_id": 363683,
+      "target": "appetency",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46939/dataset_46939.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46939/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46939/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363683/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363683/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "a09221ace7ce4cff48b0c795ca46ce6a13dece2c2c62bf2337b4628ab3ab7e0e",
+        "description": "9a78e48ed71d6b1bbbdce2cdb8e04b11fa394f937ce8f78aa5a2ddb4471b9e9e",
+        "features": "2f55df43862bd33fcd8d1c787f5b18eba0385cb9fe4fea9320ce94c0cf191457",
+        "task": "f9186cac21be062d21c8a9fb64087b4f16013abc99fbaff5f9798c04455d506c",
+        "splits": "c660aa971c3b42ec820eb976f0be4c356f51f1823b0439d9c199e7853ba823ba"
+      },
+      "n_classes": 2,
+      "n_train": 16000,
+      "n_test": 16667,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        15715,
+        285
+      ],
+      "label_vocabulary": [
+        "-1",
+        "1"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3596,
+              276
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 276,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3596,
+              276
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 276,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            3872,
+            3872,
+            3872,
+            3872
+          ],
+          "shard_class_counts": [
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3872,
+              0
+            ],
+            [
+              3596,
+              276
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 3360,
+          "class_one_donors": 276,
+          "requested_doses": {
+            "0.01": 39,
+            "0.05": 194
+          },
+          "available_doses": {
+            "0.01": 39,
+            "0.05": 194
+          }
+        }
+      ],
+      "train_global_positions_sha256": "368fb84d0821b08ce3fc7b0b04c65bde475883b10f82a84805368731f7f75093",
+      "test_selected_positions_sha256": "2198b881849af64c65a02d85a69ed71e6decf2521e6070351a44ea5944997a5c",
+      "calibration_positions_sha256": "7ac003ea224cb70ec9878e008c91a49f84a893b4b3c37ec10223cd7e5ec5e0f7"
+    },
+    {
+      "dataset": "maternal_health_risk",
+      "dataset_id": 46941,
+      "task_id": 363685,
+      "target": "RiskLevel",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46941/dataset_46941.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46941/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46941/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363685/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363685/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "d9697e031fb0e3db02f3f62445ebbfdb15baff56c8cc2bc75520a4deaba83bc4",
+        "description": "0c0dd61cbb72ca8e8ca0136aa1afcc17cc357729909455d9b668f9284288e462",
+        "features": "6317b8e39292956dfa282622440c63dc0304f7b41e5dfc6c31a78416724c9ea9",
+        "task": "d362f36065a3e65625a6ef7a40b2ebf5a2829dee169216a3e201c219243e0d7d",
+        "splits": "40cb502bf5c780c9a851c304dd75cdeac689aa1532a3820f44f44de442c3ad4c"
+      },
+      "n_classes": 3,
+      "n_train": 676,
+      "n_test": 338,
+      "n_evaluated_test": 338,
+      "training_class_counts": [
+        224,
+        270,
+        182
+      ],
+      "label_vocabulary": [
+        "mid risk",
+        "low risk",
+        "high risk"
+      ],
+      "eligible": false,
+      "reason": "multiclass_target",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            41,
+            41,
+            41,
+            41
+          ],
+          "shard_class_counts": [
+            [
+              41,
+              0,
+              0
+            ],
+            [
+              13,
+              28,
+              0
+            ],
+            [
+              0,
+              38,
+              3
+            ],
+            [
+              0,
+              0,
+              41
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 66,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 2
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            41,
+            41,
+            41,
+            41
+          ],
+          "shard_class_counts": [
+            [
+              41,
+              0,
+              0
+            ],
+            [
+              13,
+              28,
+              0
+            ],
+            [
+              0,
+              38,
+              3
+            ],
+            [
+              0,
+              0,
+              41
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 66,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 2
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            41,
+            41,
+            41,
+            41
+          ],
+          "shard_class_counts": [
+            [
+              41,
+              0,
+              0
+            ],
+            [
+              13,
+              28,
+              0
+            ],
+            [
+              0,
+              38,
+              3
+            ],
+            [
+              0,
+              0,
+              41
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 66,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 2
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "dc918e8085f4add142a0428badd133631af7b5dcf1f3d67cb645e809dc098bad",
+      "test_selected_positions_sha256": "370d56de242ef39bff341b496a82cc9c4c98a0b5d9a1f033ba617f0baeade01f",
+      "calibration_positions_sha256": "4b6ac707df1577f621be28b95a55a82543c962742968d4796faa6966c4b66389"
+    },
+    {
+      "dataset": "online_shoppers_intention",
+      "dataset_id": 46947,
+      "task_id": 363691,
+      "target": "Revenue",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46947/dataset_46947.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46947/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46947/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363691/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363691/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "0c2e251ee858a9fade1822ba109f9e1ae70fdf0c7ebd76e5ff5d290d0b48e580",
+        "description": "d2f02222c88d968566de88116474256e643c56817b5ff6deb5bf780de62570ce",
+        "features": "82c8766d31b746bf9bd7f41b037526f6f1ba1bab484cc2ce0ff979387af2f5bb",
+        "task": "851f5d1438f0f6d76968d738d29dca5e67af6b08b95ddf0d4c43847182432de8",
+        "splits": "cf202c1ffa252c774e9a391b6babded7afd5a7060edb7c2cb090b3f9c021cdef"
+      },
+      "n_classes": 2,
+      "n_train": 8220,
+      "n_test": 4110,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        6948,
+        1272
+      ],
+      "label_vocabulary": [
+        "False",
+        "True"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            1927,
+            1927,
+            1927,
+            1927
+          ],
+          "shard_class_counts": [
+            [
+              1927,
+              0
+            ],
+            [
+              1927,
+              0
+            ],
+            [
+              1927,
+              0
+            ],
+            [
+              734,
+              1193
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1415,
+          "class_one_donors": 1193,
+          "requested_doses": {
+            "0.01": 19,
+            "0.05": 96
+          },
+          "available_doses": {
+            "0.01": 19,
+            "0.05": 96
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            1927,
+            1927,
+            1927,
+            1927
+          ],
+          "shard_class_counts": [
+            [
+              1927,
+              0
+            ],
+            [
+              1927,
+              0
+            ],
+            [
+              1927,
+              0
+            ],
+            [
+              734,
+              1193
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1415,
+          "class_one_donors": 1193,
+          "requested_doses": {
+            "0.01": 19,
+            "0.05": 96
+          },
+          "available_doses": {
+            "0.01": 19,
+            "0.05": 96
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            1927,
+            1927,
+            1927,
+            1927
+          ],
+          "shard_class_counts": [
+            [
+              1927,
+              0
+            ],
+            [
+              1927,
+              0
+            ],
+            [
+              1927,
+              0
+            ],
+            [
+              734,
+              1193
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 1415,
+          "class_one_donors": 1193,
+          "requested_doses": {
+            "0.01": 19,
+            "0.05": 96
+          },
+          "available_doses": {
+            "0.01": 19,
+            "0.05": 96
+          }
+        }
+      ],
+      "train_global_positions_sha256": "a8d6a7c739d7de695ba938fe6495289aa9683404e71160fa2be794d0af9e46d7",
+      "test_selected_positions_sha256": "fa7057dbaad6054741c8a8e98001e521b402b8cc084f986da2c062c61ec23571",
+      "calibration_positions_sha256": "5331fbb365fb88baa3f44acfb46c2501d04ca1a24456899fd8ad5d335fd655cb"
+    },
+    {
+      "dataset": "polish_companies_bankruptcy",
+      "dataset_id": 46950,
+      "task_id": 363694,
+      "target": "company_bankrupt",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46950/dataset_46950.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46950/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46950/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363694/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363694/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "afe5fcf497e005cd4da0e6c36ce87e899f8b3080abe53b0e52f6e6d92f3d24e1",
+        "description": "84e8b33b56fc87efb36c029f93ad05b001cf06770b5fbba23472c8428f7c2926",
+        "features": "0845970d9ce1fe5a8fa8c680314ef0401a27f8d876f4ae999cc089227e47fe14",
+        "task": "586ba7d6207841d6faa799ad212075f4a20676b8c302a0152941d8f0be6de7ad",
+        "splits": "b7a25dd575855d96d4359c8db09a339b6f675b2fd7cdc4dd4fd4bb79e5c34890"
+      },
+      "n_classes": 2,
+      "n_train": 3940,
+      "n_test": 1970,
+      "n_evaluated_test": 1970,
+      "training_class_counts": [
+        3666,
+        274
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            857,
+            857,
+            857,
+            857
+          ],
+          "shard_class_counts": [
+            [
+              857,
+              0
+            ],
+            [
+              857,
+              0
+            ],
+            [
+              857,
+              0
+            ],
+            [
+              619,
+              238
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 345,
+          "class_one_donors": 238,
+          "requested_doses": {
+            "0.01": 9,
+            "0.05": 43
+          },
+          "available_doses": {
+            "0.01": 9,
+            "0.05": 43
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            857,
+            857,
+            857,
+            857
+          ],
+          "shard_class_counts": [
+            [
+              857,
+              0
+            ],
+            [
+              857,
+              0
+            ],
+            [
+              857,
+              0
+            ],
+            [
+              619,
+              238
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 345,
+          "class_one_donors": 238,
+          "requested_doses": {
+            "0.01": 9,
+            "0.05": 43
+          },
+          "available_doses": {
+            "0.01": 9,
+            "0.05": 43
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            857,
+            857,
+            857,
+            857
+          ],
+          "shard_class_counts": [
+            [
+              857,
+              0
+            ],
+            [
+              857,
+              0
+            ],
+            [
+              857,
+              0
+            ],
+            [
+              619,
+              238
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 345,
+          "class_one_donors": 238,
+          "requested_doses": {
+            "0.01": 9,
+            "0.05": 43
+          },
+          "available_doses": {
+            "0.01": 9,
+            "0.05": 43
+          }
+        }
+      ],
+      "train_global_positions_sha256": "06c30c7a382d7ec52c756fbf30b7d93660795ef08420e3c8b4ab3375ac0135a4",
+      "test_selected_positions_sha256": "1537b7364c969a18df7c83b80a87e5505b4a4435aa16303b047de03ea9b8eb73",
+      "calibration_positions_sha256": "2964d15d0cc8034e24ab2735c8e049cd9d8e5280162e6be20e94cd4fd74085a7"
+    },
+    {
+      "dataset": "qsar-biodeg",
+      "dataset_id": 46952,
+      "task_id": 363696,
+      "target": "Biodegradable",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46952/dataset_46952.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46952/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46952/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363696/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363696/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "864c269749defdf2e50e52fa631fa89d4ad8360f3bf82bcd47e2ceaf0f48773d",
+        "description": "620c5f616268fd721ba490068fc405ddf2ea5c168f90fb822739479b3fa77801",
+        "features": "bcdfb6d8100ebc40916047430def2a4af61fa9de83e20eaba128f61db300d678",
+        "task": "b9425a7ee9bafabd19235f1eb87a7699f455ab281b5f86ad8b872b1259d1f746",
+        "splits": "e2ad9b59b06c92efafc5a9e3e89a358fc7737dece24db295595c75962f3154d2"
+      },
+      "n_classes": 2,
+      "n_train": 702,
+      "n_test": 352,
+      "n_evaluated_test": 352,
+      "training_class_counts": [
+        236,
+        466
+      ],
+      "label_vocabulary": [
+        "Yes",
+        "No"
+      ],
+      "eligible": false,
+      "reason": "insufficient_rows_for_four_distinct_512_slot_shards",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            48,
+            48,
+            47,
+            47
+          ],
+          "shard_class_counts": [
+            [
+              48,
+              0
+            ],
+            [
+              16,
+              32
+            ],
+            [
+              0,
+              47
+            ],
+            [
+              0,
+              47
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 126,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 2
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            48,
+            48,
+            47,
+            47
+          ],
+          "shard_class_counts": [
+            [
+              48,
+              0
+            ],
+            [
+              16,
+              32
+            ],
+            [
+              0,
+              47
+            ],
+            [
+              0,
+              47
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 126,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 2
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            48,
+            48,
+            47,
+            47
+          ],
+          "shard_class_counts": [
+            [
+              48,
+              0
+            ],
+            [
+              16,
+              32
+            ],
+            [
+              0,
+              47
+            ],
+            [
+              0,
+              47
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 126,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 2
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "e13f705f4571bcf280e8fb6699c1c524e05adf3aedd1414d33bc3cf77db9a20f",
+      "test_selected_positions_sha256": "b221bf3d49ebad494ce2a06e70779e14aebcbdf84f4ed5113df21718041230ef",
+      "calibration_positions_sha256": "4bd80fad96abebbd3db6df612a034f26bbb831aadf3fa3c7b9feae401e918d22"
+    },
+    {
+      "dataset": "seismic-bumps",
+      "dataset_id": 46956,
+      "task_id": 363700,
+      "target": "HighEnergySeismicBump",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46956/dataset_46956.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46956/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46956/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363700/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363700/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "907dfa3a1301742a86bd6d3e2901814d8f50489567530ce99429a4002c426a4b",
+        "description": "6249599a5bd229c9704fb5edda26f24997e58998b6778de7b936807b47326ebb",
+        "features": "8683c412838dd01d633ca5f1f27ca7149e6825626394d8e61fdc237eaad2d105",
+        "task": "27ff0dbcfb2fae6fb13983e2c5c8441ba221728ca53b0bc20408b7ac47e77382",
+        "splits": "ad73cb9e0154acd1dec4746e44fc0c1789f50caec50497eeffe664f7d9020f2f"
+      },
+      "n_classes": 2,
+      "n_train": 1722,
+      "n_test": 862,
+      "n_evaluated_test": 862,
+      "training_class_counts": [
+        1609,
+        113
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": false,
+      "reason": "insufficient_rows_for_four_distinct_512_slot_shards",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            303,
+            303,
+            302,
+            302
+          ],
+          "shard_class_counts": [
+            [
+              303,
+              0
+            ],
+            [
+              303,
+              0
+            ],
+            [
+              302,
+              0
+            ],
+            [
+              223,
+              79
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 79,
+          "requested_doses": {
+            "0.01": 3,
+            "0.05": 15
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            303,
+            303,
+            302,
+            302
+          ],
+          "shard_class_counts": [
+            [
+              303,
+              0
+            ],
+            [
+              303,
+              0
+            ],
+            [
+              302,
+              0
+            ],
+            [
+              223,
+              79
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 79,
+          "requested_doses": {
+            "0.01": 3,
+            "0.05": 15
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            303,
+            303,
+            302,
+            302
+          ],
+          "shard_class_counts": [
+            [
+              303,
+              0
+            ],
+            [
+              303,
+              0
+            ],
+            [
+              302,
+              0
+            ],
+            [
+              223,
+              79
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 0,
+          "class_one_donors": 79,
+          "requested_doses": {
+            "0.01": 3,
+            "0.05": 15
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "1dddd92b118a2bea72e80b303c4e5d15f6190979042eab7170fc7e96a85498b4",
+      "test_selected_positions_sha256": "f9e1d46558849af6d4923cffe9b56b098853977ea7dad315490999c5934efe52",
+      "calibration_positions_sha256": "bdfa875bb77197eed08b87f240fa3ffc40b7de3b557c7fdd84aa097fd3ff673b"
+    },
+    {
+      "dataset": "splice",
+      "dataset_id": 46958,
+      "task_id": 363702,
+      "target": "SiteType",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46958/dataset_46958.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46958/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46958/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363702/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363702/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "7a6c5fae358d9e0eb0acc1defab3d9eb395e87da294396e40802caf4515c3dd4",
+        "description": "229eedec8532bfbc69f9f94b711ac5e1803e6778a355cc94ad9b3856caec6035",
+        "features": "083455caf5a45499028e3d3768cb01e6f2c5ac5e39ca376e6a4485c6f366fec0",
+        "task": "e4f0e998aac8b355ef14a4d26cb65259d44da850621b6bbfd529f519a3b2a0ff",
+        "splits": "cf23baee5b4ca83b8e56459b4a5547f69ce10645ef65e6b07c53f938ec7a00c0"
+      },
+      "n_classes": 3,
+      "n_train": 2126,
+      "n_test": 1064,
+      "n_evaluated_test": 1064,
+      "training_class_counts": [
+        512,
+        511,
+        1103
+      ],
+      "label_vocabulary": [
+        "IE",
+        "EI",
+        "N"
+      ],
+      "eligible": false,
+      "reason": "multiclass_target",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            404,
+            404,
+            403,
+            403
+          ],
+          "shard_class_counts": [
+            [
+              389,
+              15,
+              0
+            ],
+            [
+              0,
+              373,
+              31
+            ],
+            [
+              0,
+              0,
+              403
+            ],
+            [
+              0,
+              0,
+              403
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 373,
+          "requested_doses": {
+            "0.01": 4,
+            "0.05": 20
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            404,
+            404,
+            403,
+            403
+          ],
+          "shard_class_counts": [
+            [
+              389,
+              15,
+              0
+            ],
+            [
+              0,
+              373,
+              31
+            ],
+            [
+              0,
+              0,
+              403
+            ],
+            [
+              0,
+              0,
+              403
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 373,
+          "requested_doses": {
+            "0.01": 4,
+            "0.05": 20
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            404,
+            404,
+            403,
+            403
+          ],
+          "shard_class_counts": [
+            [
+              389,
+              15,
+              0
+            ],
+            [
+              0,
+              373,
+              31
+            ],
+            [
+              0,
+              0,
+              403
+            ],
+            [
+              0,
+              0,
+              403
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 373,
+          "requested_doses": {
+            "0.01": 4,
+            "0.05": 20
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "c4c8b6b878dcc54d2b29d126771a32d3db03e81d709cee1967a8323223940160",
+      "test_selected_positions_sha256": "1c474153edc47876390864c06f5a85e5e44edc31d3743618392e98961bd80e64",
+      "calibration_positions_sha256": "2596345e78b17a220a65f94166c776f1d3cb77b324f01d3761ac3aef7a774dc1"
+    },
+    {
+      "dataset": "students_dropout_and_academic_success",
+      "dataset_id": 46960,
+      "task_id": 363704,
+      "target": "AcademicOutcome",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46960/dataset_46960.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46960/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46960/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363704/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363704/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "37fb1767ab33ed77c316eae266e9f868f90d923af0ce68a4137e5e80b71c14ec",
+        "description": "914d1822aa2017209cdf2ef5e60281e0b656adc5c21b12e1032b954faf924999",
+        "features": "04b5b7dd62e966e9dd8caa5f647a1bc4fe56c709b3ccf9fa128592fc22859854",
+        "task": "8e6d96ff40b9c9e822d85b7935242f3a49731f5aef0d3318ba62872093f9a995",
+        "splits": "a5008b6d840b309c82cb7a8c5f246bd04567afad492f15594868055132dd44fe"
+      },
+      "n_classes": 3,
+      "n_train": 2949,
+      "n_test": 1475,
+      "n_evaluated_test": 1475,
+      "training_class_counts": [
+        1472,
+        530,
+        947
+      ],
+      "label_vocabulary": [
+        "Graduate",
+        "Enrolled",
+        "Dropout"
+      ],
+      "eligible": false,
+      "reason": "multiclass_target",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            610,
+            609,
+            609,
+            609
+          ],
+          "shard_class_counts": [
+            [
+              610,
+              0,
+              0
+            ],
+            [
+              606,
+              3,
+              0
+            ],
+            [
+              0,
+              435,
+              174
+            ],
+            [
+              0,
+              0,
+              609
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 98,
+          "class_one_donors": 438,
+          "requested_doses": {
+            "0.01": 6,
+            "0.05": 30
+          },
+          "available_doses": {
+            "0.01": 6,
+            "0.05": 30
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            610,
+            609,
+            609,
+            609
+          ],
+          "shard_class_counts": [
+            [
+              610,
+              0,
+              0
+            ],
+            [
+              606,
+              3,
+              0
+            ],
+            [
+              0,
+              435,
+              174
+            ],
+            [
+              0,
+              0,
+              609
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 98,
+          "class_one_donors": 438,
+          "requested_doses": {
+            "0.01": 6,
+            "0.05": 30
+          },
+          "available_doses": {
+            "0.01": 6,
+            "0.05": 30
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            610,
+            609,
+            609,
+            609
+          ],
+          "shard_class_counts": [
+            [
+              610,
+              0,
+              0
+            ],
+            [
+              606,
+              3,
+              0
+            ],
+            [
+              0,
+              435,
+              174
+            ],
+            [
+              0,
+              0,
+              609
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 98,
+          "class_one_donors": 438,
+          "requested_doses": {
+            "0.01": 6,
+            "0.05": 30
+          },
+          "available_doses": {
+            "0.01": 6,
+            "0.05": 30
+          }
+        }
+      ],
+      "train_global_positions_sha256": "10b642067c940e426bd3c66b62ebcaa99bb3430beff8c10f71177d8cac956ef1",
+      "test_selected_positions_sha256": "76c550e9874510c990c0efd0617fd0dd8a77102aa77306fdfd821af2dcaf9286",
+      "calibration_positions_sha256": "033b635e592790deb646fe674143de6d972a6a6892a98a0eb43bc8c6dcd55341"
+    },
+    {
+      "dataset": "taiwanese_bankruptcy_prediction",
+      "dataset_id": 46962,
+      "task_id": 363706,
+      "target": "Bankrupt",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46962/dataset_46962.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46962/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46962/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363706/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363706/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "0c39553394605c0807d94797ec59b9ac7cb1ab88be24b31bfe2f284a752ba55d",
+        "description": "22e7fdc6e735660e51e6635a36d394b72653151204dc28f732631cb90731ed65",
+        "features": "f30e45f6a0f0bd3d67448d38447bda3f1013a06a8aea3384972ef891fa4c29af",
+        "task": "46053b4d9dc5ee9d6e1d69fe79c35f1a8cd962dac6508115552a331cf08115f1",
+        "splits": "804e833ff8344336975f98066e95694de58891f91a84bea69ca6d1ebd08d6537"
+      },
+      "n_classes": 2,
+      "n_train": 4546,
+      "n_test": 2273,
+      "n_evaluated_test": 2000,
+      "training_class_counts": [
+        4399,
+        147
+      ],
+      "label_vocabulary": [
+        "No",
+        "Yes"
+      ],
+      "eligible": true,
+      "reason": "eligible",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            1009,
+            1009,
+            1008,
+            1008
+          ],
+          "shard_class_counts": [
+            [
+              1009,
+              0
+            ],
+            [
+              1009,
+              0
+            ],
+            [
+              1008,
+              0
+            ],
+            [
+              878,
+              130
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 497,
+          "class_one_donors": 130,
+          "requested_doses": {
+            "0.01": 10,
+            "0.05": 50
+          },
+          "available_doses": {
+            "0.01": 10,
+            "0.05": 50
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            1009,
+            1009,
+            1008,
+            1008
+          ],
+          "shard_class_counts": [
+            [
+              1009,
+              0
+            ],
+            [
+              1009,
+              0
+            ],
+            [
+              1008,
+              0
+            ],
+            [
+              878,
+              130
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 497,
+          "class_one_donors": 130,
+          "requested_doses": {
+            "0.01": 10,
+            "0.05": 50
+          },
+          "available_doses": {
+            "0.01": 10,
+            "0.05": 50
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            1009,
+            1009,
+            1008,
+            1008
+          ],
+          "shard_class_counts": [
+            [
+              1009,
+              0
+            ],
+            [
+              1009,
+              0
+            ],
+            [
+              1008,
+              0
+            ],
+            [
+              878,
+              130
+            ]
+          ],
+          "first_pure_zero": true,
+          "mixed_leaves": 1,
+          "eligible_outgoing": 497,
+          "class_one_donors": 130,
+          "requested_doses": {
+            "0.01": 10,
+            "0.05": 50
+          },
+          "available_doses": {
+            "0.01": 10,
+            "0.05": 50
+          }
+        }
+      ],
+      "train_global_positions_sha256": "2f27b54b9e2735e6c2133a1b587dae878e33612871c4d4e37d4add094be43ef9",
+      "test_selected_positions_sha256": "f4ab722039606bcb90e6b67efa5ec1895eb3c9a58a85672dfbeaf2f853104e01",
+      "calibration_positions_sha256": "daf29dd9bc0e734b5e578b932c4e04cfbee7440bcaebff2d19df43c31fc79198"
+    },
+    {
+      "dataset": "website_phishing",
+      "dataset_id": 46963,
+      "task_id": 363707,
+      "target": "WebsiteType",
+      "previous_eight": false,
+      "source_paths": {
+        "parquet": ".cache/openml/org/openml/www/datasets/46963/dataset_46963.pq",
+        "description": ".cache/openml/org/openml/www/datasets/46963/description.xml",
+        "features": ".cache/openml/org/openml/www/datasets/46963/features.xml",
+        "task": ".cache/openml/org/openml/www/tasks/363707/task.xml",
+        "splits": ".cache/openml/org/openml/www/tasks/363707/datasplits.arff"
+      },
+      "source_sha256": {
+        "parquet": "c7879d5e9acb671441ad4014ca09ebd40ef5b74edee740b31fbde7f593312a0a",
+        "description": "f16472e8c769d9bf1a05bc6100c78cbbcdfd9f028f70fa537976f4aebe872823",
+        "features": "bcf7ccede182b021d52eadb5fa347814c8c6191de41a9896d12a31181ad5bc5b",
+        "task": "97f7cc57fc5a5db88b429a4ac8499d83d747b0868326e04b52a437821cf517e3",
+        "splits": "aef0c87787ad12fd6673925f56747396b8177c274850e5603b4c65071c44ee12"
+      },
+      "n_classes": 3,
+      "n_train": 902,
+      "n_test": 451,
+      "n_evaluated_test": 451,
+      "training_class_counts": [
+        69,
+        365,
+        468
+      ],
+      "label_vocabulary": [
+        "Suspicious",
+        "Legitimate",
+        "Phishy"
+      ],
+      "eligible": false,
+      "reason": "multiclass_target",
+      "conditions": [
+        {
+          "seed": 41,
+          "shard_sizes": [
+            98,
+            98,
+            97,
+            97
+          ],
+          "shard_class_counts": [
+            [
+              30,
+              68,
+              0
+            ],
+            [
+              0,
+              90,
+              8
+            ],
+            [
+              0,
+              0,
+              97
+            ],
+            [
+              0,
+              0,
+              97
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 90,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 5
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 42,
+          "shard_sizes": [
+            98,
+            98,
+            97,
+            97
+          ],
+          "shard_class_counts": [
+            [
+              30,
+              68,
+              0
+            ],
+            [
+              0,
+              90,
+              8
+            ],
+            [
+              0,
+              0,
+              97
+            ],
+            [
+              0,
+              0,
+              97
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 90,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 5
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        },
+        {
+          "seed": 43,
+          "shard_sizes": [
+            98,
+            98,
+            97,
+            97
+          ],
+          "shard_class_counts": [
+            [
+              30,
+              68,
+              0
+            ],
+            [
+              0,
+              90,
+              8
+            ],
+            [
+              0,
+              0,
+              97
+            ],
+            [
+              0,
+              0,
+              97
+            ]
+          ],
+          "first_pure_zero": false,
+          "mixed_leaves": 2,
+          "eligible_outgoing": 0,
+          "class_one_donors": 90,
+          "requested_doses": {
+            "0.01": 1,
+            "0.05": 5
+          },
+          "available_doses": {
+            "0.01": 0,
+            "0.05": 0
+          }
+        }
+      ],
+      "train_global_positions_sha256": "8f77d73a08330b9bde042c9c184a7a28857f0b7e41389a17f5e01298bcddb3ec",
+      "test_selected_positions_sha256": "7bac867c33c94fa28d5962fef7c8ea211ce18cc779fe6aeec0ea5b45264d3c11",
+      "calibration_positions_sha256": "8cee21670427687da4db454439b7f1e7d9e51569e43f8faf6931a73e01126f66"
+    }
+  ],
+  "selection_rule": "Binary; each of four postcalibration shards >=512; pure class0 first shard; complete rounded1% and5% doses available outside512initializer. Original label orientation and official fold0 split unchanged.",
+  "fixed_rules": {
+    "train_cap": 16000,
+    "train_cap_seed": 2027,
+    "calibration": 512,
+    "calibration_seed": 2027,
+    "arrival_seeds": [
+      41,
+      42,
+      43
+    ],
+    "test_cap": 2000,
+    "test_selection_seed": 4040,
+    "fold": 0,
+    "label_rule": "pd.factorize in complete nonmissing source order"
+  },
+  "source_sha256": {
+    "paper/support_expansion_2026_09_10/prepare_expansion.py": "a7aefbca0ee63b7168ba9f701eaf91a2ee82025d6c0c3d705fb02e85376f606c",
+    "deployment_memory_revision.py": "d2ba37f8d29bbe602aeefc4d6254a24aacfd14119621fbe9d2b031e424d87f74",
+    "frame_preprocessing.py": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
+    "tabarena_suite.py": "6ecf264d8fc1d405f42f36ab53643acaeb6fd91bfc191ff94d206053f6abb374",
+    "paper/revision_mechanism_2026_09_09/prepare_confirmation.py": "98d2a148656416438b968516a4caa89bb5e2b1eab1614ad7888e36c079c01510",
+    ".venv/lib/python3.12/site-packages/tabdpt/utils.py": "a7061c98094691e224f6592fb5b2fe192715b5ae4d18fcc5364be57406216525"
+  }
+}

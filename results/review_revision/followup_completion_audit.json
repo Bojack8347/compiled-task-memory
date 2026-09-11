@@ -1,0 +1,416 @@
+{
+  "status": "complete",
+  "created_utc": "2026-09-07T01:06:43.008084+00:00",
+  "scope": "Authorized manuscript rewrite, confidence-matched smoothing control, and same-leaf merge-loss diagnostic following the completed first-stage quality/deployment campaign.",
+  "main_manuscript_rewritten": true,
+  "experiments": {
+    "teacher_control": {
+      "protocol_id": "3439f509f6466f63",
+      "fits": 840,
+      "datasets": 35,
+      "seeds": [
+        41,
+        42,
+        43
+      ],
+      "original_checkpoint_smoothing_fits": 210,
+      "fresh_modern_ce_cekl_smoothing_fits": 630,
+      "gradient_equivalence_checks": 420,
+      "new_context_integrity_checks": 840,
+      "complete_grid": true,
+      "original_sources_and_ledgers_preserved": true
+    },
+    "merge_diagnostic": {
+      "protocol_id": "9b0b6705dfae2887",
+      "conditions": 48,
+      "comparative_rows": 240,
+      "leaf_diagnostics": 192,
+      "datasets": 8,
+      "seeds": [
+        41,
+        42,
+        43
+      ],
+      "orders": [
+        "iid",
+        "classsorted"
+      ],
+      "root_slots": 512,
+      "union_slots": 2048,
+      "complete_grid": true,
+      "fresh_process_checks": 48,
+      "maximum_log_probability_error": 0.0
+    }
+  },
+  "v1_saved_artifact_verification": {
+    "input_identity_checks": 210,
+    "saved_contexts": 630,
+    "mandatory_gates_passed": true,
+    "maximum_saved_score_error": 4.440892098500626e-16,
+    "training_replay_scope": "Four prelaunch binary/multiclass feature/embedding cases; all-condition checks verify saved inputs and inference, not retraining.",
+    "supplemental_native_128_diagnostics": {
+      "original_batch_mismatch_failures": 1,
+      "matched_128_query_failures": 1,
+      "failed_context": "Is-this-a-good-customer / seed43 / v1_embedding / CE",
+      "all_passed": false,
+      "failures_retained_and_disclosed": true,
+      "full_test_native_metrics_complete": true
+    }
+  },
+  "uniform_v1_rescoring": {
+    "saved_probability_archives": 630,
+    "metric_rows": 2520,
+    "runtimes": [
+      "common",
+      "native"
+    ],
+    "conventions": [
+      "raw_fp32",
+      "modern_normalized"
+    ],
+    "primary_convention": "common runtime, raw FP32 uniformly for CE, CE+KL and smoothing",
+    "original_harness_csv_preserved": true,
+    "all_four_v1_contrast_interval_directions_preserved_in_sensitivities": true
+  },
+  "numerical_audits": {
+    "statistics": {
+      "passed": true,
+      "scalar_comparisons": 2684,
+      "maximum_absolute_difference": 1.4765966227514582e-14,
+      "source_hashes_match_delivered_reports": true
+    },
+    "probability_scores": {
+      "passed": true,
+      "scalar_comparisons": 5040,
+      "maximum_absolute_difference": 3.3306690738754696e-16,
+      "source_hash_matches_delivered_scores": true
+    },
+    "analysis_cpu_tests": {
+      "passed": 8,
+      "file": "tests/test_label_smoothing_analysis.py",
+      "scope": "Completed during analysis; no scientific code changes since that run."
+    }
+  },
+  "manuscript": {
+    "pdf": "paper/main.pdf",
+    "source": "paper/main.tex",
+    "total_pdf_pages": 17,
+    "scientific_main_text_ends_on_page": 9,
+    "build_command": "tectonic --only-cached --keep-intermediates --keep-logs main.tex",
+    "build_cwd": "paper",
+    "build_exit_code": 0,
+    "build_log": "results/review_revision/manuscript_compile.log",
+    "undefined_references_or_citations": false,
+    "overfull_boxes": false,
+    "nonfatal_build_warnings": [
+      "Underfull boxes",
+      "Tectonic main.bbl internal consistency/rerun warning after six passes; final references and citations resolve"
+    ],
+    "visual_review": "Scientific pages 1\u20139 and appendix tables inspected as rendered images; final pages 15\u201317 reinspected after appendix float grouping. Tables and figures are readable without clipping.",
+    "original_manuscript_archive_hashes_match": true,
+    "ai_assistance_disclosed": true
+  },
+  "interpretation_boundaries": [
+    "The smoothing control retains one OOF confidence aggregate and does not isolate every possible regularizer.",
+    "The 2048-slot union versus 512-slot root is an unequal-budget diagnostic; the class-sorted joint-recompile deficit persists.",
+    "Same-seed BF16 training replay can differ materially; paired follow-up effects use fresh states/references, and fixed-artifact inference is checked separately.",
+    "New follow-up runs establish quality only. Timing claims come from the earlier isolated combined-deployment campaign.",
+    "Structural shard removal retains fixed nondeletable calibration, is not individual-row unlearning or privacy, and retains leaf state growing with shard count."
+  ],
+  "historical_first_stage": {
+    "audit": "results/review_revision/completion_audit.json",
+    "records": 4115,
+    "preserved": true,
+    "note": "Its main_manuscript_rewritten:false field is a historical stage snapshot, superseded by this follow-up audit."
+  },
+  "file_sha256": {
+    "LABEL_SMOOTHING_REVISION.md": {
+      "sha256": "ea0c8f79c4d9797cf97a55a02ad739d2c5716d6d008bd5076a055a477ae49788",
+      "bytes": 8703
+    },
+    "analyze_label_smoothing_revision.py": {
+      "sha256": "baa96c90bd534ea1ca82bb5733b3ad020211fe5ce486516bbabf4eb4aed481c0",
+      "bytes": 60943
+    },
+    "analyze_merge_diagnostic_revision.py": {
+      "sha256": "361c4deaf087ec6e81b41d0ae233bbe52f19eeb90a6c13600081eee820560663",
+      "bytes": 22730
+    },
+    "benchmark_label_smoothing_revision.py": {
+      "sha256": "29ee6ffd91b0fe968114a4e240c627e1f75dfd2bcc4913c5179585af75930387",
+      "bytes": 22837
+    },
+    "benchmark_merge_diagnostic_revision.py": {
+      "sha256": "2397f0c5c0e7134b357a3e32d718bb19eecd081e53d0336e62615d799361ebab",
+      "bytes": 15524
+    },
+    "label_smoothing_revision.py": {
+      "sha256": "59585a01d2ef3debd10cf1b05d0a63aba1eae2d3f624ce2c8bc99ab829fae77d",
+      "bytes": 3465
+    },
+    "make_main_workload_figure.py": {
+      "sha256": "8962ff54ca65e8aea2880ee62433f182ad75d021b8d6af5714ecee15257ef03c",
+      "bytes": 3935
+    },
+    "paper/ICLR2027_REVIEW.md": {
+      "sha256": "af265a634fd8a6eb8ecb09289f62e5fc83105b8a969bf1c432979ca97420a323",
+      "bytes": 16944
+    },
+    "paper/bib_additions.bib": {
+      "sha256": "bfa93166aeeef2ccbbb28bc77074ae8aa664ff8a1583dce97358067423cbfac3",
+      "bytes": 4674
+    },
+    "paper/confirmatory_per_dataset.tex": {
+      "sha256": "5ea453cbbf1d2196e6450a6fb6c52dfdc9e8616ff44026d679c50b4102fb8049",
+      "bytes": 11139
+    },
+    "paper/figures/main_deployment_trajectory.pdf": {
+      "sha256": "552c4ac374d5a5cec44111dfd657d0716a2e8c78c7c84f6ba5d5f31ceeb033f5",
+      "bytes": 24791
+    },
+    "paper/figures/main_deployment_trajectory.png": {
+      "sha256": "afd7f46174738a91ce149ba7e55d6d559f11706114d0c2879d2e1860a7105e3e",
+      "bytes": 141320
+    },
+    "paper/figures/main_deployment_trajectory.provenance.json": {
+      "sha256": "a003646e82d44b0c01fdb70abd6132c0d71e2e08d664da05ef9d4c69e8b95925",
+      "bytes": 639
+    },
+    "paper/figures/revision_objective.pdf": {
+      "sha256": "8c448e9915b4f117cf3d6356586f711cd825a58e408ed7aac2b2baeeb16c0eeb",
+      "bytes": 13488
+    },
+    "paper/followup_merge_per_dataset.tex": {
+      "sha256": "3f03bae9a11f44673c355c43f4921b3039cefd543fcbd1a5ba775863382e80d8",
+      "bytes": 1715
+    },
+    "paper/followup_merge_results.tex": {
+      "sha256": "438ef7610a211f5c4d5bc456e044afcee0dbe50da22733d486a88aa427cbbd8b",
+      "bytes": 1631
+    },
+    "paper/followup_teacher_per_dataset.tex": {
+      "sha256": "a07b912b7b6f6ab099738d9daacdf17e0ddbca8b11a20fd3712ae38455ae9aef",
+      "bytes": 7076
+    },
+    "paper/followup_teacher_results.tex": {
+      "sha256": "6ce07ba1184fe721b544071e4c85eb79ba8c4da71451b9716e903784d526fb0b",
+      "bytes": 1905
+    },
+    "paper/history/followup_baseline_manifest.json": {
+      "sha256": "88dab3eaafc3c562371c078a07cd0c48ac762819baf3aac26fc019d346bfc602",
+      "bytes": 383
+    },
+    "paper/history/main_before_followup_2026-09-06.pdf": {
+      "sha256": "3aa37e674c0e129fab06ad860a8eabd9718d7dbe8c70e7d2c7286859200b8924",
+      "bytes": 918350
+    },
+    "paper/history/main_before_followup_2026-09-06.tex": {
+      "sha256": "54f2db4a39b0859df9ee6e18297628d70073f3a62eda47e6a597a0835d7d62c2",
+      "bytes": 66982
+    },
+    "paper/iclr2027_conference.bst": {
+      "sha256": "2d67552db7ed38ccfccb5957b52f95656e25c249724761d3cf5f7922ad1844c5",
+      "bytes": 26973
+    },
+    "paper/iclr2027_conference.sty": {
+      "sha256": "797deef41724e93761426ac0cbcca46279a91cc650dd1f0ce76a4f08d2098ea6",
+      "bytes": 9025
+    },
+    "paper/main.aux": {
+      "sha256": "921f8e89f40657ad9af13372779e4dc7be5185f575758f271cf6324fd97a69b1",
+      "bytes": 20421
+    },
+    "paper/main.bbl": {
+      "sha256": "93e9c1b106d227f74fbbe0de21cac25490628ae3fde7495b52392c04fd9dba8f",
+      "bytes": 7093
+    },
+    "paper/main.log": {
+      "sha256": "a2f9f69e126739116171575b517a3c69c7ac0190b014d551a97562e1ade5630c",
+      "bytes": 17153
+    },
+    "paper/main.pdf": {
+      "sha256": "df98020cb226cec1ae741d912b219cb976becabd5b6bb37a53d4701294248226",
+      "bytes": 155527
+    },
+    "paper/main.tex": {
+      "sha256": "234714f117da8c3115cab98e78946abd52988115b013ebc7bf128cf307b3aedd",
+      "bytes": 39708
+    },
+    "paper/references.bib": {
+      "sha256": "a5ab6096a8f75fa48160a93019760068abb289d881be9412ab79960ad03c9741",
+      "bytes": 10431
+    },
+    "rescore_label_smoothing_v1_revision.py": {
+      "sha256": "8f49b416d5ca0c949fc674e291e82b54c72c8f3631bf87f7eeb97ddb17e52ad0",
+      "bytes": 9743
+    },
+    "results/review_revision/FOLLOWUP_PROTOCOL.md": {
+      "sha256": "d2f0ca395d6c6a73d64475f0263a935aefe6525547bd9a1712d2df698e793f9b",
+      "bytes": 11263
+    },
+    "results/review_revision/FOLLOWUP_RESULTS.md": {
+      "sha256": "106fb1265bc99f0809094239dd3c9a896a042a198bccd7a861d2cd5f515d403c",
+      "bytes": 8250
+    },
+    "results/review_revision/README.md": {
+      "sha256": "3b3b599fdbbb5b07884d2d3544e6e07dc09f52c9d1cf76dc275dc00783b04b57",
+      "bytes": 6137
+    },
+    "results/review_revision/RESULTS_INTERPRETATION.md": {
+      "sha256": "930faba95fc845dab5832ec41b43efa29e4966efdc9bd9779cc7cac033d10087",
+      "bytes": 13469
+    },
+    "results/review_revision/REVISION_EXPERIMENT_RESULTS.json": {
+      "sha256": "8235dd75c793d04aa817700d026c2e956990f816219a7d19eb801f4081e1b7e4",
+      "bytes": 136207
+    },
+    "results/review_revision/audit_followup_probability_scores.py": {
+      "sha256": "e4ec453a3d7ac5a1795b0c08612f3f7a7ccd8aa7358f19dbf777d638cb8920bd",
+      "bytes": 4208
+    },
+    "results/review_revision/audit_followup_statistics.py": {
+      "sha256": "11e151112551e1865a99537f523c9090d9a4377bcadc64bcfe807e736acaf2ea",
+      "bytes": 12429
+    },
+    "results/review_revision/clean_models_raw.csv": {
+      "sha256": "3d61d1c66dddf0ddb9fab4b65a88c38bc4324eb044e7e6a31d46c072c369d2b5",
+      "bytes": 156242
+    },
+    "results/review_revision/clean_trees_raw.csv": {
+      "sha256": "55b3444df50ae81c1a3550b89d19fd5f58b29b954d9d3d4c32c68c6bd0314970",
+      "bytes": 32650
+    },
+    "results/review_revision/completion_audit.json": {
+      "sha256": "3cfb06c44fbe8ef9ca0eb9fa9904b41940d8d352b18188c0801c10834b80b2ae",
+      "bytes": 2714
+    },
+    "results/review_revision/deployment_combined/deployment_raw.csv": {
+      "sha256": "30da7997ef639c33e47108165d32408a15692db5eee5019c217d68caadd18ce6",
+      "bytes": 1113162
+    },
+    "results/review_revision/followup_independent_probability_audit.json": {
+      "sha256": "9ba2b064855e25a90b27af3399bd2b16f0702f3ace215fd8be8ade4424cee6d3",
+      "bytes": 464
+    },
+    "results/review_revision/followup_independent_statistics_audit.json": {
+      "sha256": "7ae1e6bfdf4258a85034393af766985bfc0f6d0c5b3815144e073d0674372145",
+      "bytes": 1653
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/completion_audit.json": {
+      "sha256": "a933e32609523da48daf7340d42f57b09a3b1d1be52e93e0b238a3ca516ae30c",
+      "bytes": 823
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/protocol.json": {
+      "sha256": "e29dbc5ee151e43af6d270ce676dcd7b620de563d10d3519ee5b036b59ed4393",
+      "bytes": 4282
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/results.csv": {
+      "sha256": "4be8d6845b15048a159db14d0f48914ee801dc27ffd60c3c11106f730dc89637",
+      "bytes": 338191
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/upstream_integrity_audit.json": {
+      "sha256": "755d467c51b880bc35a14b69d78b28d28b6aa20b7cdba50142edd8ec4a7975ab",
+      "bytes": 1555
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/v1_artifact_verification/checks.jsonl": {
+      "sha256": "93353c2c13fe910151bc140c25b9a94e4370a2c0336ce9d70126a3a5435503c6",
+      "bytes": 1094172
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/v1_artifact_verification/completion.json": {
+      "sha256": "b69ce96f77ce66eccaaacdd140f957364f4a5f95292ae2ae6c522cdc4432fa9c",
+      "bytes": 1796
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/v1_artifact_verification/native_metrics.csv": {
+      "sha256": "f4c8933906055e2737e2523852d72310924f6499b5ef46642f90cc82ac13479d",
+      "bytes": 148490
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/v1_artifact_verification/verification_protocol.json": {
+      "sha256": "4b8f9ecb0d8dbcc0fc1a78a026070678be09b62804a1afb726f75f47d8aa96e5",
+      "bytes": 3276
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/v1_uniform_rescoring/artifacts.jsonl": {
+      "sha256": "f7187a19206f70139196cbc2479e3823a77ebf840f5de7105962479284fa9e10",
+      "bytes": 2036511
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/v1_uniform_rescoring/completion.json": {
+      "sha256": "1a27c7b964c853d7452329e327c1bbd002d4e8df3bb8e95d470d8118bde0b3ac",
+      "bytes": 626
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/v1_uniform_rescoring/metrics.csv": {
+      "sha256": "5a46c7aa7b141fd78e96dbada12cd22e899731a68ac5799b6a5cc0982d8857f8",
+      "bytes": 870820
+    },
+    "results/review_revision/label_smoothing/3439f509f6466f63/v1_uniform_rescoring/protocol.json": {
+      "sha256": "c26600f505a20b0b4a4b00bfe9176fc180877e94c012b2b5f5e183891d4df452",
+      "bytes": 2590
+    },
+    "results/review_revision/manuscript_compile.log": {
+      "sha256": "4fd099cf03c23645111c05995ab814d1c79d88093ed8e7de7e524c8e672b9608",
+      "bytes": 6798
+    },
+    "results/review_revision/matched_context/da511c696d054bb4/results.csv": {
+      "sha256": "1a71bc33c9d257064cdfcf581d430bbdb2b0075a47f10b3c1a579ebfd4e95c7f",
+      "bytes": 201161
+    },
+    "results/review_revision/merge_diagnostic/MERGE_DIAGNOSTIC_RESULTS.md": {
+      "sha256": "ded78e13539b47c69c2a58d77c81ca9448fedf2409e7ced369947be37a27937c",
+      "bytes": 5918
+    },
+    "results/review_revision/merge_diagnostic/fresh_process_verification.jsonl": {
+      "sha256": "d9444a06d5279c85b1cbe44664010b5c7e0663faeebb94393c6be7162f670a24",
+      "bytes": 24156
+    },
+    "results/review_revision/merge_diagnostic/historical_replay_drift.csv": {
+      "sha256": "596c04696cf68f66d7cc53cd73cb6d8ee0e9604faf0b34f9e29dbb58e2e80961",
+      "bytes": 25320
+    },
+    "results/review_revision/merge_diagnostic/leaf_diagnostics.csv": {
+      "sha256": "9f38cc3cf19b3c75805ef364ae3adfa316e5e2ed7698756bf6dfe0b7ba81fd7a",
+      "bytes": 59981
+    },
+    "results/review_revision/merge_diagnostic/per_dataset.csv": {
+      "sha256": "767ed935c6630286cd5469d78f11ecff18b9919940aa21db692067c8924e3486",
+      "bytes": 8194
+    },
+    "results/review_revision/merge_diagnostic/protocol.json": {
+      "sha256": "fad66c12f39bec178da9ac619aa2e188f90c3729de0b655f930e3a399e2ff20b",
+      "bytes": 4028
+    },
+    "results/review_revision/merge_diagnostic/results.csv": {
+      "sha256": "1634c8784ea91a7d2c6f746ed255915807a013fde6013d2e871902c7185928ec",
+      "bytes": 53370
+    },
+    "results/review_revision/merge_diagnostic/summary.json": {
+      "sha256": "3bcdc048646ebe319860d4e6c2e255baf12c64ff6eb86e13c0021fe6a45110f7",
+      "bytes": 19708
+    },
+    "results/review_revision/merge_training_replay_evidence/manifest.json": {
+      "sha256": "7476dbfb6e20b88b0e1851d2a0f93a97947c4b9296582c3a6e3038078861c63c",
+      "bytes": 1208
+    },
+    "results/review_revision/teacher_control_analysis/teacher_control_summary.json": {
+      "sha256": "56b39ee707156ea76251c4e6dad82c5e2947f1888536a8f92dc7447380de21b2",
+      "bytes": 3296654
+    },
+    "results/review_revision/teacher_control_analysis/teacher_control_summary.md": {
+      "sha256": "e1551306fe8a5567066812b3893c723147beaef6c7d6e2c1e86e1eb2f25389fc",
+      "bytes": 8569
+    },
+    "teacher_uniform_rescoring_analysis.py": {
+      "sha256": "7d4ac067e024934921f56ce7abf57539b06e8325067e8df230b9760422468c11",
+      "bytes": 10482
+    },
+    "test_label_smoothing_revision.py": {
+      "sha256": "322b3abaa336a4a3d03c1f89749e8b4f0020675a3e9e0ddc4664140c581ba344",
+      "bytes": 2055
+    },
+    "tests/test_label_smoothing_analysis.py": {
+      "sha256": "3ce9ceefaaff35887f3058562762c55bc03befe6ed05d7f1c038a14dbaefb842",
+      "bytes": 11432
+    },
+    "verify_merge_diagnostic_artifacts.py": {
+      "sha256": "4050a63c390124eafe9961bebfaa39cb43a1c505cba60bc4bd248f4b9863a21d",
+      "bytes": 3980
+    }
+  }
+}

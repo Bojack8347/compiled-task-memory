@@ -1,0 +1,86 @@
+{
+  "partition": "train",
+  "index": 53,
+  "seed": 73000053,
+  "n_shards": 2,
+  "order": "classsorted",
+  "family": "classification",
+  "n_features_raw": 64,
+  "n_classes": 8,
+  "calibration_rows": 512,
+  "pool_rows": 3072,
+  "query_rows": 256,
+  "categorical_columns": [
+    34,
+    62,
+    36,
+    20,
+    32,
+    27,
+    59,
+    54,
+    39,
+    53,
+    17,
+    31
+  ],
+  "missing_rate": 0.02,
+  "raw_frame_sha256": "4021cddbd03751fdf025deeec180ba3fb66dcd0584588c66d4898a86d4aa1c3b",
+  "labels_sha256": "6f2a650a3d9d04c2d5b52efbf758802bcf5190d7c411f33ec2f5120a230757f8",
+  "calibration_sha256": "c39a25fb3559f994a17dd816d5afa28485efa28be7299458b682b46a626818d1",
+  "pool_sha256": "8d3471482a650b5d3ce23e2e6865eb21c9ba1b759dff7d09ef56a5484a046b71",
+  "query_sha256": "850c39162c2bfab27f7cc1c824b6ca743fd55bbeee664eba7e477b1fd0c2e8e7",
+  "partition_disjoint": true,
+  "shards": [
+    {
+      "leaf_id": "batch-0",
+      "row_indices_sha256": "5041350e555b4d254a527c48f44c2a63f097e725e61fc39de94d415ef6fa089a",
+      "n_rows": 1536,
+      "class_counts": {
+        "0": 387,
+        "1": 384,
+        "2": 379,
+        "3": 386
+      },
+      "leaf_fingerprint": "b1082904aae2e7de4607c514a0e966e453bc7a9f419063c3ad38cbe849787eb0",
+      "compile_statistics": {
+        "encoding_seconds": 0.004823990864679217,
+        "teacher_seconds": 0.04308332200162113,
+        "optimize_seconds": 3.8307616650126874,
+        "compile_seconds": 3.8808590460103005,
+        "unique_init_rows": 512,
+        "n_shard_rows": 1536
+      }
+    },
+    {
+      "leaf_id": "batch-1",
+      "row_indices_sha256": "51958e6810b0e9f42c3cde54cfa180ee2d154850da6d3613ed3d47e4d6042b13",
+      "n_rows": 1536,
+      "class_counts": {
+        "3": 1,
+        "4": 380,
+        "5": 387,
+        "6": 384,
+        "7": 384
+      },
+      "leaf_fingerprint": "d3057cbd39a6e5917b50b02f9ac6d2118d803ebbdb21e7cc4714ffb5c2d3632f",
+      "compile_statistics": {
+        "encoding_seconds": 0.0049508861266076565,
+        "teacher_seconds": 0.040972660994157195,
+        "optimize_seconds": 3.782246963120997,
+        "compile_seconds": 3.830248467158526,
+        "unique_init_rows": 512,
+        "n_shard_rows": 1536
+      }
+    }
+  ],
+  "encoder_max_features": 128,
+  "encoded_features": 64,
+  "teacher_context_rows": 3072,
+  "teacher_query_rows": 256,
+  "teacher_excludes_query_and_calibration": true,
+  "preprocessing_fit_partition": "calibration_only",
+  "elapsed_seconds": 7.841971132904291,
+  "protocol_id": "d47a60e494828f8e",
+  "episode_sha256": "cb0d5e62aec80f3f60cbc68d9e744913b0ee6c6254e656f75651334af1957987"
+}

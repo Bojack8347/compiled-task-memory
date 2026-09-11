@@ -1,0 +1,128 @@
+{
+  "numerical_smoke_only": true,
+  "benchmark_data_used": false,
+  "synthetic_episode": {
+    "partition": "train",
+    "index": 0,
+    "seed": 73000000,
+    "n_shards": 2,
+    "order": "iid",
+    "family": "classification",
+    "n_features_raw": 32,
+    "n_classes": 8,
+    "calibration_rows": 512,
+    "pool_rows": 3072,
+    "query_rows": 256,
+    "categorical_columns": [
+      18,
+      28,
+      7,
+      30,
+      29,
+      17
+    ],
+    "missing_rate": 0.02,
+    "raw_frame_sha256": "5d9b1a34e5d616dfc54c69ffeeeef0cafd1bdd67131dc8da90673bdce5ee4976",
+    "labels_sha256": "c2f7ab0eca4cd108b0e40b227cd27f76b4a5e947d121855fc04d045a4e4c270d",
+    "calibration_sha256": "18c9fecdd674e0b01c43d7796c2295c4378bcbaca5c9541731bcf33e3a5d3209",
+    "pool_sha256": "cf86427b59ff7e684a6dc8e6f36971444e2a5c2d76baea63a51028a273adf3bd",
+    "query_sha256": "6746d5c4fa8307e366138e1a1bbd7371f7803d50210cd926c94f0c5567114980",
+    "partition_disjoint": true,
+    "shards": [
+      {
+        "leaf_id": "batch-0",
+        "row_indices_sha256": "829b6896eeb0739f83f351dd0fa577889fee9108a7da18efa0bde246df9fa14b",
+        "n_rows": 1536,
+        "class_counts": {
+          "0": 194,
+          "1": 180,
+          "2": 190,
+          "3": 200,
+          "4": 191,
+          "5": 208,
+          "6": 181,
+          "7": 192
+        }
+      },
+      {
+        "leaf_id": "batch-1",
+        "row_indices_sha256": "f1e8bdf4522454b590c970c3f9a5d56961d9c76f1f750ecb418f4b25f9f258ea",
+        "n_rows": 1536,
+        "class_counts": {
+          "0": 192,
+          "1": 202,
+          "2": 188,
+          "3": 188,
+          "4": 191,
+          "5": 175,
+          "6": 204,
+          "7": 196
+        }
+      }
+    ]
+  },
+  "selected_checkpoint_sha256": "4371459766f1b174b673b4b574e0f888681645d9c066f6b3afe5759ed1801035",
+  "beta": 0.25,
+  "steps": 3,
+  "initial_output_exact": true,
+  "compiler_forward_calls": 4,
+  "gradient_checks": [
+    {
+      "finite": true,
+      "norm": 1.4930776357650757
+    },
+    {
+      "finite": true,
+      "norm": 2.5915138721466064
+    },
+    {
+      "finite": true,
+      "norm": 0.3734266459941864
+    }
+  ],
+  "weights_before": {
+    "compiler": "da84eafcab1620246269b8b4e6021d5b3091f40cb9ea1315ae1087320ac14cbe",
+    "backbone": "94c0d764460b4b6acf35c27785105a869fd7bf01087aa3948793a0b4496d6af1"
+  },
+  "weights_after": {
+    "compiler": "da84eafcab1620246269b8b4e6021d5b3091f40cb9ea1315ae1087320ac14cbe",
+    "backbone": "94c0d764460b4b6acf35c27785105a869fd7bf01087aa3948793a0b4496d6af1"
+  },
+  "shared_weights_unchanged": true,
+  "final_slots_finite": true,
+  "slot_shape": [
+    512,
+    512
+  ],
+  "final_has_no_graph": true,
+  "serialized_fields": [
+    "compile_seed",
+    "labels",
+    "leaf_id",
+    "rows_compiled",
+    "tokens"
+  ],
+  "exported_fingerprint_matches": true,
+  "compile_statistics": {
+    "encoding_seconds": 0.161858803126961,
+    "teacher_seconds": 0.4071566849015653,
+    "optimize_seconds": 0.33696592994965613,
+    "compile_seconds": 1.387657254934311,
+    "unique_init_rows": 512,
+    "n_shard_rows": 1536,
+    "composition_beta": 0.25,
+    "initial_output_exact": true,
+    "compiler_forward_calls": 4,
+    "trainable_slot_values": 262144,
+    "stored_slot_values": 262144,
+    "ephemeral_anchor_bytes": 1048576,
+    "shared_compiler_frozen": true,
+    "anchor_stored": false,
+    "parameterization": "anchored residual; first gradient-enabled residual is detached and reused"
+  },
+  "source_sha256": {
+    "smoke_composition_leaf_revision.py": "d0b486588c066c7d28335f14bd67d7ba4174cc3c158f5e88938229b269db0c50",
+    "compile_composition_leaf_revision.py": "720fc50c88224260d563ef8879fc553c4f8b3b64ff508283b6fd796a94a6dc57"
+  },
+  "passed": true
+}

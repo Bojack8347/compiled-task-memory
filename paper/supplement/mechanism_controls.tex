@@ -1,0 +1,28 @@
+\subsection{First-leaf recipe controls}
+\label{app:mechanism-controls-details}
+Every class-sorted partition contains exactly three single-class leaves and one mixed-class leaf; the first leaf contains only class 0 in all 24 conditions. All IID leaves contain both classes. The known global two-class output space remains fixed even when a shard contains one class. We retain the exact 512 initial tokens and labels, preprocessing, frozen checkpoint, local two-half teacher, positional query draws and held-out rows. Teacher folds use only the leaf's own training pool. The six arms are CE+KL with nested prefixes, loss-scale-matched $2\mathrm{CE}$ with nested prefixes, both objectives with fixed512, nested CE+KL with learning rate 0.003, and an identical repeat of default CE+KL. The default learning rate is 0.03; all arms use 100 Adam steps with cosine decay, norm-1 clipping and the original replacement minibatches. Fixed512 consumes and ignores the prefix draw, preserving subsequent query indices. Each condition constructs its teacher once. Auxiliary gradient diagnostics preserve the paired targets and sampled queries.
+
+Saved checkpoints at steps 0, 1, 5, 10, 25, 50 and 100 are iterates of the same 100-step schedule, not separately fitted shorter schedules. The local panel contains at most 512 fixed training rows and is an in-sample diagnostic, not validation. We report both the original probability AUC and binary AUC computed by ranking float64 log-odds. These coincide closely for the default loss but differ under extreme CE-only confidence; stable scoring prevents those ties from masquerading as all of the observed ranking damage.
+
+\begin{table}[h]
+\centering\small
+\caption{First-leaf final optimization gain over its own encoded baseline, in AUC points. All intervals resample the eight task means. These fresh fits are separate from the support-intervention campaign.}
+\label{tab:mechanism-controls}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Recipe & Sorted probability AUC & Sorted log-odds AUC & IID log-odds AUC \\
+\midrule
+CE+KL, nested & $-1.02\;[-1.70,-0.41]$ & $-1.02\;[-1.70,-0.41]$ & $+0.97\;[+0.33,+1.57]$ \\
+$2\mathrm{CE}$, nested & $-3.04\;[-4.32,-1.70]$ & $-2.87\;[-4.23,-1.48]$ & $-0.75\;[-2.12,+0.53]$ \\
+CE+KL, fixed512 & $-1.45\;[-2.20,-0.77]$ & $-1.45\;[-2.20,-0.77]$ & $+0.34\;[-0.71,+1.30]$ \\
+$2\mathrm{CE}$, fixed512 & $-2.38\;[-3.57,-1.28]$ & $-2.25\;[-3.43,-1.13]$ & $-2.32\;[-4.60,+0.09]$ \\
+CE+KL, rate 0.003 & $-0.90\;[-1.59,-0.29]$ & $-0.90\;[-1.59,-0.29]$ & $+1.22\;[+0.43,+2.14]$ \\
+CE+KL, identical repeat & $-1.09\;[-1.81,-0.43]$ & $-1.09\;[-1.81,-0.43]$ & $+0.91\;[+0.37,+1.43]$ \\
+\bottomrule\end{tabular}
+\end{table}
+
+\textbf{Local objective versus global prediction.} Default sorted-leaf CE+KL improves local NLL by $-0.00440$ nats ($[-0.00921,-0.00153]$), but changes global test NLL by $+0.36341$ ($[+0.13557,+0.66504]$) and absent-class NLL by $+1.54694$ ($[+1.16522,+1.92604]$). Removing KL changes stable-ranking AUC by $-1.85$ points ($[-3.20,-0.51]$). With class-0 queries, Eq.~\ref{eq:objective} has the gradient of $2\mathrm{CE}$ against $(e_0+q)/2$. The mean teacher class-0 probability is 0.992327, leaving mean class-1 mixed-target mass 0.003837. Student class-1 probability on the local panel moves from 0.007826 to 0.003749 with CE+KL, versus 0.000014 with $2\mathrm{CE}$. This aggregate proximity does not prove every target is attained. First-step CE and KL gradients oppose each other in 13/24 sorted conditions and align in the remaining 11. A universal gradient-alignment explanation is therefore unsupported.
+
+\textbf{Scoring and geometry diagnostics.} Recomputed historical first-leaf AUC drops 0.9835 points under both probability and float64 log-odds scoring; strict rank reversals account for 0.9806 points. Thus numerical saturation does not explain the default loss. Relative Frobenius token displacement is 0.1594 for incomplete sorted leaves, 0.1789 for complete sorted leaves and 0.1737 for IID leaves. Centered token spread increases by factors 1.0250, 1.0297 and 1.0277, respectively. This argues against simple geometric collapse, while leaving changes in a task-relevant subspace unresolved. The full-union failure separately shows that root downsampling is not required.
+
+Identical BF16 default training repeats differ by mean $-0.071$ AUC points on sorted tasks, with an individual-condition maximum of 0.878 points (IID maximum 2.062). One repeat describes observed variability, not its full distribution. Teacher outputs, sampled query indices and prefix identities match exactly; short FP32 optimizer checks nearly eliminate the drift. The fresh original support arm differs from the historical compiled reference by $+0.055$ points ($[-0.112,+0.229]$), with maximum individual difference 0.951. Default harm persists in fresh repeats, but small schedule differences are not deterministic improvements.

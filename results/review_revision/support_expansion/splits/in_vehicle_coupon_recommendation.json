@@ -1,0 +1,185 @@
+{
+  "dataset": "in_vehicle_coupon_recommendation",
+  "dataset_id": 46937,
+  "task_id": 363681,
+  "target": "AcceptCoupon",
+  "previous_eight": false,
+  "source_paths": {
+    "parquet": ".cache/openml/org/openml/www/datasets/46937/dataset_46937.pq",
+    "description": ".cache/openml/org/openml/www/datasets/46937/description.xml",
+    "features": ".cache/openml/org/openml/www/datasets/46937/features.xml",
+    "task": ".cache/openml/org/openml/www/tasks/363681/task.xml",
+    "splits": ".cache/openml/org/openml/www/tasks/363681/datasplits.arff"
+  },
+  "source_sha256": {
+    "parquet": "283ffe518c4d0f7ff119896002716d64de4962c4346aec752a128bc92d644962",
+    "description": "45e6b1117f1a3515cfdfa22a18d52a4625385a19d69b055b1b18a20ba2a34e20",
+    "features": "806319e6d05a3e00bed91dbaf1e1671076bd83a8d81bc9fcf004149c3a47fc43",
+    "task": "6f89f4422dbef920922b81c529123624b07932d60022f95d3bb58aeada534c23",
+    "splits": "a9c6a3170aaabae73b91ca31f2b38f3dc7ae9da2de9c6e2074c6eee8de2ae19e"
+  },
+  "n_classes": 2,
+  "n_train": 8456,
+  "n_test": 4228,
+  "n_evaluated_test": 2000,
+  "training_class_counts": [
+    4806,
+    3650
+  ],
+  "label_vocabulary": [
+    "Yes",
+    "No"
+  ],
+  "eligible": true,
+  "reason": "eligible",
+  "conditions": [
+    {
+      "seed": 41,
+      "shard_sizes": [
+        1986,
+        1986,
+        1986,
+        1986
+      ],
+      "shard_class_counts": [
+        [
+          1986,
+          0
+        ],
+        [
+          1986,
+          0
+        ],
+        [
+          543,
+          1443
+        ],
+        [
+          0,
+          1986
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 1474,
+      "class_one_donors": 3429,
+      "requested_doses": {
+        "0.01": 20,
+        "0.05": 99
+      },
+      "available_doses": {
+        "0.01": 20,
+        "0.05": 99
+      }
+    },
+    {
+      "seed": 42,
+      "shard_sizes": [
+        1986,
+        1986,
+        1986,
+        1986
+      ],
+      "shard_class_counts": [
+        [
+          1986,
+          0
+        ],
+        [
+          1986,
+          0
+        ],
+        [
+          543,
+          1443
+        ],
+        [
+          0,
+          1986
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 1474,
+      "class_one_donors": 3429,
+      "requested_doses": {
+        "0.01": 20,
+        "0.05": 99
+      },
+      "available_doses": {
+        "0.01": 20,
+        "0.05": 99
+      }
+    },
+    {
+      "seed": 43,
+      "shard_sizes": [
+        1986,
+        1986,
+        1986,
+        1986
+      ],
+      "shard_class_counts": [
+        [
+          1986,
+          0
+        ],
+        [
+          1986,
+          0
+        ],
+        [
+          543,
+          1443
+        ],
+        [
+          0,
+          1986
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 1474,
+      "class_one_donors": 3429,
+      "requested_doses": {
+        "0.01": 20,
+        "0.05": 99
+      },
+      "available_doses": {
+        "0.01": 20,
+        "0.05": 99
+      }
+    }
+  ],
+  "train_global_positions_sha256": "4349161045a0be5f41b7801ae836b70366f839c570491b4da5807becb6927f03",
+  "test_selected_positions_sha256": "887f96916ee5698220f4b66bf65ec9676e3e5234944f7aa519cbf89ffc85e651",
+  "calibration_positions_sha256": "427bf6967eebfe86acd15840a90407bac33c403a24df6a73e88d78f46b7e4911",
+  "ignored_features": [],
+  "feature_names": [
+    "destination",
+    "passenger",
+    "weather",
+    "temperature",
+    "time",
+    "coupon",
+    "expiration",
+    "gender",
+    "age",
+    "maritalStatus",
+    "has_children",
+    "education",
+    "occupation",
+    "income",
+    "car",
+    "Bar",
+    "CoffeeHouse",
+    "CarryAway",
+    "RestaurantLessThan20",
+    "Restaurant20To50",
+    "toCoupon_GEQ15min",
+    "toCoupon_GEQ25min",
+    "direction_same",
+    "direction_opp"
+  ],
+  "raw_target_missing": 0
+}

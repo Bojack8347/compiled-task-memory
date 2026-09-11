@@ -1,0 +1,5690 @@
+{
+  "synthetic_only": true,
+  "episodes": [
+    {
+      "partition": "train",
+      "index": 0,
+      "seed": 73000000,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 32,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        18,
+        28,
+        7,
+        30,
+        29,
+        17
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "5d9b1a34e5d616dfc54c69ffeeeef0cafd1bdd67131dc8da90673bdce5ee4976",
+      "labels_sha256": "c2f7ab0eca4cd108b0e40b227cd27f76b4a5e947d121855fc04d045a4e4c270d",
+      "calibration_sha256": "18c9fecdd674e0b01c43d7796c2295c4378bcbaca5c9541731bcf33e3a5d3209",
+      "pool_sha256": "cf86427b59ff7e684a6dc8e6f36971444e2a5c2d76baea63a51028a273adf3bd",
+      "query_sha256": "6746d5c4fa8307e366138e1a1bbd7371f7803d50210cd926c94f0c5567114980",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "829b6896eeb0739f83f351dd0fa577889fee9108a7da18efa0bde246df9fa14b",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 194,
+            "1": 180,
+            "2": 190,
+            "3": 200,
+            "4": 191,
+            "5": 208,
+            "6": 181,
+            "7": 192
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "f1e8bdf4522454b590c970c3f9a5d56961d9c76f1f750ecb418f4b25f9f258ea",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 192,
+            "1": 202,
+            "2": 188,
+            "3": 188,
+            "4": 191,
+            "5": 175,
+            "6": 204,
+            "7": 196
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 1,
+      "seed": 73000001,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 64,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        4,
+        19,
+        14,
+        43,
+        57,
+        53,
+        11,
+        8,
+        25,
+        3,
+        54,
+        7
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "bd9b774f2156d83ec627c29cb891e9788f3625908eb4305dd67167f423617f39",
+      "labels_sha256": "5c366c52641fc9d5b7fa391f23cb086799c74aae7ea05ec8d145af774a981ac0",
+      "calibration_sha256": "4dbabb918f2c83e19f1ccffb3638e9560ea39e33c3df75d99a8821d92020a037",
+      "pool_sha256": "fafbb53c5218274645a119224b1eaf4c361265772c9956210005aaa896054e66",
+      "query_sha256": "8d82ca8006ea49334f3e288c48b2850aaff45359a88628c19e565dd3bbce62e0",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "de6640e13d645a2b58e83908f524457f18ce0a6e25245a025118d47cf2c74733",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 307,
+            "1": 307,
+            "2": 307,
+            "3": 307,
+            "4": 308
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "bdc65b27aaa61b9f6d4ba58d1f866c8403faf508ee04daacfd3b2cccda86c318",
+          "n_rows": 1536,
+          "class_counts": {
+            "5": 307,
+            "6": 307,
+            "7": 307,
+            "8": 307,
+            "9": 308
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 2,
+      "seed": 73000002,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 8,
+      "n_classes": 7,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        0
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "2b10c0f2d2d355209e882e71b5e206d612ddf8b2cd6b61659a2b5975af880d40",
+      "labels_sha256": "bef650c8ada5944f6969f7443876ba7cb893ecd431bf83ec693ef4591c14d6b6",
+      "calibration_sha256": "f286af41949eee20449c44fa5548ba78ce63f50a350db7a2962d2582b470a7b4",
+      "pool_sha256": "d374064009cf527539122fa119a9fabf0d56ae90e61d69b6622a54cf54f0e915",
+      "query_sha256": "3227cc72ae9863bb27880161d9c5d891f36d2ca994d44254b87db04fc0573ef3",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "875710bc7915fcb3be048cea1e17b4742d3ebfe001a9ee420433df1ed2892d10",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 116,
+            "1": 118,
+            "2": 109,
+            "3": 93,
+            "4": 109,
+            "5": 108,
+            "6": 115
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "133157aac392a1e6d195b5523932dec6a3874645c2b6cc236052e85ae7d77cb3",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 98,
+            "1": 109,
+            "2": 120,
+            "3": 104,
+            "4": 126,
+            "5": 101,
+            "6": 110
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "3229a487917e4fc9480d90976742a0f682638ef0e196330ee1c8b5324037808d",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 118,
+            "1": 104,
+            "2": 100,
+            "3": 116,
+            "4": 114,
+            "5": 120,
+            "6": 96
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "94b899a92de106479e028a8b45ea5d61e3098ba7f48d9616541da949c72c16a9",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 113,
+            "1": 104,
+            "2": 107,
+            "3": 122,
+            "4": 95,
+            "5": 119,
+            "6": 108
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 3,
+      "seed": 73000003,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "moons",
+      "n_features_raw": 128,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        72,
+        67,
+        118,
+        37,
+        55,
+        5,
+        123,
+        15,
+        29,
+        74,
+        25,
+        53,
+        96,
+        61,
+        73,
+        7,
+        54,
+        104,
+        39,
+        17,
+        13,
+        11,
+        103,
+        106,
+        124
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "a81af7fa253b930800060bae77d7963b461a3971f7558f58568146300fd95052",
+      "labels_sha256": "cc16ad69b615e7995ee1a011afef3afc1680c639f5843b222fd869c6492c950d",
+      "calibration_sha256": "6585cd5a0c9a850a5ce642693448a9bc625aa860721bb00b14e4bc7d2aedc457",
+      "pool_sha256": "38d696c488b6855ab452003102fa4c72a1f4effeb7877d6d295c60c9a5eed640",
+      "query_sha256": "3751a57772ec2d2994cc4950acd41a612a403cc2c0dc92a20eef9e68bb006f7b",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "c336663cd00418a9ac88c9855fa10710307e9dc4586d7e31ccbee26dff129d13",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "9e4244c42b0552b541393459c2ed04976a3fc3aa64c9206d9aed9fe259bfd1a5",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "982d4a75476d646783e325df7abb27819d1b9248c54a7cc721dc481cc797b1aa",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "e3a8cfa80ee7600111e40ce4be0c229ddf7578b8ae2fd9db7c5a1d7d28410bd0",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 4,
+      "seed": 73000004,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 64,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        31,
+        62,
+        1,
+        47,
+        33,
+        13,
+        15,
+        32,
+        12,
+        6,
+        26,
+        20
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "3c28ca09c6a06d1bcb5e2a6bf3a0b99d82913a60715f241789805b3ff6105fc7",
+      "labels_sha256": "d20ed7dc6ffbdfd7727f1fe0defcef0f84cb235bfdd6c53f1b96d1e10b036ce8",
+      "calibration_sha256": "8a52ffb5db1986a26942145b6601f420ffd198f68b7db57d53af6dce240514f5",
+      "pool_sha256": "0ef1b3cb7c5fae706ee3a83624f4bd1a71ecdcac791a8a9de87e2155b39457aa",
+      "query_sha256": "1b7d8f53da7c4a174b92fa3db5b99bc565c3713437835c3b65668824bca9dbd0",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "01e2c52b3a7e948454c5b092cb495e0c6b7d07e3a927ff7538b71ff2ad7e42b8",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 784,
+            "1": 752
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "aee7c4a297a28634bba5ee22ad0b8373e3b507e31762eb705a260947b7274a52",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 757,
+            "1": 779
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 5,
+      "seed": 73000005,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 3,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        25,
+        92,
+        8,
+        61,
+        102,
+        115,
+        91,
+        33,
+        31,
+        157,
+        82,
+        124,
+        143,
+        122,
+        17,
+        117,
+        39,
+        35,
+        40,
+        66,
+        32,
+        75,
+        23,
+        138,
+        101,
+        158,
+        142,
+        129,
+        137,
+        126,
+        14,
+        42
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "368fcd7d8eb2d727aa217a478915fcbe37b9745b74afc176e6a7abb357d0edd0",
+      "labels_sha256": "a0ef5252297e65c899d411816ca0b7b9f11324cdcca9e88b5c70070f79468076",
+      "calibration_sha256": "e99df7e9969acb5be3c26c20eceaeea8806ac150be40c369751d80049c596c4c",
+      "pool_sha256": "3d5c3b2a9156d7478ef9a5eb0867c1d44cc74a7eb142f270765144720774e5b5",
+      "query_sha256": "c72a69ef8259a2c06a42cfe80682867aba4261c415867ce4f666c142eb424b82",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "509b9cf78be0a2f9122c81e906468107a75034a96109978bed3befa6d87a2482",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 1040,
+            "1": 496
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "40a5f63f1f30f1e644c1f752d3e0745307acecde49c8a8900b305b53c64f23be",
+          "n_rows": 1536,
+          "class_counts": {
+            "1": 521,
+            "2": 1015
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 6,
+      "seed": 73000006,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 4,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        127,
+        83,
+        145,
+        110,
+        139,
+        140,
+        157,
+        108,
+        88,
+        51,
+        117,
+        42,
+        158,
+        118,
+        155,
+        48,
+        68,
+        146,
+        19,
+        55,
+        64,
+        46,
+        133,
+        151,
+        20,
+        148,
+        9,
+        15,
+        106,
+        113,
+        3,
+        92
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "871e5e601b25c0292ba4e9a1b34fe5c02a3f26eff0e06776977bbfe5e74ba3b7",
+      "labels_sha256": "19f58915348c6abf78ec4699a8cf92a733a458346b844a4a570fa298bc7f7973",
+      "calibration_sha256": "5b3803533fc89bae5155210088a4733abfa8a8be4c2f885c53bc6c1e41d52d49",
+      "pool_sha256": "21d2eda775005b86a5d3e7a8fd784577dbc7476fb1df4e099ece498192ffbd9b",
+      "query_sha256": "c92c7a42e5193aa0c24bafe7da1252b7e56d4997cf72b2c31dab890b5fb0f72e",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "1ddde0e1c342846e6dccb1bd5ec17d5f3f00ce9f58a2ac121d32817c19c0e4a0",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 196,
+            "1": 198,
+            "2": 183,
+            "3": 191
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "40690b853a161213d5bc4b63baef9dffb4747b654a86e32757d2f981e4c52bf8",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 190,
+            "1": 177,
+            "2": 203,
+            "3": 198
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "f81f86e842f7df6cdb9a64e225e5bcc38b517e58004b8457ca366e38c17d26f8",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 196,
+            "1": 203,
+            "2": 196,
+            "3": 173
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "11563f037bfddd035dc42c65acdf3396f116665f71781af8a83984efdf9cd1c8",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 179,
+            "1": 190,
+            "2": 192,
+            "3": 207
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 7,
+      "seed": 73000007,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 6,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        44,
+        125,
+        93,
+        115,
+        39,
+        78,
+        69,
+        73,
+        53,
+        61,
+        1,
+        26,
+        129,
+        128,
+        87,
+        45,
+        20,
+        0,
+        82,
+        38,
+        106,
+        112,
+        3,
+        123,
+        64,
+        8,
+        136,
+        94,
+        41,
+        144,
+        154,
+        57
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "6cd61ceee631ccc4ab83979027bf085c3650dbe3f67f45ae8cce2432153bb9ed",
+      "labels_sha256": "8aa8245dae02a95b02da8ef6a96e7af5eee44507e5264ec627dee0c2832717a4",
+      "calibration_sha256": "7cb7d0b91f0cb929f69ef09971c75e33259603421ca1bd1abadcfe31fb226f9f",
+      "pool_sha256": "f1f923ad604b0c369fdc1479c89c86b0cff8ebf6c1d7c8190d39a689596433d3",
+      "query_sha256": "85cac6fe1cd2859a72f63d99557580b5db1d42282275e95011628ad95f626e2b",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "cb03cf47d8474822a0a6839a31075eb8439c9c0fa40e729b54930f4c5690efcb",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 512,
+            "1": 256
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "66b9911329b30eed5d450dcc828b7c06b9a7670d37de0a67b2aa501f440b530c",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 256,
+            "2": 512
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "d38ae8a3591ce24045b37483836becc7bbc1d3ee2121acf038d484ebf6ec3ba2",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 1,
+            "3": 508,
+            "4": 259
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "e8d1aa76158901434167de00aa78c25e35f70b5a6a858100537fea2f41b1e9cc",
+          "n_rows": 768,
+          "class_counts": {
+            "4": 255,
+            "5": 513
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 8,
+      "seed": 73000008,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "moons",
+      "n_features_raw": 8,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        7
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "8446c6fefd214f9a81c117b075070b7688d1517f9890be0cd0209dea8ddfdcd3",
+      "labels_sha256": "b64460dcf952d3eb763af6ff1c320978b9f58f2b3f7ade0d12c9e1883dbf6310",
+      "calibration_sha256": "bc5f2bfd23075fd169957ba524c1e0a3798cfed347b0f7ae1c26e91f00d1ca5b",
+      "pool_sha256": "fbf77382e69283e71a8e7aa16280ad836a3d81e5fcdaa346ef4e64c98b202adf",
+      "query_sha256": "34ec4faca01b5527be5118ed9b7a1ff4cd525a5b0fcb347fbcd2c3c0979d2106",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "8c4a87f6b3faff9f2c8fe5f5f8ab9f85e6f9d52dca25d34cd48d01422567ee03",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 784,
+            "1": 752
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "06ce8710124dad213d79c155d74d9f04181b658f8da8dbd78bc09eac24e9d689",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 752,
+            "1": 784
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 9,
+      "seed": 73000009,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "moons",
+      "n_features_raw": 16,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        2,
+        12,
+        15
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "bd961d6d9fa6aeda6bddc5b86566193c9ebae7998ea07fc98bc9e1ff1fdbd9a8",
+      "labels_sha256": "52f448c2ceb715faadffe74692099bd1de11b0d14b55dc66c34792aa68327f2d",
+      "calibration_sha256": "62599d3a4be40877d667faa29673a65a88fcfe4fd72cadd3982839e4b98f52da",
+      "pool_sha256": "b43d67c836f71dd796c084d8adf2442ec7439850360ccb83a1710b2ddb5cc640",
+      "query_sha256": "026af348dd019b07235db5ce30a7a19e537fb3fa885a0569f362fd46607aec1d",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "16c9bd2f65a4c4233b0edc60c82ef1615cdd9fd6c4cd757d3045ac12f5f88629",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 1536
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "0179a7c5a8c16cb257d0da8063f94bd1a2859c6db1576fbf57e5444b18c95bc4",
+          "n_rows": 1536,
+          "class_counts": {
+            "1": 1536
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 10,
+      "seed": 73000010,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "moons",
+      "n_features_raw": 64,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        61,
+        34,
+        46,
+        20,
+        0,
+        11,
+        30,
+        17,
+        57,
+        8,
+        53,
+        13
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "69c45986991599180509a7ad90afb50210470ce790a709a6d53eb7428326b3dc",
+      "labels_sha256": "80097b7042c08f69ada03b388013fd45cd2cf60fe2baed5552d3e0a543c542b7",
+      "calibration_sha256": "5398a4eae882693f5d77c19842be86f3cc1bc0d3794346431bbeda5520d72842",
+      "pool_sha256": "9c02a349ecbd89e43a7b91607b5df8d8d4e72d3e2c75e10f77c264583ff38785",
+      "query_sha256": "7c610ab6aa02da58e6da6b14880c116c11baa7b85b8887d84eac447f1a571f77",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "1da925b0ba6486a4efe233a3afcc29f3ef26891ece6ce247961310949285fc7a",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 393,
+            "1": 375
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "87feb5d2b77f703c951ca3bedd0c0e86e6a057de05233ec5ff533c7393a34392",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 375,
+            "1": 393
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "b21990e024f15c3ed62e8fc4625e015d3ba5b1a1147589d8bbc38a38006d51b2",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 399,
+            "1": 369
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "e53543cebe952789490cd0a5a7faff3d807be83407c3e3a48395b18f1c71b181",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 369,
+            "1": 399
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 11,
+      "seed": 73000011,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 128,
+      "n_classes": 4,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        107,
+        48,
+        116,
+        14,
+        38,
+        95,
+        43,
+        31,
+        73,
+        36,
+        44,
+        126,
+        98,
+        39,
+        22,
+        62,
+        11,
+        0,
+        81,
+        100,
+        94,
+        122,
+        82,
+        59,
+        29
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "2614f894b2467dcbb4f53a464d1f9158cc3841382b110a33720f2ad886e82cb3",
+      "labels_sha256": "b16aea7258efadb148b43cd8a2864c43dd559682a06da6e7d5b4032cfad87c07",
+      "calibration_sha256": "f6d31b6fc54b72527fc894a8a6acf3cd64c18186a1d9190315c8d3f65071d7a9",
+      "pool_sha256": "6f0f70a4f6b25148d65b4e94768c1660c18f999e28e6d92ceae60853f4173060",
+      "query_sha256": "19c5b580a80c5dfa244b62f1ce4c54325d45cb628e39836197c598c0965ef731",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "01baaa1d4cc60a6aff978a4bbcd9f36d380df15ad575d7bf59071696b0a1c107",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "b174d00324b1fabc87a0642116254c7628beec97c592e120091d46f347e73e00",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 2,
+            "1": 765,
+            "2": 1
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "5a462a57f26d2c47007acd1e402347758acf525f32cfd166aa673c34425e7a8e",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 768
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "f459ade03d3f976ed5baf7b86b01448535761a81161e8562c16c90362cc4b905",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 5,
+            "3": 763
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 12,
+      "seed": 73000012,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 8,
+      "n_classes": 6,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        1
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "00fbabb67fcf8d2793f1da0e1f182b9a62e9811a400741ad4be66c4a514b15b1",
+      "labels_sha256": "a971a7ffc2a55db67b524b9b0c3a269777e646944ef7a712187537aaef6ccf9e",
+      "calibration_sha256": "cb97d85f797f3fec67d77ed480fdad5813e23e4dcd35273668e367bf91b2cd98",
+      "pool_sha256": "41fca59c03d2aa97ea1658ffbcf7741c69a083c1d5eb0297d6a9bee7b6d5c369",
+      "query_sha256": "e18d9bdb3c9329fbb0ac2b00bb79063743473070dc2c2849839cde283b462fe2",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "6ca5e8c2ee2bcfe90eaa1e7595490b37ab0fcdbd347f433d1778e80fa31467b9",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 256,
+            "1": 253,
+            "2": 261,
+            "3": 268,
+            "4": 253,
+            "5": 245
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "a5f8cbbd40694b48aefdafe2afeddc94d70d7d155145f9ee8b04c79b859ffc1b",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 250,
+            "1": 257,
+            "2": 257,
+            "3": 251,
+            "4": 263,
+            "5": 258
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 13,
+      "seed": 73000013,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 16,
+      "n_classes": 4,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        11,
+        10,
+        8
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "02b024f33016751f01bc5e1f65c243e59623175a43335f1acd2f280a63b991cf",
+      "labels_sha256": "a1f3b3d4b05720b05c957c5a4cfd987c7744b55c30a68c70e279d204f85793f2",
+      "calibration_sha256": "6aa26158471fa302ec43251c8ec7957b265f4b39943aa61fcd8f081dfaa547c3",
+      "pool_sha256": "c7949e6763df99159d66f3731049eb114581d362034fc0f1645e97e0d9b036f4",
+      "query_sha256": "a25e9c214c8e768390e64e194770f25fbdb1f9a2b09144cfdca2099c226ccc62",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "c9ae0d51a8ed2841665bdff851a866f575a1b7a9de47abbf3b15c804ad7e4e6b",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 769,
+            "1": 762,
+            "2": 5
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "3edfcd00f4511738bec4d030f0b017cccf2a2356c7948358e2143576f9df8b12",
+          "n_rows": 1536,
+          "class_counts": {
+            "2": 770,
+            "3": 766
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 14,
+      "seed": 73000014,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 64,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        50,
+        43,
+        45,
+        5,
+        7,
+        36,
+        39,
+        19,
+        42,
+        17,
+        47,
+        38
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "87fa7f66ac1daffed9b8c3d87e9b8c4e03fbcf96d909bd683d78ffa572bb01bd",
+      "labels_sha256": "c7c51a63e0b84fc5614c5012ca0203f62461da0f39997de893e68b519d965729",
+      "calibration_sha256": "3878978590b4caa5936f479330e8eda610f577da75e3623e463531972a7df212",
+      "pool_sha256": "e86125bd8265f8c01d52e911442dec3646f10e9ad3766a7dbfa230f2975c86db",
+      "query_sha256": "5c56ba10d26437398e9b0dc78292a07c895ca3ed416cc1eea94ebe687a93f9ce",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "afba6d5980522c5ab1364d05161ac24037078c025777fa7ea4679230e3926cc1",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 84,
+            "1": 84,
+            "2": 71,
+            "3": 63,
+            "4": 86,
+            "5": 89,
+            "6": 75,
+            "7": 78,
+            "8": 63,
+            "9": 75
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "28ba4040e164907e5abd1d837b56bb3e457b395f9575b07bc8fb2c311f6a78ca",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 72,
+            "1": 77,
+            "2": 95,
+            "3": 73,
+            "4": 83,
+            "5": 67,
+            "6": 73,
+            "7": 71,
+            "8": 76,
+            "9": 81
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "eb188045ec96a9c9976d7479d39ea0a9fd32d08242195d65856b18d7cb5b69f9",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 79,
+            "1": 79,
+            "2": 84,
+            "3": 87,
+            "4": 72,
+            "5": 68,
+            "6": 81,
+            "7": 70,
+            "8": 72,
+            "9": 76
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "cd226329539545a5f35ddfa1e987f8d14f6ca3111cfe12e73c018a3907a13ea5",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 73,
+            "1": 71,
+            "2": 62,
+            "3": 83,
+            "4": 74,
+            "5": 79,
+            "6": 74,
+            "7": 87,
+            "8": 94,
+            "9": 71
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 15,
+      "seed": 73000015,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "blobs",
+      "n_features_raw": 128,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        110,
+        78,
+        34,
+        84,
+        9,
+        69,
+        99,
+        81,
+        64,
+        5,
+        14,
+        114,
+        106,
+        58,
+        68,
+        127,
+        23,
+        32,
+        3,
+        50,
+        49,
+        92,
+        45,
+        73,
+        21
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "ef3ef52982e276a495affc91deadfd4ad3b620126b8d4b6a6d3be9dd3935a7d8",
+      "labels_sha256": "cd2a66f210a0b4f4b12602c1e681c70e2958161d1e76dfa5387fdcaae5aca721",
+      "calibration_sha256": "be22c0b5967cbf7edb501786fc8208ced53ec8cdf19a1c96e2ea3c3c2bc18bc3",
+      "pool_sha256": "1a7fb3f86455e6afc474b034b0ad4ad544dd3e75291baa3c3a4b38bb6ac49a14",
+      "query_sha256": "3cd88a2ef7b7ce7e4287e84e826940b396d004065c9e701f1bcb6923eef481c0",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "76b80a487e76ce3097732ec32dfa32cf4191dd43e64e47333fe2328e0adaa99e",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 308,
+            "1": 307,
+            "2": 153
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "c1dae2d5227d3e26a2fddb47a03598444859d69e7828323963f32abccec1c4f2",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 154,
+            "3": 307,
+            "4": 307
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "5330bf7513187ec943e606147ae7a874519b5cad6b698df1e1276a1d3b817b6d",
+          "n_rows": 768,
+          "class_counts": {
+            "4": 1,
+            "5": 307,
+            "6": 307,
+            "7": 153
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "f7e3dbb3b889be7179df25ca194dd126598e18d58ea892e17d5d0dee0a032fb0",
+          "n_rows": 768,
+          "class_counts": {
+            "7": 154,
+            "8": 307,
+            "9": 307
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 16,
+      "seed": 73000016,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "blobs",
+      "n_features_raw": 64,
+      "n_classes": 3,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        20,
+        51,
+        18,
+        52,
+        32,
+        57,
+        2,
+        31,
+        35,
+        61,
+        4,
+        11
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "f3eee2558d8dca1e3a06483c20b0a7ed33391a608eb06b2fb862cf8a3b546d31",
+      "labels_sha256": "5d155444cd5821654521b8ee7448e463fa42ea2325ee667ac21b88773290a182",
+      "calibration_sha256": "44097d7f898e37988e45ce9ca56e98f040f2c52d8b410424db2fe97b4e8682af",
+      "pool_sha256": "8782e6f259ebee9303b6febce209e4451e63bbcaed63c95f4a69b453463d2e52",
+      "query_sha256": "33484e889b2c97999b98f81053a094a2d4532e82a63049a28a5b98ed0d11abf0",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "24e04880eb17bfb5ba972ff4e02db771e95c9ad83829d67b0e30714aa6f61b33",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 514,
+            "1": 511,
+            "2": 511
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "a438240ce8ec1effe90e07bc81827f8d30ce08c39b7437404912230f207700d7",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 510,
+            "1": 513,
+            "2": 513
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 17,
+      "seed": 73000017,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 8,
+      "n_classes": 3,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        4
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "6df568a3770db4465deaebb8b2d0d4ce5cb4bc9c9d81fcfd1707d80fd2d8a769",
+      "labels_sha256": "2fc81fca9b2f5d388f32d2fdd5ec683badd5b3a35449dc55da080644a81c2e45",
+      "calibration_sha256": "a6c236b4252b446b121eacfea41c39997fe6d5405ceef4b993bd63e2ff672098",
+      "pool_sha256": "a4a09e6c4d6298ece0f5b2abef5ed472fd2a9e5dca34fa9392960384a2772b40",
+      "query_sha256": "cac152eea887f4bb68f51fb4920bee24e4b39cbdb373528ada3ffced840ba156",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "51623c56e4465f29cc67e4cf09d6ec044efa424e893f0f4ca770bda42a4a636c",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 1011,
+            "1": 525
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "05152a13a9528779fce4fe81a5528fca235c3a396ffe26e08afa47cda45d8744",
+          "n_rows": 1536,
+          "class_counts": {
+            "1": 510,
+            "2": 1026
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 18,
+      "seed": 73000018,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "blobs",
+      "n_features_raw": 64,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        37,
+        29,
+        3,
+        4,
+        11,
+        38,
+        10,
+        60,
+        32,
+        40,
+        16,
+        28
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "dc4f967259b1953cb15706e19bd31faabe1c02e0152ab189585a3f0d7ff69176",
+      "labels_sha256": "a238f27718d881f19927df6e5345416b259f0d9aa7bd07bf4dde0e62123080eb",
+      "calibration_sha256": "bd65331a473163fab26c6c918be0aed0b771c064e24d4a68a3514ff71fd4a6af",
+      "pool_sha256": "7401c75c0be091499c67bbc4071bc71cb3eb6004c25bb5f35e6accab425558d9",
+      "query_sha256": "b96bc4538ab1835bf473570cb2344a1b2f0a8ec692c63d50916428c26c5d5f43",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "6577668e4aed04092bee42d64ff1c66c0d9e3e066469222c8d2505407b2505d6",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 381,
+            "1": 387
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "2e6f6c52dd6d0605c032a6fb5917ef8284bed6a5b44573badcdc31a59e0b92a0",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 388,
+            "1": 380
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "828db08f6c87eebe1b9130b01f22f1fd2932534e49cf5935f27643c7cf055df5",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 397,
+            "1": 371
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "6182c50e3572aa9eb714b6ba6ed37cef1b6870131a456a40e54d4ecba888b718",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 370,
+            "1": 398
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 19,
+      "seed": 73000019,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "moons",
+      "n_features_raw": 32,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        22,
+        12,
+        27,
+        21,
+        18,
+        13
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "3f59535fdf462a425863ec15ed088c84f0d5572e87d775758146703ab99fd68a",
+      "labels_sha256": "726934be72495415e244ce7f5c3751261f7b1cea00535dc1aee04f6ada4b2b8a",
+      "calibration_sha256": "ce4b0bb9bbecff10eecad1df19402de4615c704459d0db4c828638728fcb596f",
+      "pool_sha256": "61ba5803682a55b088f1c471459525648ea97b35ee129c136098cd408c8a8d73",
+      "query_sha256": "d1801a066a95e5596591edb436a282746c2012c21cb6a2f2c213509614e33a4c",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "5036a9bb3bb63b0182cee8acbfb34b207b8e8aec69f5808519859e6b8880cfa0",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "85fa4f1a4c0cc21cd9bca5af35de3816a4d92282ca99a4d6c0b61b8c54492120",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "0e29827c62259f6955982b661013f0719a84d4ded6f5cb5e7f6a9f2e26087622",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "eea18ed32d94f8f586a79759d3b11c876338007b0248fac0cd59b03f5f80d647",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 20,
+      "seed": 73000020,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 16,
+      "n_classes": 9,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        2,
+        14,
+        0
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "a7541c59b53ca80d9d3bbb349247d3d63cbfe234838e71dbd7ac303a1699d208",
+      "labels_sha256": "76c1bbee9bc30c8e6f2326b2090725b32f54b21379c4c685620161810dc455bb",
+      "calibration_sha256": "ad029921b8c52c76955ab5aa491f633a3c4f10166e3f883a7f97efbbe3869e2a",
+      "pool_sha256": "18999a1c09331c4493166d5fbcba41d3c13331830cce1a121f563eb30bcf9570",
+      "query_sha256": "504b0ff0c84ebee5dfe6ec9dfd15f288c6119a24ea022c1a0a152a6123dc083c",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "98277a7a0f07eb304a4a4cfdeeb18c37c8e1cecc0962ccec9245a80932341d63",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 180,
+            "1": 167,
+            "2": 183,
+            "3": 185,
+            "4": 173,
+            "5": 157,
+            "6": 169,
+            "7": 162,
+            "8": 160
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "cdc4e755bf4d1a274927defb7cdbb1c803b1fbb91b28bb4286e1d53a754fade8",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 161,
+            "1": 174,
+            "2": 155,
+            "3": 160,
+            "4": 168,
+            "5": 183,
+            "6": 173,
+            "7": 180,
+            "8": 182
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 21,
+      "seed": 73000021,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 3,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        118,
+        94,
+        21,
+        154,
+        110,
+        99,
+        47,
+        128,
+        36,
+        62,
+        98,
+        35,
+        73,
+        12,
+        81,
+        7,
+        23,
+        76,
+        70,
+        24,
+        79,
+        32,
+        19,
+        3,
+        74,
+        116,
+        129,
+        123,
+        135,
+        100,
+        145,
+        77
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "c24f0a95ea1aa4acb9ee60869bf04e080dc3f3eea12c6bd14bc038322c9e8729",
+      "labels_sha256": "f921f3ee3549f62042f24ef43f30adeb86055fc6bff6aa1135ec20396884ede4",
+      "calibration_sha256": "da0864d62c316824406b5b77df8341959f05751e780ee08d2fe2ab05ad00d146",
+      "pool_sha256": "788eed695f0d8340a3b5571850eed06ac0469df06b6fe1277acee1dab0a118ad",
+      "query_sha256": "0354435d8ee7c2d534b85bb53a9359ee3a1e69f24b6990c649ff2128bbc7da82",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "d506334293d013d2689ddf7938323f91dc21559050630eeb29cf2b64cb558e98",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 1024,
+            "1": 512
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "19dd62d9f574be0932fabc9e171308cfd578d951920a7eef9a9b903134a12542",
+          "n_rows": 1536,
+          "class_counts": {
+            "1": 513,
+            "2": 1023
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 22,
+      "seed": 73000022,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        73,
+        44,
+        145,
+        50,
+        106,
+        10,
+        70,
+        115,
+        39,
+        118,
+        5,
+        114,
+        130,
+        119,
+        90,
+        96,
+        6,
+        120,
+        83,
+        18,
+        48,
+        137,
+        4,
+        25,
+        9,
+        31,
+        78,
+        55,
+        153,
+        150,
+        89,
+        40
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "20edbcdd8985ee7366e2693ad5ca99eaf220ff971e676cd7d34a320dc79852dd",
+      "labels_sha256": "394d979f16d4890482c56ba5ee143df794a9a579d1a5781aa49de45e53c5a6ec",
+      "calibration_sha256": "fafd8b94ab1d09b7dfd9da6c6e8d6e86596da33b1a801bbd79625f4f019c2f71",
+      "pool_sha256": "1eff639e6430613c71eca26318b75a6e1274c0c885e3f3314456eb2ec4a8db55",
+      "query_sha256": "dcb22f9960c6e7c33e8d871d7e55b7f0cda348d8096f67abb8268c3ddd64bd87",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "6bd2e7e569cd4fc53389c0597510b58dc202aa1d3e9908794084508c51391470",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 78,
+            "1": 83,
+            "2": 84,
+            "3": 74,
+            "4": 75,
+            "5": 72,
+            "6": 68,
+            "7": 82,
+            "8": 71,
+            "9": 81
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "2d3abaf0ee95927c194e9bb4907137758dad857a5a5b5b420aed24284db57a34",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 68,
+            "1": 61,
+            "2": 70,
+            "3": 78,
+            "4": 77,
+            "5": 81,
+            "6": 87,
+            "7": 81,
+            "8": 89,
+            "9": 76
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "20a9398f09d369ffbaf2b248f3bb6e8188b7d42fe56e5b7c1a119c3750730075",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 79,
+            "1": 71,
+            "2": 89,
+            "3": 87,
+            "4": 78,
+            "5": 65,
+            "6": 60,
+            "7": 83,
+            "8": 84,
+            "9": 72
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "7aa2d02a124683063307cef5a936f311c268ba216e4ba770485b292ab1de9ad1",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 78,
+            "1": 96,
+            "2": 61,
+            "3": 67,
+            "4": 81,
+            "5": 88,
+            "6": 82,
+            "7": 68,
+            "8": 68,
+            "9": 79
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 23,
+      "seed": 73000023,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 8,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        7
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "2064cb034a3cffea182d817b867bde10ce21088ad2ecc235585e25d397f18483",
+      "labels_sha256": "7a8d7d6b4e58f7af88127dab1fc87fd5bd73f772bbaf15c2fb0ab60918756ea7",
+      "calibration_sha256": "4a29fd3223d331c6c99853c8577c8e1ce763a4e66234193fec5635e4f604af71",
+      "pool_sha256": "3a5e1bf81257db2de8c21475c40274a5f0730ba2ba14709bc3aa6f86e34126f6",
+      "query_sha256": "e65123eebf90ba649b8f8065c727be5c18c56ed4ce6a75e48fca383a04dd0508",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "c2ec0b8a42b0cdafffc260379e1a7f142099b861a33a5a2a841c9dd1d9108334",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 315,
+            "1": 307,
+            "2": 146
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "3160e36f220d251f72824904ea19d1a2a1e602757c4dd7a93e1adc1709f14056",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 163,
+            "3": 307,
+            "4": 298
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "d320123560d6d8734dab1c93a054c0735345f740738035701139fd1eb6bed841",
+          "n_rows": 768,
+          "class_counts": {
+            "4": 15,
+            "5": 303,
+            "6": 314,
+            "7": 136
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "cdfa99cdaccb92b51ee6b11944bbadaf3c42137e4c4b8bf49b5a74e8ff482fd6",
+          "n_rows": 768,
+          "class_counts": {
+            "7": 165,
+            "8": 304,
+            "9": 299
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 24,
+      "seed": 73000024,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "moons",
+      "n_features_raw": 64,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        40,
+        48,
+        56,
+        1,
+        20,
+        62,
+        51,
+        53,
+        15,
+        6,
+        28,
+        16
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "2a762204f56b9cc49560071b3b7638147b3b9934bdc4b481af80e2e94b6241fd",
+      "labels_sha256": "5e988f1f349c738417e76b6811d03647fdbd47c5a61e614b7fb46b91668af159",
+      "calibration_sha256": "fd80d2e5fe115e94738b1c19a50400617b22cd9e980b3f48600791634c913c13",
+      "pool_sha256": "b062aec976a407c8969d281893e0040156544a4191df1b9ef446ff06156fd47e",
+      "query_sha256": "e0efc265677a5fe952c20451b3ca3b73f9003088f196673291f9085a42e7e951",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "45a777659f25c46dabe44c0cf5ce41d872312b3159852cee4f3e98a7bae3c265",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 758,
+            "1": 778
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "e13bfa7d374e7a8aed7a481815a671edbab9857ebbe735b3153a7917ee36ac60",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 778,
+            "1": 758
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 25,
+      "seed": 73000025,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 32,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        8,
+        12,
+        14,
+        13,
+        28,
+        11
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "c046e7705c14dbc7ee15f65577ba8f0dd8862d07bf4a9d1e514c5932ee41a2f0",
+      "labels_sha256": "ffc995671e16d894d4891cd6556b6fae94516497a514f9c7d8e975e691102786",
+      "calibration_sha256": "3422d2868c21f24c25e13f67698a2c9ce2b628b455a1c5b19d786d89b68df51e",
+      "pool_sha256": "825f216d2eee275d0b870af4ce59d86be64400a568e9911c9567fa1751bbb41f",
+      "query_sha256": "a790dce6d2fe882cadd6173faf6e7dbf58b55a0333374a9e59809e1790772c4d",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "02b389c8d88ac564302e27de71c1afd7fcf22600768eb69e3f0103b11d6a14c7",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 308,
+            "1": 302,
+            "2": 303,
+            "3": 311,
+            "4": 309,
+            "5": 3
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "dfb5b6f46ed3f8d18dcdced299eafe34b106b9b714c041463ca12fb80914f49f",
+          "n_rows": 1536,
+          "class_counts": {
+            "5": 303,
+            "6": 304,
+            "7": 306,
+            "8": 310,
+            "9": 313
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 26,
+      "seed": 73000026,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "moons",
+      "n_features_raw": 160,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        73,
+        99,
+        106,
+        132,
+        42,
+        32,
+        67,
+        118,
+        137,
+        63,
+        135,
+        95,
+        90,
+        131,
+        96,
+        30,
+        9,
+        110,
+        107,
+        46,
+        37,
+        13,
+        89,
+        70,
+        78,
+        102,
+        125,
+        133,
+        105,
+        49,
+        4,
+        17
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "dc94ec334f9a0a918c18be6ce08315c9ca12a372d3016d2471a221adb2b4a409",
+      "labels_sha256": "c318b031c3aee69a3ea53b9f4aa18fca8783a9f81004f5bc59a586f0590f6ea1",
+      "calibration_sha256": "b29e7b99c90b70f6286e4eda6f9c046892b85b52c4b43774321716f6f77d1251",
+      "pool_sha256": "b5a00b42e483065ed6f79442c5242fdc47bda1b8a6305c4c5676fa2784a44ba2",
+      "query_sha256": "c571a83d2d881149b39656012cccbb7c823f475234477236792bd7420e3a6638",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "320a3a2f53eb2bf69ed406122626ceefaa3e902f50254325f4f9ed37952994d8",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 384,
+            "1": 384
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "c0c64641212679cd558d15191c22765a5d1a76b22503052edbd7ca20212b11df",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 401,
+            "1": 367
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "2bf623f9674d5db5c2fcc45d791eef0610a445edeffa6fc6a887f590f4d2afcd",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 367,
+            "1": 401
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "f9fee74ab4ea683e3dca7e89adc4651760e18ce65b1a9883a4c802968d153b84",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 384,
+            "1": 384
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 27,
+      "seed": 73000027,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "moons",
+      "n_features_raw": 64,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        28,
+        9,
+        50,
+        8,
+        7,
+        36,
+        48,
+        2,
+        1,
+        24,
+        43,
+        51
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "943e2e623bf09b399c5dd0c07759012b33d5b8584cd82adea44cd839823ffff4",
+      "labels_sha256": "a2537a703650a3ef764ab6c268052c48c8d95991ef1d9223704205ceec7223ab",
+      "calibration_sha256": "df265fc108b9c06ff5d87e5b8ff92f456c339e5bcdd6598f50a5baa91e4cdd51",
+      "pool_sha256": "74e790e15ffa05236523d565ad383da4b0cfeec35c1b1df2c1228732d9617d76",
+      "query_sha256": "81f33b0ba4e8529545de289690fd77b41cdc525d7baa87f8b1db43160bfd7762",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "15058980de4b0abded222cca6d8ae8f7082ee6d81809efa57ff0432ad37cfd46",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "b6f9b911a23d4652774f3ce1e5f1c076715d7286c9a8cbbd2376ecb2ac20226b",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "18056111f9119a6fff72bf6eca176c4850a55b648765c84265aff39efccc6196",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "5e0aec4d998af264a409b9e9d9465bf95b9ad4b17030413ada6c8d3f0a052b59",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 28,
+      "seed": 73000028,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        113,
+        58,
+        9,
+        159,
+        106,
+        148,
+        52,
+        155,
+        131,
+        4,
+        7,
+        30,
+        23,
+        107,
+        14,
+        81,
+        82,
+        27,
+        21,
+        156,
+        69,
+        74,
+        56,
+        70,
+        67,
+        47,
+        20,
+        103,
+        116,
+        94,
+        91,
+        135
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "eac52e3231f8023e0e20bd96ee3290a4ed0fc0186e60838bfa8de7a8b3c24917",
+      "labels_sha256": "0c5130ea98ed969f19c607c4afd3f3887b1991f680ca72084c170d7c180006e2",
+      "calibration_sha256": "0c237a330f245aa2db7565a872891e9a57c7780493c54d06e5a0609b8aceb6d1",
+      "pool_sha256": "4a950700ccb892d000870209b3d79d64481c8c5e31df9ab4e9e48454b69dcd40",
+      "query_sha256": "63ed539e49532ef1c0550d8cf466ef905aaf84776758620bb05605d4039d6da1",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "2760761a38542adfc46ef63cb1ede35b2dace368521cd4f949a4b7abec26c023",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 181,
+            "1": 190,
+            "2": 193,
+            "3": 206,
+            "4": 191,
+            "5": 190,
+            "6": 200,
+            "7": 185
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "c436993c405d3c93ec6fc5bc645380ebd166226c18a198565541d041b496e077",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 208,
+            "1": 191,
+            "2": 189,
+            "3": 194,
+            "4": 189,
+            "5": 193,
+            "6": 181,
+            "7": 191
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 29,
+      "seed": 73000029,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 8,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        0
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "7b63e999308aaa4af3e0c495d74ac56b580fad1cff4c9a3d1c112414e0069313",
+      "labels_sha256": "c1bf777bbf06eb604398a492e4472fa99519ea53b047e8eedeab19cd5df6b7ad",
+      "calibration_sha256": "60e42d4b2d5a7d2c0aaf8abe099e156588c72d89ed34c2349f12c33bd703399d",
+      "pool_sha256": "4e517117b559d0a7bce853c4958ccb207452cd2519d2648e472aecea5198b79d",
+      "query_sha256": "c94b97cd7ccd4a00c16ac848be125326fecb464b9574e8ba9b30b5025637fddc",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "65d32b36b35fa83d0cc0e6b4f19983fd44a3d1999dce0468ea44f0646f26da4d",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 306,
+            "1": 305,
+            "2": 307,
+            "3": 310,
+            "4": 308
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "aaa2cdf96c4f2c6b8e6e9f9e5956fb80170f677674da3f17a72cef2c7ae8862f",
+          "n_rows": 1536,
+          "class_counts": {
+            "5": 308,
+            "6": 308,
+            "7": 306,
+            "8": 306,
+            "9": 308
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 30,
+      "seed": 73000030,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "blobs",
+      "n_features_raw": 64,
+      "n_classes": 7,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        60,
+        34,
+        27,
+        32,
+        20,
+        43,
+        21,
+        51,
+        8,
+        6,
+        7,
+        45
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "54c1cf711f085b3b6cce843c4b4c43744e36666c995456281039131914340be0",
+      "labels_sha256": "7a4bab16e8c615d8f72560a2b4e22c64595700b2bf86b74043dd8db8ecb65ab4",
+      "calibration_sha256": "21daa9e9bdf1a6bbed9425a98e660180e105dfae56bd25ddad6b5e65912af11d",
+      "pool_sha256": "04ec540ab57914468a7ab04eab5a2df78da662eecabe1d1c4a9c319f270546d4",
+      "query_sha256": "90f0bd7a4134e062766dbc272aa13fcb23df12ea35e5dab3fe17d35b7861c205",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "86f4cd9c24d85f36b4f85a7af02eab6bface09a1022214f27178cb6ed22c3166",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 112,
+            "1": 99,
+            "2": 116,
+            "3": 121,
+            "4": 109,
+            "5": 111,
+            "6": 100
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "ce547053b04c128f9995a23ae19ddc88243bc202948c33a7232756fb9193a83f",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 121,
+            "1": 126,
+            "2": 85,
+            "3": 108,
+            "4": 104,
+            "5": 105,
+            "6": 119
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "3f30bd80b2023147f53cf251bb89b8aed3bfdccca9d7292ccf2eee5a6d811afd",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 100,
+            "1": 104,
+            "2": 124,
+            "3": 97,
+            "4": 125,
+            "5": 115,
+            "6": 103
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "9a80c885978f641787e12dc3fefea87646d90b9495a02f3a4ccfab08079984b2",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 106,
+            "1": 110,
+            "2": 114,
+            "3": 113,
+            "4": 101,
+            "5": 108,
+            "6": 116
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 31,
+      "seed": 73000031,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "blobs",
+      "n_features_raw": 16,
+      "n_classes": 7,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        15,
+        8,
+        4
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "c66e2a390241d79626c981ed6a28d799824cc4cf7885ae17af5d4c8ca7c89b9a",
+      "labels_sha256": "6186bb070a6bc58ebc359bdb9b653b73fe33c847bb06d4ed4fdde0b13fea341e",
+      "calibration_sha256": "11458f19e47dfed90e8d63703b20a7c59fa7c10de7c55432c9a8d34487ce0fcc",
+      "pool_sha256": "25c2893f0e77695f5cd268383d15c34a88eb5d9b9c00637546833d10670878a0",
+      "query_sha256": "906297cf87cf1ce890d02ed30a16db65ebbe2f3b527d53a6a27d3c69ca41a1c3",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "c105d822624a46a3ed7be33ed83e243a5d18ee1711b0807ec2c004af0271bfd8",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 439,
+            "1": 329
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "9ebb7cb2ef0010a34c541848ee1dcb12946bd94bf7ec1330c84ca8bccccad4ea",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 110,
+            "2": 439,
+            "3": 219
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "d8bd832d295458e0d3cce68dcacea7c9fc2ffa7cf180cf3d2e8181ed57807cbf",
+          "n_rows": 768,
+          "class_counts": {
+            "3": 220,
+            "4": 439,
+            "5": 109
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "da7dcc01d88a68219ccae5236c40d33a83bdc32909da99482b8ee1f56e795b4f",
+          "n_rows": 768,
+          "class_counts": {
+            "5": 329,
+            "6": 439
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 32,
+      "seed": 73000032,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        132,
+        152,
+        126,
+        35,
+        19,
+        122,
+        82,
+        106,
+        64,
+        103,
+        84,
+        54,
+        105,
+        46,
+        43,
+        98,
+        72,
+        104,
+        8,
+        29,
+        10,
+        41,
+        31,
+        119,
+        55,
+        14,
+        32,
+        37,
+        57,
+        75,
+        92,
+        83
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "29e5153ba62fd06063ed9bcfe9623c92b61b2bc19526f84c4b0b69c6433ce881",
+      "labels_sha256": "55861461fbaf4a6e925cb06e917c643a79fc3284c2bd22a79c74459fa7066cd9",
+      "calibration_sha256": "da5b58f3b719d5e982b80aabfc3ee83e14a6e3057926a5b82df806d424adee19",
+      "pool_sha256": "6e7ec8bd23da36d8701f0e8ca1afc5b1720e8f5f3a7d105bc003e2f4c9ef1976",
+      "query_sha256": "655c8e751cd4cf514797747ae004acf8bd9c12e021c1cdbd4e4e7cd1217dc697",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "d9412ae87e92fcf7709fcff1095a6be5ba9c77ca0609f31833ff94b5c4960322",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 775,
+            "1": 761
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "7240a3fcda1ee656e6f705b4f20b945c3ae55325fd8680f379ff43885c38005a",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 759,
+            "1": 777
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 33,
+      "seed": 73000033,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "blobs",
+      "n_features_raw": 8,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        3
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "280b368a8c4330f7e4408e98c8510579b04f61cb67c49382024d0cd14f025396",
+      "labels_sha256": "c5796b004b69e2fda3aaf3bd4437ff47e3849c9bb8a724a8db0477089bd3acd9",
+      "calibration_sha256": "0081ecffb7ba52c57b54b07eb5ac2c97c359c7058750cfc02724409ac1b304f8",
+      "pool_sha256": "a88649ec31bd297c6ed1a2950bed3d79222815761f67c7a41c5508fd477b2e9d",
+      "query_sha256": "91a51d971feac933688a828e328b307c86ab3f280048490bd5cccc647e322dc9",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "eae7057a7c6dceb14d4af5dbeeef605a3c6e2219e2cb47c38b792cc15f8b308b",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 307,
+            "1": 307,
+            "2": 307,
+            "3": 308,
+            "4": 307
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "6804bb06f79db679e70a2e6d6ba544ddd684ca681d6667471127605f8d28f950",
+          "n_rows": 1536,
+          "class_counts": {
+            "5": 307,
+            "6": 308,
+            "7": 307,
+            "8": 307,
+            "9": 307
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 34,
+      "seed": 73000034,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 16,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        2,
+        11,
+        1
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "b2f4f7d51b75493925c0644d0f4ba3b00dfb20658808b5a91eb43d30ffd3682b",
+      "labels_sha256": "39b59020db2fb2c1e06f8bf9b7a5eec98d13133434ad2c6c46c82bdc539744da",
+      "calibration_sha256": "414b592e17f74a65a96aba352b5d32cc2233b958412a2b5b43593a336ea2f8c9",
+      "pool_sha256": "1c8d09541ca33722e815f7523def7beea9980a09ff1d3abde4711a2d41bc654c",
+      "query_sha256": "291feda8a0c1edc4fbf7859d61425a0e14be7299c067b37cb6866502172237d6",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "94c4b9f1abc74be5f79a07f52283e4538a1492d031fa9f7bfe40d294299c8b50",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 369,
+            "1": 399
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "6b18661ccd01a49d0094e026680536679490dabcca97828e4c5447eacc02dd70",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 411,
+            "1": 357
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "1d34c2b79901cd9fec3d8f4a9d13294c0e02193a7ac99a5561bf7f99eefe2264",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 387,
+            "1": 381
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "16b5f4b148ba7f5abff097ea99b3a44213a21692b79376b51dd7fd6c3c6a75c7",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 387,
+            "1": 381
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 35,
+      "seed": 73000035,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 8,
+      "n_classes": 4,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        3
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "9e11680656f2f3a0a1066ff9dd548361cc8391cb3e055f8a22070941de38c0cd",
+      "labels_sha256": "86709254ccde3d6899e1229a4f5056f5b7087a60688c1e6849d2393befc52e0b",
+      "calibration_sha256": "9a0c146a4f22856a5c022aceea3f726064563b42ff2cbb41fc1c02b069238ba1",
+      "pool_sha256": "f258b7c28d9b04fb08fedad80fe3cc9d33007682019a052b4caa7e8321d8ce85",
+      "query_sha256": "3836d61a112b28ee6a486400f45813893b896c0a8798d675856977b63e65b945",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "2c3ff37da018b517d30ab412df4bf72cb43953302fa8a1e8911a5132806f898d",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 765,
+            "1": 3
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "d2540e2679baa9aa538d0b7060a2123cfe509f7fa4d9bc0b78b1edf3ea8b59d3",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "eaa1097d7a0c0ddba4cc16842885f82679e4207477a927155d65a00da19cc90a",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 2,
+            "2": 766
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "a66523f92f0325b317b02553185102634359982e255954ee1d50da47ff073896",
+          "n_rows": 768,
+          "class_counts": {
+            "3": 768
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 36,
+      "seed": 73000036,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "moons",
+      "n_features_raw": 16,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        13,
+        6,
+        0
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "8d4b400d05b6d164456e7be5e9dbad726c07f7216738b8c48ba07fab6fccbd0a",
+      "labels_sha256": "15bbf9e304de67834da1292226a2536816a7fe02697e7c06f69f0756e5153fad",
+      "calibration_sha256": "572bb09ec529e618fe0ddc395d377dd7887e84d744f1e2006ab9a0b761c31b51",
+      "pool_sha256": "47e3c273d52dd2be8e80fc6b4720473d4ba12106d1d8b1e9e9673bbb6ee0302e",
+      "query_sha256": "535cd936dc302a0db60aceba559b74359ee292b6cfddb7eee0aa029d8632ae7d",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "91611ebf9977fd3dbd630e7d99e07f6749c63189a52bd07f8677f91b923e8a9b",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 781,
+            "1": 755
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "c4da61b65d371f1814bfa4e7876e332ae28245cb3de354bff64b0b0778c4de4c",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 755,
+            "1": 781
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 37,
+      "seed": 73000037,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 7,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        101,
+        145,
+        111,
+        23,
+        105,
+        4,
+        15,
+        78,
+        72,
+        128,
+        103,
+        82,
+        16,
+        151,
+        39,
+        156,
+        9,
+        126,
+        90,
+        58,
+        89,
+        26,
+        124,
+        60,
+        95,
+        110,
+        2,
+        133,
+        152,
+        129,
+        109,
+        73
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "7accc05a3dfab47a72573df2118863e874575685b2454a4bfe562def3dd59283",
+      "labels_sha256": "642d7522601715a7854d1a0c70303d93b20b2814600e001002b1526b41d75715",
+      "calibration_sha256": "abfea393f6de49c18d365310389be847f1209bfa456f42053d00cc011eff2359",
+      "pool_sha256": "41482777c074449bf2c29aa5b40906d8916dd0a160eae63026d73c904996250a",
+      "query_sha256": "e349295bee6cfebb7e2d3ee659c5455af835e0cb43cbb876e41326ae04d8a66d",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "5b03414483b5c6397dde51a69b5827ad96900c885e158479caf9f620a42bbbf7",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 437,
+            "1": 444,
+            "2": 439,
+            "3": 216
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "8becabbf5d90cba6c688d18cb781133cc0fc14077987325998038854aefec4eb",
+          "n_rows": 1536,
+          "class_counts": {
+            "3": 217,
+            "4": 439,
+            "5": 440,
+            "6": 440
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 38,
+      "seed": 73000038,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 3,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        1,
+        77,
+        61,
+        149,
+        95,
+        130,
+        116,
+        105,
+        98,
+        103,
+        69,
+        133,
+        122,
+        67,
+        71,
+        24,
+        49,
+        27,
+        120,
+        134,
+        17,
+        44,
+        36,
+        51,
+        9,
+        8,
+        139,
+        63,
+        113,
+        25,
+        97,
+        118
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "77afc39048a948ace2ff4eee049bfac797a3c9c8f639183002fe93d56bff5f3a",
+      "labels_sha256": "56cab0fbd67686ce514a3a0b8e2cb6a5d50987f606f028f2323c81204aa1e28e",
+      "calibration_sha256": "58fcfb9875dde924b92fe597d0703fc3fd39b54f9e821b1181fc750e3ef32fe8",
+      "pool_sha256": "4e119bd283a1f513fc844a6db683b986da530c6f715d9b82bef160bd7e9b1238",
+      "query_sha256": "4864b8b096118fffaa7d3c9c32909a8da318f7382b1fd9401edf5390727bcec5",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "867cc4cae2285a12b9ac45f8b7e53d0cd23265d4a37497bc1aa528f6bce99936",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 232,
+            "1": 258,
+            "2": 278
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "5dcaed43f8a75ffe4c40585ad4d3a758827c0a6c6e1bf09607ad34d3516a0888",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 256,
+            "1": 268,
+            "2": 244
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "869fe532e79c15ada503fa5bfd363595a950c79cb7c86a29f68e8efd31e72115",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 278,
+            "1": 240,
+            "2": 250
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "d35d063076977cd836b28c660714027bc8c2c9ea0062dc8678cccedb6e4df543",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 251,
+            "1": 256,
+            "2": 261
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 39,
+      "seed": 73000039,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 128,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        1,
+        51,
+        25,
+        121,
+        40,
+        23,
+        13,
+        114,
+        119,
+        35,
+        72,
+        32,
+        117,
+        124,
+        53,
+        73,
+        17,
+        20,
+        64,
+        109,
+        5,
+        38,
+        106,
+        94,
+        99
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "d701a204e7174447957bbf5e48e15fc76d19d7db24653a29c051d4b632d8090b",
+      "labels_sha256": "674f2c404cf955b54bc4c6c42d871836150337b55f4f6f28dddc1457faffe140",
+      "calibration_sha256": "8a7001eed710e65fcb8015fa0ca89ee75ba147d18bb9d0ad288a67a84b7e74ce",
+      "pool_sha256": "b0c9c5562f65e43bd5845cb3e3725a51c4fd760d5affcd066cb4a89343291af9",
+      "query_sha256": "fe452bb93841dad0ce6978689dde3d2710018764f61b40e773f516aa38ce6d25",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "27c12cd6d3c8cf49b217a4d516c35452bbbbf59c215e70fc7a9ac71e82240d6f",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "f6733443d609c700a2deb09beb9642d5de1fd34072348fdce1777e345e81ea0b",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "78dab224d13f42000ae40b4f22f989a9c9a356e1559c92447acb5477f3f3726c",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 6,
+            "1": 762
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "9642adfc96537933f1e0058aacc0332750d806a842f2c22ae7b2487dfa468a51",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 40,
+      "seed": 73000040,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 9,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        144,
+        82,
+        128,
+        126,
+        28,
+        90,
+        42,
+        94,
+        33,
+        43,
+        4,
+        5,
+        70,
+        156,
+        151,
+        19,
+        106,
+        103,
+        152,
+        92,
+        17,
+        20,
+        93,
+        30,
+        157,
+        56,
+        60,
+        98,
+        112,
+        53,
+        83,
+        3
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "976d3ecb333adf43cc5dc7f909d48b1c8e394ca98b3feddf4064ffc72ceebdc3",
+      "labels_sha256": "c8305dd71b04c08e97edd044351717a7e5b6c542a79a6763d1aa589e92861f0d",
+      "calibration_sha256": "2b5be720a7bbe185f4a714d9f423f356670508c5dff4de9cb6d918732771a90f",
+      "pool_sha256": "25d12bb972c43417b834beb0748ada94228a498dd11f33f2ff077b651e0999c1",
+      "query_sha256": "f714f6aecd3806d4c76360a285bd48a98d7db35869cede59e384b7cd42024104",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "7bf94f97bea23bcddf92da8fef4e4ecbdd60243bd1cad5765f3db4351c2567db",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 179,
+            "1": 157,
+            "2": 156,
+            "3": 173,
+            "4": 177,
+            "5": 183,
+            "6": 169,
+            "7": 177,
+            "8": 165
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "bee548fede5ef00a8c47f704b0a4758c03b9ba79f7193e51f660fcec65d6cf5c",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 157,
+            "1": 180,
+            "2": 185,
+            "3": 170,
+            "4": 167,
+            "5": 161,
+            "6": 171,
+            "7": 168,
+            "8": 177
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 41,
+      "seed": 73000041,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 16,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        8,
+        1,
+        9
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "343bdcfe77394262adb040e0b491f6e9653bf032083f7046accb7cc7189ab54f",
+      "labels_sha256": "712bc225e34f6bf8cee3d58528dfea7762045cbef765f40d65611715fffd56fd",
+      "calibration_sha256": "218bcd094a9a8da93f6787cc7829002b46fb5e50fc4373e7a9538b3556f66ff9",
+      "pool_sha256": "cc6119f8ffd987d82091e885dfee988faeefaa57127c4bc7f51235325bd4b94f",
+      "query_sha256": "62164f80ff274ed4d63744def4799d17ff9fce7574cc236c88e5de7f9984283a",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "6e0ec566805568fcd2e39adfa1619a0e2dc1ed84222b823630713da9a54ebdf4",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 383,
+            "1": 384,
+            "2": 393,
+            "3": 376
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "8b1878f7f58eb0f36d8bf1d481e44a70f21ac125943fb2db25a86fb4054b9111",
+          "n_rows": 1536,
+          "class_counts": {
+            "3": 12,
+            "4": 387,
+            "5": 381,
+            "6": 387,
+            "7": 369
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 42,
+      "seed": 73000042,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 128,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        90,
+        72,
+        60,
+        27,
+        92,
+        83,
+        41,
+        82,
+        100,
+        118,
+        57,
+        35,
+        121,
+        31,
+        28,
+        13,
+        120,
+        45,
+        116,
+        81,
+        19,
+        66,
+        44,
+        39,
+        77
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "5c9d993f8f6450909dd7628f6057a6c5878fe8ab6c179e0cdca67d208d51175f",
+      "labels_sha256": "6c1f579353b84d13984ff2b99f458c154f776a6289849c1ac31199db6756e9a5",
+      "calibration_sha256": "203f1b5766eb994029e69052c07808d144380e36ae83be2917ce55fbb22db333",
+      "pool_sha256": "103c45a2ca50a29e82ea41779b5ca49e08238a22aeff082297cf7f6ca985a674",
+      "query_sha256": "72260c9e54e4756bfdcc00d69c4983dfcc2fe2e8c1c249e863354d000a0575fb",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "c08662cc533ffeeb343eb38a8f7326e3d7c110a51f54f40d4374d503cc994a79",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 66,
+            "1": 82,
+            "2": 78,
+            "3": 74,
+            "4": 74,
+            "5": 89,
+            "6": 76,
+            "7": 76,
+            "8": 73,
+            "9": 80
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "0cba2b8cd14136eae4a7f08ea5aa86917c65fc5239dc11df7b39ac961e02b944",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 83,
+            "1": 73,
+            "2": 78,
+            "3": 92,
+            "4": 61,
+            "5": 83,
+            "6": 74,
+            "7": 91,
+            "8": 59,
+            "9": 74
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "361101b352573f718396704e366f8abcde5c4d101040df1dfd98314f34b55721",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 71,
+            "1": 58,
+            "2": 80,
+            "3": 70,
+            "4": 78,
+            "5": 74,
+            "6": 96,
+            "7": 75,
+            "8": 87,
+            "9": 79
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "79f99c3c922458542da3c67b24c8160cf893847b863ea39c0161e81dfb50eed3",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 82,
+            "1": 91,
+            "2": 65,
+            "3": 78,
+            "4": 85,
+            "5": 63,
+            "6": 65,
+            "7": 68,
+            "8": 86,
+            "9": 85
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 43,
+      "seed": 73000043,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 8,
+      "n_classes": 3,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        2
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "f0cdaf75d082ccc881d49c88875d04d613ffd25bb5064a413a60c1ad4785af12",
+      "labels_sha256": "f25b124b0aad2f572f949c4375dc63d05c71e51d06a866c2bba1bbe121f6191c",
+      "calibration_sha256": "5a23d75af5456bc6119069c61a726a84756c32fdfe4d53117915c1ecafdcd33f",
+      "pool_sha256": "f8b021897de66c1caf0ef5e4ca46dfd68c79d053cc08ee0595d3c4e6aea21f06",
+      "query_sha256": "8ecbb202161a7f0cb340ef5418208b1a9673603018e25994fe67a418621fad4c",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "7dfc85d7c1f052d5ece421e884984a2f378bf5e5163355531b74ca65c12cc0de",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "26ce9779fa4278759f8ad53eb0995284792dae48d3e249d60398373fa89afc72",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 254,
+            "1": 514
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "3eedb060e175690769dee63cf1306e528da0082cd3298069778e2b54576c6a6b",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 502,
+            "2": 266
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "38222cfa405e1f7fdc1303d40fa39067b4a02e6b2520254027334048e4ea83b8",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 768
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 44,
+      "seed": 73000044,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        18,
+        28,
+        36,
+        80,
+        6,
+        52,
+        109,
+        35,
+        68,
+        133,
+        7,
+        39,
+        22,
+        108,
+        137,
+        93,
+        71,
+        21,
+        101,
+        141,
+        40,
+        84,
+        111,
+        90,
+        15,
+        92,
+        121,
+        5,
+        44,
+        87,
+        64,
+        16
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "c1809c3a74f727faa57f4ecf5d3dfdb7660049b1978a1a2c3bc44836b3cd510a",
+      "labels_sha256": "22b59bf215abf3ae98433ef47b85b73c1f3ba55d742b28e54ffe9207b29b78b9",
+      "calibration_sha256": "923a687bcee53be39e053d3f218c0e61263cbe439c0dd00e4fec0db47bbad373",
+      "pool_sha256": "99f8d368ea2684b0b12461fa5746ea3304f8c2209250fc37c5f7e7c21732311b",
+      "query_sha256": "d711ca5c1606e721b82bf13a12594edf9b495884aa8ae1c302a7fdb9e895c2c4",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "6dd81f003a10ada55900a3dafe5e5b3017f97fcfee705f651f1aca45281b092e",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 191,
+            "1": 182,
+            "2": 197,
+            "3": 205,
+            "4": 187,
+            "5": 206,
+            "6": 176,
+            "7": 192
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "1304778047cbea6cd00ac4b1fb1301224d1f2def717983669415cf44b5bb2b83",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 191,
+            "1": 206,
+            "2": 184,
+            "3": 177,
+            "4": 195,
+            "5": 183,
+            "6": 205,
+            "7": 195
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 45,
+      "seed": 73000045,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 16,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        9,
+        11,
+        14
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "5dc0051e80e36043301ced41a35d08564b46ccb42a84cac4589b2319f748d7cc",
+      "labels_sha256": "def4a1370fbee1b1fc4c97f9b9d1cff52a83aeb3adfc3c062742d6c4b9681c5d",
+      "calibration_sha256": "42d4249d96f907bd20a22fba2e2b5ffb16b7e2c85c28c0d27474eee6c71a6840",
+      "pool_sha256": "d4a96f3239671d194ae88e71f0c13ed11d6653e16ebbb26a459e95be894b6a3c",
+      "query_sha256": "364d7e59be1f0b8d588f56bf7d9aff32fd1145c42dbc40e35f55a2d9158260e3",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "8cd1b1250251e68d16844047caa92b890200f345a104e58a96711db99958adb1",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 1532,
+            "1": 4
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "81b53da4519191bcb7cd09604efb2c0fffa1274ace79452aec4b762cde3b27fc",
+          "n_rows": 1536,
+          "class_counts": {
+            "1": 1536
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 46,
+      "seed": 73000046,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 8,
+      "n_classes": 6,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        3
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "df5efdfdf33971e40c3f4539ca2cb6356e6be74cb836977bfddffed5d023361c",
+      "labels_sha256": "b2e3f516b58b98bf0db3a7f7230017c6c5242b6aa29654a9f0ed4f23d3c25d47",
+      "calibration_sha256": "5e52ad62a1219b97ad586ff56da6aad4d3ba85899cb3332a8d9579e82559e136",
+      "pool_sha256": "3228778ef55c73cba2f2c3118ec3adadccea255086953e54441d74a0cb488841",
+      "query_sha256": "b2439684713e6c360ca49085d4c116736ed4aa4609e6c8e94610145e655dd1e7",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "c050e881cfe175156c884dc98772c5f7138773c74c762ac3b5cc48c098148166",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 136,
+            "1": 120,
+            "2": 128,
+            "3": 116,
+            "4": 137,
+            "5": 131
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "d5976ad588a7910dc06824910807ed5289bb8c4fb8e5165f4839883d1a25a7cc",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 113,
+            "1": 126,
+            "2": 150,
+            "3": 128,
+            "4": 120,
+            "5": 131
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "a30cc1117c6ff5a161616dbd4917305e9c51b8d1fbfea626ba8dc01c2db10ca6",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 146,
+            "1": 131,
+            "2": 110,
+            "3": 132,
+            "4": 126,
+            "5": 123
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "0448371e59cf77b688e8f232be8006c3f84c9c9b506d1203ab08ad6a300f9c6c",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 122,
+            "1": 139,
+            "2": 132,
+            "3": 138,
+            "4": 114,
+            "5": 123
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 47,
+      "seed": 73000047,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 5,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        31,
+        129,
+        47,
+        112,
+        144,
+        63,
+        87,
+        57,
+        59,
+        29,
+        66,
+        21,
+        124,
+        52,
+        36,
+        18,
+        58,
+        84,
+        33,
+        40,
+        105,
+        24,
+        70,
+        23,
+        80,
+        71,
+        26,
+        9,
+        17,
+        12,
+        44,
+        55
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "90aa1d78cca833cbcb7147510b3736af5e13cc518a4766029b5f7a1ec7d43826",
+      "labels_sha256": "d224443cd5d5f1758515fefbee3b523b29bbd96bcc8eae5cbb5b908de646aa75",
+      "calibration_sha256": "ef87b432d1f18fccb97fee93372d459a87000dd969d96795a00775848402ed80",
+      "pool_sha256": "fcc5dac3a1c34433e44c95fc8aece70bbe946c7017cef05182e40a05b7901962",
+      "query_sha256": "952ae1c5f769b435f4eb1355899b1aaa8398415bbb3e8f80e076dbb2627f8da4",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "fc18b7eda9d8cc9ce75208c913b6606e8d02f22a0a87cfd1187040b14338bdf4",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 607,
+            "1": 161
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "bc396dabe3339a0867d360d8f3a6362496083c79cc838a2e3231f7e9aa98986b",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 457,
+            "2": 311
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "80d297f9bce55c028072a8bfa9ac863d2174b8be57307de9f3f2dffe8172b807",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 300,
+            "3": 468
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "3a9337fa5686f1f2ef74bedd8690595f59473fab1784cf3d07dc2c8a2b0af985",
+          "n_rows": 768,
+          "class_counts": {
+            "3": 150,
+            "4": 618
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 48,
+      "seed": 73000048,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "moons",
+      "n_features_raw": 128,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        0,
+        80,
+        83,
+        67,
+        78,
+        68,
+        57,
+        102,
+        11,
+        44,
+        101,
+        56,
+        75,
+        121,
+        112,
+        113,
+        85,
+        8,
+        106,
+        73,
+        20,
+        118,
+        65,
+        21,
+        60
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "3fd4b6f0f573a8bbe11d24288742a62293f5cceb14a23d64f317352863a3ea93",
+      "labels_sha256": "920f48415542f110b194e98e13362218d47121cf222dc797b01bf48adbaa5fa0",
+      "calibration_sha256": "e1332d3215af2670fc5ef7e4f047c88631d132e138f5a107ca80324aad9d943d",
+      "pool_sha256": "1f1dac693af94c86a4a506a355138b159951792fcf58f2b9e5732332ed35a5e3",
+      "query_sha256": "db6e2f74a38f4244991363fd1385d3ac7842ab4614e73c877c2d65ea182eb0ae",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "922790fac39a367f0ccee076c3bb5b24a8bbe4ca89e46b112006e3b1dd0e9f36",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 764,
+            "1": 772
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "8ec49acf00d4848222c6b09d1243f165fc84704fa1d3e11181102fe12538a426",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 772,
+            "1": 764
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 49,
+      "seed": 73000049,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "moons",
+      "n_features_raw": 16,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        0,
+        11,
+        4
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "223bda126626298929dd102ea6228d2406070d49cc9fc1384e84b375ec540adc",
+      "labels_sha256": "39eca4eef1b7501573dab4c393fd557df2f782a3089df27afac5c854206e3668",
+      "calibration_sha256": "c759ff91de83e377f6c5e77f03229ddd0db01e186a7021fd41ac30a5124397b9",
+      "pool_sha256": "727f56611e5c054a8b8e1e661c3a579bf3fa732c91c395733a0cd5a8541895d7",
+      "query_sha256": "c187528bb56d680556ca655dfa4800a82ee33fd50379f98c458dd5847ac65178",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "ffba6cdfcaeaf497519bee4a5e5f589704de3bed85ecaa2c2df9e97b7fdd13f9",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 1536
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "a7229ef46b9622051c347f9f3a0592a4b2206819d8443e9318dfa88d6a23c01a",
+          "n_rows": 1536,
+          "class_counts": {
+            "1": 1536
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 50,
+      "seed": 73000050,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 32,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        11,
+        13,
+        8,
+        0,
+        29,
+        27
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "8cf9abda44e65e87d480961f30e4e6db1312392156ef5b06f0654c40725ad6b4",
+      "labels_sha256": "229fbeaeb925b1dd10c961a89486e3d96e5ea26bd9cee9302b51f540ea350bff",
+      "calibration_sha256": "63cba2ded7d023ac50da4b87f108c317717bc857f64bf8efa4a2bb80f511a447",
+      "pool_sha256": "8ab6ec0e8fc5e0bc78fd6445fd1be5a8e395bcec269662e384438b6ea428f59d",
+      "query_sha256": "2c0e70d94460ac0173b48bc5cd0a00a61c2dec175441b363dd9ceb4437221543",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "36f1f16670cb4e6816e0a52aceb94dddbdf3964f0cf0b3cdc2fdd099e7e28ae8",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 99,
+            "1": 107,
+            "2": 99,
+            "3": 87,
+            "4": 97,
+            "5": 89,
+            "6": 98,
+            "7": 92
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "5f0d88dbef25d75b45fc7c6e0b8d4b3fb5505f3e7d0cd7293ffc005ef839fd07",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 99,
+            "1": 96,
+            "2": 83,
+            "3": 97,
+            "4": 95,
+            "5": 109,
+            "6": 94,
+            "7": 95
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "5b6add394557671e4224b453aa739f9508e3768aae06df45d9b69058264ebb58",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 106,
+            "1": 85,
+            "2": 92,
+            "3": 96,
+            "4": 104,
+            "5": 95,
+            "6": 97,
+            "7": 93
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "56705b935f63d19b6980105a1605100c1073e76d7200579885b7499283f94a9b",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 84,
+            "1": 96,
+            "2": 113,
+            "3": 97,
+            "4": 91,
+            "5": 100,
+            "6": 92,
+            "7": 95
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 51,
+      "seed": 73000051,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "blobs",
+      "n_features_raw": 128,
+      "n_classes": 6,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        5,
+        37,
+        32,
+        53,
+        59,
+        105,
+        22,
+        109,
+        82,
+        87,
+        117,
+        30,
+        31,
+        12,
+        84,
+        51,
+        125,
+        106,
+        20,
+        121,
+        111,
+        71,
+        91,
+        108,
+        90
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "59505596f0211e37b715d31c9141b441ff2822a3d20e65b2f6439ed8340daf25",
+      "labels_sha256": "ddec0a712008111ef80bdbd1bebf6bb62ad0c6086384cb66f395982040053220",
+      "calibration_sha256": "80fc147b54f6d35b30b49032211f8091cec598f00ff22e10979ff966b9c5ff58",
+      "pool_sha256": "946d3efec7debe9b6954771602772034b49f88a4bea5a341a8c39bbf56d0e0d4",
+      "query_sha256": "2e3434b1cae505aaef146a813881972895088bfe8f1ae65cad7d61d26d590c9b",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "38a5d92c6383b3297ffc79bd8839a2756615809c8b94149f539f6252692ebe2b",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 512,
+            "1": 256
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "0801ffc06f96b8c07e904d9105fe62d2a7e2a450d1e7298f4e21ad749453f903",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 256,
+            "2": 512
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "c5a1278edc2c64052f581b7cbaa4fb2ae484cf543e9942322a0cb233349c3463",
+          "n_rows": 768,
+          "class_counts": {
+            "3": 512,
+            "4": 256
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "b84cb137e2153164bd0f0e0b7d0ae46e52eb7a55d8cd4262bddfe1ca3af7b689",
+          "n_rows": 768,
+          "class_counts": {
+            "4": 256,
+            "5": 512
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 52,
+      "seed": 73000052,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "moons",
+      "n_features_raw": 128,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        13,
+        85,
+        121,
+        70,
+        28,
+        31,
+        4,
+        22,
+        113,
+        64,
+        37,
+        120,
+        99,
+        76,
+        81,
+        108,
+        47,
+        7,
+        93,
+        110,
+        104,
+        67,
+        9,
+        34,
+        1
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "f883c6347d49d71f01b007cbf5441b145a0a094879a724942ef940bd05f98a4f",
+      "labels_sha256": "e0b95cc68f0905d34c1483dd39bb31021c4ffc5adb8e510442945169d3cb8f5a",
+      "calibration_sha256": "5a669e6806e394c39b36af77a9bce626e1b7b6dc70b229b92005f0c960ff5c1c",
+      "pool_sha256": "4a0c384e2f1db52a68e6ba7e464617306ac8372d96e6be5f6f0722472f3afab7",
+      "query_sha256": "52d418ec02d953373870960a3e8fc62d74772ece23b84d15e1b10bf2fb09c8b0",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "09797b57b1e6901cc7c956d1e694c1ce96ee4627fc93878875e31416841a01e1",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 750,
+            "1": 786
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "07ceadc70e62d649994dfae3ad9652656d7e3b8a23dc3c6b995910e16e94cb35",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 786,
+            "1": 750
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 53,
+      "seed": 73000053,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 64,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        34,
+        62,
+        36,
+        20,
+        32,
+        27,
+        59,
+        54,
+        39,
+        53,
+        17,
+        31
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "4021cddbd03751fdf025deeec180ba3fb66dcd0584588c66d4898a86d4aa1c3b",
+      "labels_sha256": "6f2a650a3d9d04c2d5b52efbf758802bcf5190d7c411f33ec2f5120a230757f8",
+      "calibration_sha256": "c39a25fb3559f994a17dd816d5afa28485efa28be7299458b682b46a626818d1",
+      "pool_sha256": "8d3471482a650b5d3ce23e2e6865eb21c9ba1b759dff7d09ef56a5484a046b71",
+      "query_sha256": "850c39162c2bfab27f7cc1c824b6ca743fd55bbeee664eba7e477b1fd0c2e8e7",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "5041350e555b4d254a527c48f44c2a63f097e725e61fc39de94d415ef6fa089a",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 387,
+            "1": 384,
+            "2": 379,
+            "3": 386
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "51958e6810b0e9f42c3cde54cfa180ee2d154850da6d3613ed3d47e4d6042b13",
+          "n_rows": 1536,
+          "class_counts": {
+            "3": 1,
+            "4": 380,
+            "5": 387,
+            "6": 384,
+            "7": 384
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 54,
+      "seed": 73000054,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 32,
+      "n_classes": 6,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        10,
+        3,
+        12,
+        23,
+        16,
+        17
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "a3954f77e69cf029a9de05efa3915ee8ae77dd196b08499d74641039713f065b",
+      "labels_sha256": "88c853d16550a035e48f8351fe2d96dfc6304eee6dff08a7691dc97e7954e79b",
+      "calibration_sha256": "cd16fff4d796ac63487ba6d2fbc366e39af30784e6f94f8713af99ebf65f158d",
+      "pool_sha256": "e5d624b7deb2129e27d4fde89d2e7c938973fd7a89d214d0497492438008a5e6",
+      "query_sha256": "5b62d1c3dc5a6a797c12329c40a405c12dfec1590b4c204ba3b56b7e3dc7f6e1",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "eb13ac1aa3dc1cb4f9fe9c6f25ed0c8bfe61c3b7c3423770ebc10401e90bf0d2",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 119,
+            "1": 133,
+            "2": 120,
+            "3": 128,
+            "4": 140,
+            "5": 128
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "5494875ad581b93e32b1fcd098781bd2504cfa0cb820befac9a7d97a9d863294",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 122,
+            "1": 120,
+            "2": 144,
+            "3": 130,
+            "4": 128,
+            "5": 124
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "54ab031a5c16c81830959d765ebba15c5ab09067988ff695e7e43a15928c4fe5",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 142,
+            "1": 128,
+            "2": 116,
+            "3": 136,
+            "4": 130,
+            "5": 116
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "5a0f15d0ed04c7e5d7d6424a7ec10ffedc4bfdb0140b26d4399ddc086d284065",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 136,
+            "1": 127,
+            "2": 130,
+            "3": 116,
+            "4": 118,
+            "5": 141
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 55,
+      "seed": 73000055,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 16,
+      "n_classes": 5,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        6,
+        10,
+        0
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "9529b968d2e77b3d98aa05c782111efa1913034bd2325603d952b1b33073a518",
+      "labels_sha256": "334ac97364a8952a1c991488e4352c0a7625ff987d27bb59851075ada337ecab",
+      "calibration_sha256": "f83ce09becc5dc29158dc2ef09bc88fbfa67360ecb160db4fe015d2ce6d94093",
+      "pool_sha256": "cf2838d46cf903ba10cafb2ec1347e7617a01acb70541c7129af05913f1f4f51",
+      "query_sha256": "728db7e170e3b220c7d28864a4c536b757570228f68261faed6c8c9947460ef9",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "41e1958bcd18956f126be9169dd90126f8cdf388c89a9865f7d49997fc63c9a5",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 615,
+            "1": 153
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "655806d70b2e5852c293a9bad41dc1f8415bd5e0552e2018f101c08de54257ef",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 463,
+            "2": 305
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "7b7418391550c59a789a53602451c2775344e50fb935d54e4b223ac2f5ad9f0a",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 306,
+            "3": 462
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "fa0b067f1d35bde8577204ff5f4a2e5b356b2b47d893dddaaa5cfc0a19ddadfb",
+          "n_rows": 768,
+          "class_counts": {
+            "3": 153,
+            "4": 615
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 56,
+      "seed": 73000056,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "blobs",
+      "n_features_raw": 128,
+      "n_classes": 4,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        50,
+        31,
+        99,
+        33,
+        42,
+        115,
+        27,
+        39,
+        47,
+        81,
+        29,
+        8,
+        90,
+        57,
+        51,
+        68,
+        86,
+        52,
+        4,
+        85,
+        78,
+        49,
+        55,
+        38,
+        20
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "f17a9066ea0d6c4143c5e7bd7a93104fbeac53e939bfa4e0b7211737cf7bacb7",
+      "labels_sha256": "c9feaeb55005534ef4e0f8823de57c4ee23008a4693a6a5005caa8515b48fc09",
+      "calibration_sha256": "31a969eb675219f3e0a08ceae107f0906aad307add733c5d417bbe8aa9b7eb53",
+      "pool_sha256": "b29c3372de6fab0b75cb6cd2c357a29c2ee07246548613cc3d827117f9b5fc10",
+      "query_sha256": "b64ef53329ef2a4617b756a7884a0127ad1f3474a47224e3c34da4afb6f9ed3d",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "10b523abe6ad26066ba1fcc573e88fc590ba620f59e1caba79323212527a6560",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 386,
+            "1": 389,
+            "2": 380,
+            "3": 381
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "1bf6f7a408b646c26c600462b203ade0f9bd496f132da10e85b97e4a00baca00",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 382,
+            "1": 379,
+            "2": 388,
+            "3": 387
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 57,
+      "seed": 73000057,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "blobs",
+      "n_features_raw": 160,
+      "n_classes": 5,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        106,
+        84,
+        40,
+        42,
+        129,
+        153,
+        159,
+        2,
+        94,
+        44,
+        103,
+        95,
+        39,
+        121,
+        25,
+        143,
+        48,
+        52,
+        105,
+        156,
+        60,
+        14,
+        135,
+        150,
+        1,
+        110,
+        8,
+        10,
+        112,
+        104,
+        55,
+        85
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "11223d7303856004696d52b00b984a97cba81e103917d03f352a7c1b0fd65997",
+      "labels_sha256": "ca6a8831679075c60a00356545183a24e0a385fa0849574d30ae426ab96f6782",
+      "calibration_sha256": "85b84b797dc06b363a10f88519c193e14bdf76b0af325e43691c6a519433818c",
+      "pool_sha256": "e7674fde27d985014c5b573a1e116778427ef6c997f46b0136a1fdc7a1942b22",
+      "query_sha256": "a5652e64c5c2d980db22b43817ee45618f35f59f2cfbe5ecadf0d91bbcce286e",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "23af7973a48011f544ab58747223d0bcb5ea48b8a8f27a58227169d311491d0b",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 615,
+            "1": 615,
+            "2": 306
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "b649879d17904a2086225fc732fb63615a7eb24dd7c5ac6a13122e28933ca874",
+          "n_rows": 1536,
+          "class_counts": {
+            "2": 308,
+            "3": 614,
+            "4": 614
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 58,
+      "seed": 73000058,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "blobs",
+      "n_features_raw": 64,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        37,
+        0,
+        54,
+        43,
+        22,
+        12,
+        53,
+        35,
+        58,
+        13,
+        62,
+        36
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "a1c61575ffb2927120b325612d67d07b0e15b5f57e771bf7eac548a5023ac40a",
+      "labels_sha256": "9d6eac220806b00fb45926198f8c8563a9a2d3604ce5adcb791ed238c3f72b46",
+      "calibration_sha256": "302b8a1638a5d150d132cbdc086606bb94ecac550c9462888cf4e6441e7a737e",
+      "pool_sha256": "f21838387b874a421e29fcc763f7980416184695ed30b906ddc8e38c5274f096",
+      "query_sha256": "68de963ffe5b36ce0bfcf9b1d10bbdc8a9dfc2a350e7e60675be0e69bb9b94d8",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "e2082c2ff58ca442023d75ad2be1006677660f5d27799c0fe88d72ea620c83a1",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 103,
+            "1": 85,
+            "2": 97,
+            "3": 91,
+            "4": 99,
+            "5": 100,
+            "6": 97,
+            "7": 96
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "caa0d271928a2654fbc413c055cb68fd5b1c833a51ad3c0c8384a73e323293ab",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 107,
+            "1": 93,
+            "2": 93,
+            "3": 100,
+            "4": 94,
+            "5": 99,
+            "6": 96,
+            "7": 86
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "9c60247fa57f732dc6c302cf4db093220121a47e186bf73d2cc45594788e6c45",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 91,
+            "1": 100,
+            "2": 107,
+            "3": 102,
+            "4": 89,
+            "5": 82,
+            "6": 109,
+            "7": 88
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "1d2a68eaf3534a785f2e9866225dc5d249e72df9ecb296526bdf92c72bf3ad3a",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 83,
+            "1": 106,
+            "2": 87,
+            "3": 91,
+            "4": 102,
+            "5": 103,
+            "6": 82,
+            "7": 114
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 59,
+      "seed": 73000059,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "blobs",
+      "n_features_raw": 8,
+      "n_classes": 5,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        6
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "3b18e7636ce7be45d00bec53717d3cdaf2757a6c37ca89b70f2e2447a0957afa",
+      "labels_sha256": "e003bf6494fff0a57606744068bd51d538801638f5d716fb483411dd197fe24b",
+      "calibration_sha256": "78d6053693bffe368a1c6628fef3df7f3f96903d344e3eaa89ec83b65b9888eb",
+      "pool_sha256": "b4905033dc2c57f618ccb568dd067836bfc1537fc3616d7b1700fcdee5fdad22",
+      "query_sha256": "3018c395c1702a74ab8bbe3f65034b822c5ba814c40fa10c1986cdb2ca5b84c4",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "b28c28e9e3c667345ea46148538fd26e4bf9fe4a50036dc4658ca66b61b078cb",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 614,
+            "1": 154
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "db348159ead851d7830e143aa8581e45de9bc787d299af4fa123b09a3ad5abe1",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 461,
+            "2": 307
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "0be6c324472e4ea35a22da9482a6907f6cbc4b0b6a206d6ac8f258dacfee0ba2",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 307,
+            "3": 461
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "9805545d6223de0c26c908b87b32a50d457e58f8c9ee81f5aa009d64b793f7ee",
+          "n_rows": 768,
+          "class_counts": {
+            "3": 154,
+            "4": 614
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 60,
+      "seed": 73000060,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 32,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        10,
+        14,
+        1,
+        26,
+        5,
+        18
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "d6c018003574800732e52295a98f6c6194f2d44a17d7c2a5687dacff6648aef7",
+      "labels_sha256": "d10b800d47ff79195c835a3bb833a90999b49ddf7dff72d55c405de1b90dd065",
+      "calibration_sha256": "02fefd93d38cfd101c979ae702b1c22de2510e11984f910023306a31c93cc1d0",
+      "pool_sha256": "69ff2b4d6efffa2f2fd50c50968e4164a9348eef6b726ff95508cb2240485856",
+      "query_sha256": "94de87202ad62c28fe2d31dce06795a9824756eb7b608773a838e344796be1c6",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "2fac2b160e0217d08ff4aa2a0a3bce39b2fbfe07d29a40c786fa4a05a195a79b",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 749,
+            "1": 787
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "8e7fa13a604d353b1d527c5199cf86041550ac7bfa2186428e9890a5446eaeee",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 790,
+            "1": 746
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 61,
+      "seed": 73000061,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 128,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        126,
+        112,
+        6,
+        70,
+        22,
+        115,
+        125,
+        104,
+        119,
+        21,
+        94,
+        84,
+        98,
+        95,
+        82,
+        74,
+        8,
+        72,
+        5,
+        4,
+        52,
+        118,
+        83,
+        12,
+        120
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "97ce64bef5b12ba7d94af0057845502ed66d3cf49206e4021e976232c8cb0551",
+      "labels_sha256": "f337c08d2192e32590a37eb084a617f15c6c3550770000cee7e0640f566cb3b8",
+      "calibration_sha256": "14b7ae26a7189eebceb1b754fbdcec5fb3dbd723f13d6595258c9af7c901e359",
+      "pool_sha256": "35a157f016c8f6cdf6d586d844020fd4eadb695435ba8b3f443241cffac11a38",
+      "query_sha256": "1d7be5c61d0b0005f3d61f9cb04cb64c6ee1b77dd1a793c7db8a90c588c039cf",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "bd55742de0631c558d91fb4bcb71f46e1677d2597e418b064e6f3f28d5316d5a",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 389,
+            "1": 385,
+            "2": 379,
+            "3": 380,
+            "4": 3
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "49f33b3559447912e716d8f23afd68a4d54c32717cb84945b8e0b61a0cc51333",
+          "n_rows": 1536,
+          "class_counts": {
+            "4": 381,
+            "5": 375,
+            "6": 394,
+            "7": 386
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 62,
+      "seed": 73000062,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 64,
+      "n_classes": 10,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        50,
+        63,
+        28,
+        10,
+        27,
+        21,
+        24,
+        6,
+        40,
+        52,
+        1,
+        13
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "2365b7672e14758d41719c02a405eed6becae4acb148595f3086626550c689db",
+      "labels_sha256": "1b0f5809695d376e6eab400af89d936b90ce883339985452712290aa9b521e5b",
+      "calibration_sha256": "6549f1c6022595d78b4c55239ab738a510db122d5a50c0739fb98bb8a04ba8d6",
+      "pool_sha256": "7d7469dbac9ed5a0e6508188c299111c4cd32b78cc49ca3eedbaa073ed5cfeff",
+      "query_sha256": "07e2f893615d1b25d10d26feac6cee06b3b5976d25e7e553e9f01359a5763f12",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "d514752848eb5e02e5f67107bbe15bf2096c6e9e1a2dd58fa0e1df10db759220",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 85,
+            "1": 70,
+            "2": 79,
+            "3": 72,
+            "4": 69,
+            "5": 73,
+            "6": 80,
+            "7": 88,
+            "8": 68,
+            "9": 84
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "a5f0a205909f01a03b0b4c01b723f62e31e53ad2a2a5713ab8a690e177c2568c",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 84,
+            "1": 75,
+            "2": 89,
+            "3": 84,
+            "4": 65,
+            "5": 63,
+            "6": 80,
+            "7": 73,
+            "8": 75,
+            "9": 80
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "94587ed6bab093ea50c7aac315a3d458ccd09915c7c3cff87b671a7ab879d683",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 72,
+            "1": 88,
+            "2": 74,
+            "3": 76,
+            "4": 84,
+            "5": 82,
+            "6": 72,
+            "7": 62,
+            "8": 79,
+            "9": 79
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "162e1748419aa7c91710dce2419ed4d4788275d4c9562e1b7cc97bce6b4cf45f",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 67,
+            "1": 75,
+            "2": 66,
+            "3": 75,
+            "4": 89,
+            "5": 89,
+            "6": 75,
+            "7": 83,
+            "8": 85,
+            "9": 64
+          }
+        }
+      ]
+    },
+    {
+      "partition": "train",
+      "index": 63,
+      "seed": 73000063,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 128,
+      "n_classes": 7,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        116,
+        124,
+        71,
+        85,
+        6,
+        91,
+        69,
+        73,
+        48,
+        21,
+        12,
+        78,
+        67,
+        58,
+        32,
+        25,
+        92,
+        4,
+        29,
+        96,
+        38,
+        113,
+        63,
+        127,
+        51
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "c5a1030c0de5edc08c05636ca1a981ee257a9370b56d54668d01f83689797912",
+      "labels_sha256": "3b15421cf66bb88c36c9fc687c9588d7353ad1d007c046cbb2bb2e2a0d489edf",
+      "calibration_sha256": "a53f5011fe54889a8630d5c540ba2485c077db9990bb29b8e96b3dfc1de8e2c0",
+      "pool_sha256": "a2b3720a0875c8464b234ccb739f2fcf913b4e6e4a7e79e526e3e20b845b25d2",
+      "query_sha256": "c4c4371defcf312039e48acdb301e132cd6b66de38338cf2d82fa25eece85311",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "af098347e49699e33c998f76087490f9ab159f73a87968aa4bc8050ab3a0b324",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 435,
+            "1": 333
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "c2228f46bf48b7f9f06d5ff4991349897623df7535ae7f1a16a484f3c1ae2767",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 108,
+            "2": 438,
+            "3": 222
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "aed5813ab676c5c3ef41f68bd95051dc9bc81887474f0e716a60ba7e243341f0",
+          "n_rows": 768,
+          "class_counts": {
+            "3": 218,
+            "4": 438,
+            "5": 112
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "bc3b04c1fee0ad741ccda87ace81b341aa581bdb1c62ab16bff93e04ecf85783",
+          "n_rows": 768,
+          "class_counts": {
+            "5": 328,
+            "6": 440
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 0,
+      "seed": 74000000,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 16,
+      "n_classes": 4,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        0,
+        3,
+        5
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "19fc2c4f43e09d47248595bda79727bc763640baaf5ad2486e96fab724605154",
+      "labels_sha256": "83bcf15affaab936bc8265708344e915420265a2b79d510a6277bb84ae487140",
+      "calibration_sha256": "0d42ee425d6446ec36bcde5d2555ffa9622c908605f2afe914ece84e164a1aa1",
+      "pool_sha256": "a4c3f56a2c5b88abcc0653ec41ac1409f6d9ede6c312fcea4fd71cf59584bc52",
+      "query_sha256": "9c7dc99fd18b872b0c74acba43bd922313a60b11b1270e82d18571177d307489",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "4203cef4bdddecc18185fdc46ce675b5c5853e54da1f9b6420036c4ad5a7f093",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 373,
+            "1": 398,
+            "2": 396,
+            "3": 369
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "8c2ed47f144bb362eca46f6d400d69c8e6e62a21e9a58faff1ff5ef0edf6f0ff",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 396,
+            "1": 365,
+            "2": 375,
+            "3": 400
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 1,
+      "seed": 74000001,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "moons",
+      "n_features_raw": 64,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        0,
+        7,
+        9,
+        44,
+        62,
+        46,
+        49,
+        21,
+        19,
+        27,
+        3,
+        5
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "c8a6397ca0ac294f2e216f68bb0b964c3339c635a8bc7a5a973b1471e627e125",
+      "labels_sha256": "ac7404659bcf0adeb60544625cc760fa065c9bd760f3165e090a85a4a964df27",
+      "calibration_sha256": "4ad67e748e4f82aa5eef64e1f59aa941330be48796a9bcf59001657e041c1569",
+      "pool_sha256": "f47f8a794ceebf1b416d0f8277b60036f11833bca67df308c1955ff0d52d70f1",
+      "query_sha256": "b1402ff8c557c62a6c34af8707af263e9764e386cb3a6083281aae3095c34eee",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "7a1081167bd03f2cd251be9db08daf430aaa2f3920d1d68b239d6453d39db124",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 1536
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "b551b67eb8201c503726fab0ab23b1ed34eba9bc30ec2f35ab3c7d1e15a6a2b1",
+          "n_rows": 1536,
+          "class_counts": {
+            "1": 1536
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 2,
+      "seed": 74000002,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 64,
+      "n_classes": 7,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        47,
+        7,
+        18,
+        26,
+        60,
+        44,
+        6,
+        56,
+        55,
+        39,
+        27,
+        15
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "54cf2e50e551b289a375ac78caee85d59132b9a39b9b36d0a8ddabb351144eaa",
+      "labels_sha256": "3bde097f49066e7a853b1a4c1e3a2f6888f05b38fb1c4ebbf2c293a8f9131bf6",
+      "calibration_sha256": "ea7d0e9ae533578d9b66aa028be2336a71a1491ee0a251b22c15767e5f747097",
+      "pool_sha256": "d710e3c883906a6973748537be5640c4209e02ed7770bf485db104fe2bf3c44c",
+      "query_sha256": "b98eef6af8648802787a31a65e2604e844fba50c29f1fb2fe6c043ab7f18513c",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "cc53a72c23a061f5c18dd18bd64dcf5ef1db580f9bb9eef8acc5ff656de7573a",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 114,
+            "1": 108,
+            "2": 119,
+            "3": 106,
+            "4": 109,
+            "5": 104,
+            "6": 108
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "77012b44708d90e357ad34fe2d466920db77cdba6e47b9b9358ffd44fc28789c",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 104,
+            "1": 115,
+            "2": 92,
+            "3": 107,
+            "4": 109,
+            "5": 126,
+            "6": 115
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "5e508bcd553075e8e4b17c7350055535e02408414826ae2ec847afc5643ac7df",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 110,
+            "1": 104,
+            "2": 116,
+            "3": 105,
+            "4": 113,
+            "5": 113,
+            "6": 107
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "8dd2576d0f989522108a765f1a68af6e93c883995800e53660ce7d82e9bc66b0",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 111,
+            "1": 107,
+            "2": 114,
+            "3": 122,
+            "4": 108,
+            "5": 99,
+            "6": 107
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 3,
+      "seed": 74000003,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 128,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        57,
+        107,
+        102,
+        30,
+        36,
+        77,
+        12,
+        118,
+        31,
+        40,
+        33,
+        37,
+        58,
+        49,
+        32,
+        6,
+        123,
+        91,
+        126,
+        79,
+        104,
+        108,
+        63,
+        18,
+        56
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "3fe25e45cb2b19c5826f303ed1f960ed43d4e8ff62ece90c06b93a8d6b796af1",
+      "labels_sha256": "0c521ddb9c37625fb1310315b77512147d887021ab92c879c2bd68419cefa5b8",
+      "calibration_sha256": "81b563c6812a8c24628be0a6758643a59d4f74215f0c0ca1b16aec2086d730cd",
+      "pool_sha256": "c2b5f5adc9d9a1c99426109e37eced1b35e7c8be9b7a4b45d1ad46b7166fb0db",
+      "query_sha256": "396358765b32b19939f48263c98aa33af2d6a01f42edf170e859ff65e69cc6da",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "74d63af95ae50db8f9e65dfd0c5b1438164df02d4155e626163ad68dc18adc6a",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "3ae55a7a2164de397e7627efe1c1cc8956d3a6f3e38779c3c6fc32659dd4f95f",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 764,
+            "1": 4
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "09f6246c5186052cb3bd87eda2bb90efb426a8b498c0d7aa8098af3eb7ef1801",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "0977d56cd17d5dd374b2e59f65f1fa4230406826bd3e78ac74ee7ef1bdcb8882",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 4,
+      "seed": 74000004,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 160,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        81,
+        107,
+        61,
+        158,
+        0,
+        103,
+        85,
+        58,
+        39,
+        29,
+        3,
+        69,
+        43,
+        154,
+        112,
+        12,
+        102,
+        152,
+        79,
+        124,
+        132,
+        86,
+        115,
+        20,
+        139,
+        45,
+        17,
+        116,
+        88,
+        90,
+        106,
+        155
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "ef47fc24f23f6f7b8d326ba9cd2ea38fbc577bebfc2825e7704fa9f8c54b976b",
+      "labels_sha256": "78095e1225f7870322b6eaec7170010dab630be2244f3f14beee4bed74416c43",
+      "calibration_sha256": "c8db0a73cff6f7069c405a827a9436545fbcd495290e807d843cb419587f6796",
+      "pool_sha256": "583405346b5951990a41d23c6520fc9b95f8b8dd88b73e5e1e538ea81e480174",
+      "query_sha256": "30cb0eb81995ab12cc260d1ffb42d9a31d81eb11b88a1bfe29c209147bb2c679",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "21782b3f10f24657c5e1ef9478d249091f9f5aaf7a0470deed8a1e565fcfbf72",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 192,
+            "1": 188,
+            "2": 184,
+            "3": 204,
+            "4": 196,
+            "5": 194,
+            "6": 196,
+            "7": 182
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "ab4768a5226ab19f26d28d8a4899b422d0117136d7c7c6369398d16c03ef0d88",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 191,
+            "1": 198,
+            "2": 206,
+            "3": 186,
+            "4": 181,
+            "5": 186,
+            "6": 179,
+            "7": 209
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 5,
+      "seed": 74000005,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 16,
+      "n_classes": 9,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        8,
+        11,
+        6
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "1194766c873a4df133ead1a268dc8d0f81e70a3f1eda012e514cc90227b9d1c3",
+      "labels_sha256": "145723c36dc452260f1036fee2d2ea9aff5b649beaef1335bbfce1350110e27f",
+      "calibration_sha256": "b12db7d333837c358b26a389f2595c89a9edc036597e453a0a549c4c022078c7",
+      "pool_sha256": "4c0b2084066e950e1bd5477f5b9e1d07a636e66b6007af91e91c6adb414f4db4",
+      "query_sha256": "b3225a7c7ad065d60b5dc4e92c2729c2b4bb178756935bfffb514fb562d1dd6a",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "84ea27facd15f56484f1aa8d026b69c9ce81177ae94e319e30d3653971115bdb",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 343,
+            "1": 340,
+            "2": 341,
+            "3": 342,
+            "4": 170
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "d325df7e3f5ba79682cb76188288df08fa80598fa2079278ff160061261947cb",
+          "n_rows": 1536,
+          "class_counts": {
+            "4": 169,
+            "5": 342,
+            "6": 342,
+            "7": 344,
+            "8": 339
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 6,
+      "seed": 74000006,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 32,
+      "n_classes": 6,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        7,
+        24,
+        28,
+        17,
+        11,
+        27
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "1c9b83dc9eb59860ef6791443b0d0e3f3fa85ed46286424837cb939a44532a8b",
+      "labels_sha256": "f003f619af5fc1bceb7767c048fe8e9898a8b3252db1e7325c18eacbb5b88156",
+      "calibration_sha256": "665263bff4da6179194b13a7b5fc8622a7f648bbe98ec4c0c82396a49a42e2f0",
+      "pool_sha256": "b1ad2c42cb8f44c0659f45b8962783c13f5838138ed803d3f30cf45a7ce1b475",
+      "query_sha256": "e76d55765d015f1f630187f948c00c1b080e501e947ba6d63c37fc324bf2a7f0",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "e18ad0751d81445c417526f1435f648db114fae46eb084c8e0217e45041518fa",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 127,
+            "1": 119,
+            "2": 130,
+            "3": 132,
+            "4": 134,
+            "5": 126
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "47d91934c4d2e1f60e25f412cc527ec1139b4fc656ec7b42295465ea136ba9db",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 127,
+            "1": 132,
+            "2": 137,
+            "3": 135,
+            "4": 122,
+            "5": 115
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "e72285f8f043e204358018a40a12ac3f8354644339b0b35b2d09a0a7f13b8285",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 122,
+            "1": 131,
+            "2": 121,
+            "3": 123,
+            "4": 133,
+            "5": 138
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "910df4b9004b94eeb9d726a6b191f5e5f235503e5abb239721ad756c4f88ab5e",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 137,
+            "1": 132,
+            "2": 125,
+            "3": 124,
+            "4": 123,
+            "5": 127
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 7,
+      "seed": 74000007,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "moons",
+      "n_features_raw": 16,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        4,
+        12,
+        2
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "0a9c5d066cb1e490d64a4e4d368113c37f5e641249fe7212138ef5027e3c8990",
+      "labels_sha256": "a1270e6ff0bce6e1881a3f5ecbc8f1e1388a56c6fa9770927192b85c39fb4a6b",
+      "calibration_sha256": "5d79d12631fe7335f18841b0e88bd713ce74bf0af59eb8d3b33d96da1accd783",
+      "pool_sha256": "0a37d9df3fa338de9553f2e3509a93c81dbfcbf8d44518ce776004722caef3be",
+      "query_sha256": "a57d8d547f6889508d5715d76d7b8b5c3f3c65eca00dc25fb495e8acc40faa0d",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "5758286153ea0de854fe7fe3eb5ca5fad556309e06c0ac2a2c8fbb7dd55fddd0",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "18edf1c3a8167f683a2ecc8103cd5972fee5b335a2b1545c500939b1e945c18c",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "ed4720f002ddad39831f2452649e70eede977d6966fa9562f72c469f751060c9",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "6da4a6077bd50beadbb23b21a6051a1634514792d56784a4a7987e17499d2eb1",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 768
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 8,
+      "seed": 74000008,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "moons",
+      "n_features_raw": 8,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        3
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "b072482e74a58073994786f067a68e0b56b7534b7b55204431679a629957ede0",
+      "labels_sha256": "dbd04a69d0adaefe9a3239018ffc1f9af6a8f709dffd5aa1d63bf7ae3b90f7c6",
+      "calibration_sha256": "26b656ff245656cd0c796672001f672f59dcdee267da5c3185f29ce24598a25c",
+      "pool_sha256": "b0ac1ba77b366cf7c8aff1443afe21f3aad877c143aa2f917f7d034e42f77a6c",
+      "query_sha256": "434771e6350616d3ee240dc532fbc60686a4d6ad98d2c22f64b5e1eb21a4cee2",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "22a145aef3bf1cf76b99a119bcecfcfc26f12a63e20c522aedea8eb43d3d9812",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 763,
+            "1": 773
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "82e4c6dd76f3cb4c59a57dad452c32fffc215373fedf359da0d38c03ad90c806",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 773,
+            "1": 763
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 9,
+      "seed": 74000009,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "blobs",
+      "n_features_raw": 160,
+      "n_classes": 6,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        95,
+        12,
+        6,
+        112,
+        24,
+        98,
+        43,
+        104,
+        90,
+        133,
+        121,
+        100,
+        135,
+        61,
+        0,
+        72,
+        39,
+        15,
+        150,
+        45,
+        9,
+        86,
+        96,
+        126,
+        67,
+        1,
+        14,
+        7,
+        140,
+        136,
+        91,
+        153
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "50366f3930576e3d21e7be5a0819557260455ae0f0208e4db889b003a1299bef",
+      "labels_sha256": "9fc6fab0f312a32cd5ad7ce62ab0b96b623906dd3079843069567739a9a686ad",
+      "calibration_sha256": "5e0730e2f4c3be5791f8982b18f958184b66fb7581d3fdd3deff34e4ce35a6ef",
+      "pool_sha256": "9fb65acef3c38ac288504f91d29d87ac41ca4bf60b3137dfe108449a09b639ee",
+      "query_sha256": "535080e958a9b930788843281fabc2d6d63386599f4d36276c88e7d2947ab007",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "4c3e75adef583f8e08d11771e372ddbc3a5f2b3a14201644244b9e11df4f57eb",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 512,
+            "1": 512,
+            "2": 512
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "a99df22a2b172ceb6bdc4007620fb44687f7ea0f5620424b54e3e1bda281fc64",
+          "n_rows": 1536,
+          "class_counts": {
+            "3": 512,
+            "4": 512,
+            "5": 512
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 10,
+      "seed": 74000010,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "blobs",
+      "n_features_raw": 16,
+      "n_classes": 6,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        2,
+        15,
+        1
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "8563f6b908a95ac85835987b50c0395355ac8978c8224bc3b976b0ee658aeeff",
+      "labels_sha256": "7e3c8049f268b6611425add786a2c015771af89699f0fb80b0f2e387d0854492",
+      "calibration_sha256": "7d398448362aeebe2e20d5ce152edd7a2d28cf1b6383aab3961eff16de3d5919",
+      "pool_sha256": "f9ae195c3c6032b37df14deaa09ca4bf8c888b6cffbdd80e7bfb306d17a3d836",
+      "query_sha256": "e9f3addda5851a6a255b5d9fd491e3a0c1e87615bbabd9a1de4e57034d26fdd3",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "ee26b66723fd5169160ffdb54044835c1b2c8d96106bd13f441a591a8a2b51ce",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 126,
+            "1": 116,
+            "2": 143,
+            "3": 135,
+            "4": 120,
+            "5": 128
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "58076657148472849c21abad115293809f2bd3054334902566367a46d87fc4b9",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 131,
+            "1": 128,
+            "2": 126,
+            "3": 121,
+            "4": 142,
+            "5": 120
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "e02ff3fad974c80268231f4c3c777a283ef9cfdfc386124bc4c77edca51120ed",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 127,
+            "1": 127,
+            "2": 129,
+            "3": 120,
+            "4": 134,
+            "5": 131
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "432fca5a61f5464adf5d7c044351c31165ba6c86e5dc18d6a790a9febdcf2999",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 128,
+            "1": 141,
+            "2": 114,
+            "3": 136,
+            "4": 116,
+            "5": 133
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 11,
+      "seed": 74000011,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "classification",
+      "n_features_raw": 128,
+      "n_classes": 4,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        86,
+        18,
+        57,
+        68,
+        72,
+        103,
+        65,
+        22,
+        37,
+        123,
+        55,
+        10,
+        4,
+        125,
+        0,
+        48,
+        38,
+        97,
+        61,
+        67,
+        116,
+        80,
+        15,
+        77,
+        30
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "81b4ed70a13f250a21fb76eb00005ed1eeb6bcdb9272e187a01d50908fb628bc",
+      "labels_sha256": "074bcb643325e45027282e16d8056d1f0a45b6c6841d8fb3872538310f123491",
+      "calibration_sha256": "32200aa972aa55d85e93bf35d665c0136a67d9992ff93c641b55a0b8145cebd6",
+      "pool_sha256": "146c8ecd72251480bf62fbcce48a8042c3eee3e116b2de8cd22febd636359d4e",
+      "query_sha256": "c9c8359f510acb98cca4b47980d9365d2e51cd7db096e185887fece4325d0519",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "cd28b1fd722c1634b74499a9ab01c89205013f7331bf267266ac5097d13ec3ff",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 768
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "304685053852677d785646386d91eda91d7f4a12a103a62a2999756276ae434a",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 2,
+            "1": 766
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "4cda7587678ccf7387485e9a0b1495f7de90a1ca5430a89c3ec9a12b738c16cf",
+          "n_rows": 768,
+          "class_counts": {
+            "1": 5,
+            "2": 763
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "ba3939a9cb38cbcde086adae936b6d58f7e20f49ff9fb40c490a9fd624d220e2",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 4,
+            "3": 764
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 12,
+      "seed": 74000012,
+      "n_shards": 2,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 128,
+      "n_classes": 2,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        47,
+        121,
+        33,
+        48,
+        95,
+        23,
+        123,
+        51,
+        5,
+        99,
+        126,
+        93,
+        119,
+        19,
+        116,
+        108,
+        46,
+        72,
+        63,
+        43,
+        53,
+        4,
+        36,
+        106,
+        7
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "362d3d39cda9d678522c98cecf6091f111b2e41135b4f5f34b48b87e281a1837",
+      "labels_sha256": "49306bd84ed9293edbc4f678bb039894b7deee24b44c47090d539e614abeedd2",
+      "calibration_sha256": "16f1aad94b3d673133eb7874beace07d1f163eeb63526e5c0cf30ad5554995d7",
+      "pool_sha256": "9644aacd49670c6105f0c4adf375b1f9f0fd5340262ecc6a860ffe5788f23a64",
+      "query_sha256": "d8c9681cda13375034346bb74bc71a0de3412e9ad55351f2966031867d6a9e0d",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "e998585aae81f836a53ae4ca51397c45c9a337e90f52feda7fe5656d13ba7e23",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 772,
+            "1": 764
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "ef3207ad2e12d43d0ea629982f7a29d5049ef9acf4dae167aeea0b6af58308fc",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 761,
+            "1": 775
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 13,
+      "seed": 74000013,
+      "n_shards": 2,
+      "order": "classsorted",
+      "family": "blobs",
+      "n_features_raw": 32,
+      "n_classes": 5,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        8,
+        23,
+        14,
+        25,
+        26,
+        2
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "184b007ecc42ea9eb58ddf55eb66701d0bf5c362ac7c40e164dec0a52986db77",
+      "labels_sha256": "9cef60118720b88e48f2bdee4726373eca387afba182314c67020c15addeb1bb",
+      "calibration_sha256": "1318ca75a3c4e6480a2b7e2b24391de0e6f4d22cb7c2f903f102b38a700ed793",
+      "pool_sha256": "43b5a181c08efdfc39b2180ce3b3afe022975f35894fb8229a9577267b50b651",
+      "query_sha256": "aea4f19aa4088bbb85cc3b3554eae469bcc9d7432fafd6205ce76586ea97ab7a",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "22277d7b8bcace979cb06f20b670bf33c4012ecfdf5669de161c6f5817b818dd",
+          "n_rows": 1536,
+          "class_counts": {
+            "0": 615,
+            "1": 614,
+            "2": 307
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "cdf4f4704b8902b9c28004a2967fd27c5800d0adbbaeb7d51f673ee06cb6e7ac",
+          "n_rows": 1536,
+          "class_counts": {
+            "2": 307,
+            "3": 615,
+            "4": 614
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 14,
+      "seed": 74000014,
+      "n_shards": 4,
+      "order": "iid",
+      "family": "classification",
+      "n_features_raw": 8,
+      "n_classes": 3,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        7
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "94de4ee337d79b33827907c5e47d3b0c8bcccaf3234afadb3cc11a00e1329443",
+      "labels_sha256": "0915555b02447ea095665ee040c028179da57ad6529971d63fd5e90f11f8c492",
+      "calibration_sha256": "2aeab73ff179dfd4e836e4a47eb8cf59febc28d566aaed2774a2a1182dbe3f1b",
+      "pool_sha256": "fdbfb25b35a3dad8ff6d2d1fb8d5ee6589723cd23c9594f480b89cad45904327",
+      "query_sha256": "440173d6816f83ec8cf52bfb789c19ef57a8fb23b7166fd4b7bbd149f2630ef0",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "e37be6910e30cacd0f9ef506fd6c59e31a960021e793a143ef0b5416fa0e2549",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 277,
+            "1": 249,
+            "2": 242
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "e2e57176b0739b7f8901f7d0eb28cf25f8e943964b4ee2276c11c53da9c2f505",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 256,
+            "1": 243,
+            "2": 269
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "6e8fcea5ba99c11a038d0e1edbf6f6e9da817de3768217981d1e93f3a360d159",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 238,
+            "1": 256,
+            "2": 274
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "ad982af3e6c7d0c4ecbb570f944894a3cd451326480b073ca92c3d42a1c75e27",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 248,
+            "1": 264,
+            "2": 256
+          }
+        }
+      ]
+    },
+    {
+      "partition": "validation",
+      "index": 15,
+      "seed": 74000015,
+      "n_shards": 4,
+      "order": "classsorted",
+      "family": "blobs",
+      "n_features_raw": 128,
+      "n_classes": 8,
+      "calibration_rows": 512,
+      "pool_rows": 3072,
+      "query_rows": 256,
+      "categorical_columns": [
+        32,
+        4,
+        88,
+        22,
+        99,
+        105,
+        45,
+        33,
+        38,
+        10,
+        81,
+        14,
+        82,
+        86,
+        66,
+        126,
+        58,
+        59,
+        23,
+        52,
+        72,
+        42,
+        25,
+        103,
+        127
+      ],
+      "missing_rate": 0.02,
+      "raw_frame_sha256": "98bc385ed2d1a03cb1633b0a3f739f8b5d72fefb8f6dacea96db271b2fc48474",
+      "labels_sha256": "e33646846843325499aa0fdcc71ce6f9f846712e7433c7f862b85bad28abd6e7",
+      "calibration_sha256": "18cc55b5702e674cfb145a8431b0692c49b5635832b08cb231a050a77bf88c6d",
+      "pool_sha256": "9abe7883a483113e41f3cc63e72d9749b7b2e963a32fe675753ad57ac4069065",
+      "query_sha256": "ea8bc2ef7a6bc6d80e40836944044458f5eeaba18f248c950afcc67b1bdd4272",
+      "partition_disjoint": true,
+      "shards": [
+        {
+          "leaf_id": "batch-0",
+          "row_indices_sha256": "077c33b6eab4a79396a675079d867b89356ec87e38a59102a34825dce3c7e51f",
+          "n_rows": 768,
+          "class_counts": {
+            "0": 384,
+            "1": 384
+          }
+        },
+        {
+          "leaf_id": "batch-1",
+          "row_indices_sha256": "1052638d07939a205d5736c747f3707b275f688ba173c9c2bf89fb2f6859732e",
+          "n_rows": 768,
+          "class_counts": {
+            "2": 384,
+            "3": 384
+          }
+        },
+        {
+          "leaf_id": "batch-2",
+          "row_indices_sha256": "6a2e4903d93bbeaab5790f8abef0f68d4655ccb2586d7de5ce0578f629019676",
+          "n_rows": 768,
+          "class_counts": {
+            "4": 384,
+            "5": 384
+          }
+        },
+        {
+          "leaf_id": "batch-3",
+          "row_indices_sha256": "04fed2c84577f82a39154706c481471e295784df34a59e5ccd89b810ae229cfb",
+          "n_rows": 768,
+          "class_counts": {
+            "6": 384,
+            "7": 384
+          }
+        }
+      ]
+    }
+  ]
+}

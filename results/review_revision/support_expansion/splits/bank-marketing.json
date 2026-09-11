@@ -1,0 +1,174 @@
+{
+  "dataset": "bank-marketing",
+  "dataset_id": 46910,
+  "task_id": 363618,
+  "target": "SubscribeTermDeposit",
+  "previous_eight": false,
+  "source_paths": {
+    "parquet": ".cache/openml/org/openml/www/datasets/46910/dataset_46910.pq",
+    "description": ".cache/openml/org/openml/www/datasets/46910/description.xml",
+    "features": ".cache/openml/org/openml/www/datasets/46910/features.xml",
+    "task": ".cache/openml/org/openml/www/tasks/363618/task.xml",
+    "splits": ".cache/openml/org/openml/www/tasks/363618/datasplits.arff"
+  },
+  "source_sha256": {
+    "parquet": "6ff0f63c357ed5e31ab264621ed8f78290951cf9823017b9555b84efd1efcddc",
+    "description": "af8b45b0e15ab8efec9996929a46fb0ff4e62303445e472319912983954b12d8",
+    "features": "4920859a7d1bb1a2638891cfd92b040ef8affd58c89f305e6919bbf683388b65",
+    "task": "cf9dc68f60601446e5e40e9c5af64f08305f72389840f638ea5a1c4a06f40f96",
+    "splits": "23f3bdbfac922624f67253f14396abddf65cac6c3df6462551628544d19a1141"
+  },
+  "n_classes": 2,
+  "n_train": 16000,
+  "n_test": 15071,
+  "n_evaluated_test": 2000,
+  "training_class_counts": [
+    14128,
+    1872
+  ],
+  "label_vocabulary": [
+    "no",
+    "yes"
+  ],
+  "eligible": true,
+  "reason": "eligible",
+  "conditions": [
+    {
+      "seed": 41,
+      "shard_sizes": [
+        3872,
+        3872,
+        3872,
+        3872
+      ],
+      "shard_class_counts": [
+        [
+          3872,
+          0
+        ],
+        [
+          3872,
+          0
+        ],
+        [
+          3872,
+          0
+        ],
+        [
+          2060,
+          1812
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 3360,
+      "class_one_donors": 1812,
+      "requested_doses": {
+        "0.01": 39,
+        "0.05": 194
+      },
+      "available_doses": {
+        "0.01": 39,
+        "0.05": 194
+      }
+    },
+    {
+      "seed": 42,
+      "shard_sizes": [
+        3872,
+        3872,
+        3872,
+        3872
+      ],
+      "shard_class_counts": [
+        [
+          3872,
+          0
+        ],
+        [
+          3872,
+          0
+        ],
+        [
+          3872,
+          0
+        ],
+        [
+          2060,
+          1812
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 3360,
+      "class_one_donors": 1812,
+      "requested_doses": {
+        "0.01": 39,
+        "0.05": 194
+      },
+      "available_doses": {
+        "0.01": 39,
+        "0.05": 194
+      }
+    },
+    {
+      "seed": 43,
+      "shard_sizes": [
+        3872,
+        3872,
+        3872,
+        3872
+      ],
+      "shard_class_counts": [
+        [
+          3872,
+          0
+        ],
+        [
+          3872,
+          0
+        ],
+        [
+          3872,
+          0
+        ],
+        [
+          2060,
+          1812
+        ]
+      ],
+      "first_pure_zero": true,
+      "mixed_leaves": 1,
+      "eligible_outgoing": 3360,
+      "class_one_donors": 1812,
+      "requested_doses": {
+        "0.01": 39,
+        "0.05": 194
+      },
+      "available_doses": {
+        "0.01": 39,
+        "0.05": 194
+      }
+    }
+  ],
+  "train_global_positions_sha256": "d18dd348be96a0f62971b15a60164e096b4aa96d01235ba9a95b051024f2fd7d",
+  "test_selected_positions_sha256": "e07635eb58f641c7aa1933e027433867acdf53db6f19caa66f3cfbca41590b6a",
+  "calibration_positions_sha256": "63aa500f0d10a8dfb40d218a14b0db2258c48390ef6671c57d86e327cd002645",
+  "ignored_features": [],
+  "feature_names": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "contact",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome"
+  ],
+  "raw_target_missing": 0
+}

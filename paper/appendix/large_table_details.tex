@@ -1,0 +1,48 @@
+\subsection{A large table: where the storage comparison inverts}
+\label{app:large-table}
+
+At the fourth arrival, the two smaller cohorts have raw-only medians of 0.605\,MB and 0.472\,MB; their median compiled state exceeds the total state of the raw-retaining selected/joint baselines. At fixed shard count, compiled state depends on slot count and width rather than rows per shard. This case study evaluates the resulting storage tradeoff at a larger row count.
+
+\textbf{Protocol.} airlines (531{,}383 training rows, binary) capped to 250{,}000
+by a class-stratified subsample, IID arrivals, four shards of 62{,}372 rows,
+$K=512$, 100 steps, the same fixed 512-row calibration and 2{,}000-row test cap
+as $\S$\ref{sec:ops}. This is \emph{one dataset, one seed and one arrival
+order}: a scale measurement of bytes and cost, not a paired quality contrast.
+Quality figures are descriptive. The run was interrupted during the fourth-arrival joint recompile, before its result was written; no fourth joint timing/AUC or deletion result is available.
+
+\begin{table}[h]
+\centering\small
+\caption{Total retained state and update cost against retained rows, one seed.
+The memory compiles only the arriving shard, whose size is fixed; joint
+recompilation reprocesses every retained row and its out-of-fold teacher attends
+over half the pool. $^{*}$Interrupted before producing a timing record; no elapsed-time lower bound is reported. At the last row, the raw-retaining state is measured for selected rows; equal joint state is implied by its storage format, not a completed joint run.}
+\label{tab:large-table}
+\begin{tabular}{@{}rrrrr@{}}\toprule
+& \multicolumn{2}{c}{Retained state (MB)} & \multicolumn{2}{c}{Update (s)} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Retained rows & Memory & Raw-retaining & Memory & Recompile \\\midrule
+62{,}372 & 2.11 & 3.93 & 79.8 & 79.0 \\
+124{,}744 & 3.16 & 6.80 & 79.0 & 466.3 \\
+187{,}116 & 4.21 & 9.67 & 79.1 & 1{,}433.4 \\
+249{,}488 & 5.26 & 12.54 & 79.1 & not completed$^{*}$ \\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Saved large-table AUC at $K=512$ for compact arms. One dataset and seed; full context uses all retained rows. The fourth joint result is unavailable.}
+\label{tab:large-table-quality}
+\begin{tabular}{@{}rrrrr@{}}\toprule
+Retained rows & Memory & Selected & Joint & Full \\\midrule
+62{,}372 & 0.6776 & 0.6338 & 0.6813 & 0.7088 \\
+124{,}744 & 0.6673 & 0.6549 & 0.6760 & 0.7299 \\
+187{,}116 & 0.6731 & 0.6373 & 0.6804 & 0.7352 \\
+249{,}488 & 0.6708 & 0.6184 & --- & 0.7377 \\\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Storage and update scaling.} Four leaves plus a root occupy 5.26\,MB, versus 12.54\,MB for selected rows and approximately 25\,GB for full cache. At fixed four-leaf state and this table's approximately 46 serialized bytes per row, the analytical storage crossover is about 91,000 rows; this is not a measured crossing along the arrival trajectory. Along that trajectory, shard count increases, so compiled state grows from 2.11 to 5.26\,MB and is already smaller at the first measured arrival.
+
+Compiled updates remain near 79\,s because incoming shards each contain 62,372 rows. Joint recompilation reprocesses the growing retained pool and takes 79, 466 and 1,433\,s at the first three arrivals. The fourth is not completed. This demonstrates scaling against accumulated data for fixed incoming shard size, not constant compilation cost in shard size: encoding and OOF teacher generation process each arriving row. Root rebuilding also depends on the number of leaves.
+
+\textbf{Quality tradeoff.} Full context is more accurate at every completed comparison. The memory's deficit grows from $3.12$ to $6.68$ AUC points between 62,372 and 249,488 retained rows. At the fourth arrival memory exceeds selected rows by $5.24$ points, but its AUC is 0.6708 against full context's 0.7377. Larger tables yield a storage advantage over these raw-retaining baselines without eliminating the accuracy cost.

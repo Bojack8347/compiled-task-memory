@@ -1,0 +1,141 @@
+{
+  "partition": "train",
+  "index": 38,
+  "seed": 73000038,
+  "n_shards": 4,
+  "order": "iid",
+  "family": "classification",
+  "n_features_raw": 160,
+  "n_classes": 3,
+  "calibration_rows": 512,
+  "pool_rows": 3072,
+  "query_rows": 256,
+  "categorical_columns": [
+    1,
+    77,
+    61,
+    149,
+    95,
+    130,
+    116,
+    105,
+    98,
+    103,
+    69,
+    133,
+    122,
+    67,
+    71,
+    24,
+    49,
+    27,
+    120,
+    134,
+    17,
+    44,
+    36,
+    51,
+    9,
+    8,
+    139,
+    63,
+    113,
+    25,
+    97,
+    118
+  ],
+  "missing_rate": 0.02,
+  "raw_frame_sha256": "77afc39048a948ace2ff4eee049bfac797a3c9c8f639183002fe93d56bff5f3a",
+  "labels_sha256": "56cab0fbd67686ce514a3a0b8e2cb6a5d50987f606f028f2323c81204aa1e28e",
+  "calibration_sha256": "58fcfb9875dde924b92fe597d0703fc3fd39b54f9e821b1181fc750e3ef32fe8",
+  "pool_sha256": "4e119bd283a1f513fc844a6db683b986da530c6f715d9b82bef160bd7e9b1238",
+  "query_sha256": "4864b8b096118fffaa7d3c9c32909a8da318f7382b1fd9401edf5390727bcec5",
+  "partition_disjoint": true,
+  "shards": [
+    {
+      "leaf_id": "batch-0",
+      "row_indices_sha256": "867cc4cae2285a12b9ac45f8b7e53d0cd23265d4a37497bc1aa528f6bce99936",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 232,
+        "1": 258,
+        "2": 278
+      },
+      "leaf_fingerprint": "e28c06890294ec187d269d28b614b9abae05ffcfb3fdbb81f9eeff143386968e",
+      "compile_statistics": {
+        "encoding_seconds": 0.009837995050475001,
+        "teacher_seconds": 0.029340771958231926,
+        "optimize_seconds": 3.7451598551124334,
+        "compile_seconds": 3.7865019070450217,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-1",
+      "row_indices_sha256": "5dcaed43f8a75ffe4c40585ad4d3a758827c0a6c6e1bf09607ad34d3516a0888",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 256,
+        "1": 268,
+        "2": 244
+      },
+      "leaf_fingerprint": "c7d0fac77cafecb76bed892516e43cdcae0914a54175a6950d373d96b0cb0a14",
+      "compile_statistics": {
+        "encoding_seconds": 0.0102212259080261,
+        "teacher_seconds": 0.029313683975487947,
+        "optimize_seconds": 3.8296196770388633,
+        "compile_seconds": 3.8712845109403133,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-2",
+      "row_indices_sha256": "869fe532e79c15ada503fa5bfd363595a950c79cb7c86a29f68e8efd31e72115",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 278,
+        "1": 240,
+        "2": 250
+      },
+      "leaf_fingerprint": "448a3a8140d42c09f0cdb0b880d38c2799c50f858f3598a479aa99bf51f959bb",
+      "compile_statistics": {
+        "encoding_seconds": 0.009674875997006893,
+        "teacher_seconds": 0.029407762922346592,
+        "optimize_seconds": 3.8067945309448987,
+        "compile_seconds": 3.8480163749773055,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    },
+    {
+      "leaf_id": "batch-3",
+      "row_indices_sha256": "d35d063076977cd836b28c660714027bc8c2c9ea0062dc8678cccedb6e4df543",
+      "n_rows": 768,
+      "class_counts": {
+        "0": 251,
+        "1": 256,
+        "2": 261
+      },
+      "leaf_fingerprint": "9992c3d1abe30255d262785671217526b9051ef9e99881a3b0cbb70a96c47908",
+      "compile_statistics": {
+        "encoding_seconds": 0.032541314139962196,
+        "teacher_seconds": 0.06347556598484516,
+        "optimize_seconds": 3.7559636959340423,
+        "compile_seconds": 3.8541492051444948,
+        "unique_init_rows": 512,
+        "n_shard_rows": 768
+      }
+    }
+  ],
+  "encoder_max_features": 128,
+  "encoded_features": 128,
+  "teacher_context_rows": 3072,
+  "teacher_query_rows": 256,
+  "teacher_excludes_query_and_calibration": true,
+  "preprocessing_fit_partition": "calibration_only",
+  "elapsed_seconds": 15.61799897882156,
+  "protocol_id": "d47a60e494828f8e",
+  "episode_sha256": "117eb981d691f489cb1d1e71789187859a4eb9fcf327f709ad3e52bd96cf2f9b"
+}

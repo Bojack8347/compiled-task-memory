@@ -1,0 +1,112 @@
+{
+  "condition_key": "churn--s42--grouped",
+  "cohort": "natural",
+  "dataset": "churn",
+  "seed": 42,
+  "order": "grouped",
+  "source_cache": "results/review_revision/cache/tabarena_classification/train_only_frames_v1_b38ad8a85e6be606/churn.pkl",
+  "source_cache_sha256": "9c2d2fb828a98a169f528ea4f12b49f5fc02ccf6c42f55426fb4a8910431e24f",
+  "raw_train_fingerprint": "4e5a774143eef1269a5ad68311913cef8c51ccb9547475ed78b0f4953a4bf395",
+  "raw_test_fingerprint": "4892bda1006d32c2127ae4b9fdee7c221f4bfac63a45a372bf03689b5a08b869",
+  "training_labels_sha256": "98e70a7611298104b771c0c6c64c81ecbbc4ff548a5515190642686482aada7a",
+  "test_labels_sha256": "8e08fbe245ce70e22513ee22c9e108e8fc1885469e892d79bfc4941ed13036a5",
+  "array_sha256": {
+    "calibration": "01b9921927517baadcf7e998f05f9e9405cd756cfc529ed18fba669b9ec9bde1",
+    "quarantine": "6dfaf39c33ba1ae53c33baa07fac8682f1dea68ce05e0a0daf28ec9e452bb818",
+    "test": "9ca915e9f3974a49824eda2ca3dbd1869fb7c4ea3ba46b9f98e24bbe0fbb3a35",
+    "shard_0": "1fec603b4ee81e9d5c99ea961cf9e17b3c5cfd6f74a42c6ade8c7f0f49348f2f",
+    "initial_0": "ad7d69420d2063d34b640ae727e11e7ddeb4ea6ec57ed4ea2da5c1ff5e343568",
+    "initial_global_0": "1e1e5ab042e6f6deffb4a0b47a7986ea4d15cf8bc3f224f1887f907f1b1a149f",
+    "shard_1": "6618892418fcd33a811ccbc6780419253d96ef7c194d0712ac8417ea0e0fa401",
+    "initial_1": "b9d4aed0ee50b359ce91dca2d4e2dee8d088f8f0338fe36464400e78d1eca1e1",
+    "initial_global_1": "ed7112f641b20f50e144e4037edb8052600acf0ee4bfc19800ef19fc89941bad",
+    "shard_2": "bd50a1c93da343d6dcb91bd29e57782c7e97a045d157567b6ee17bbd60b3a986",
+    "initial_2": "b6241c532fe6d16e3aa51604102c82051a5e39128326be393c77dd15e83dd5ce",
+    "initial_global_2": "d16c839963b409dec1e0ac30ee6f91c3230a703badcbbdc559284931d06279d1",
+    "shard_3": "e3c7f3ea7b4610d6b77284fd8e20f65d642519677f09da2aac1d13a61a0c8330",
+    "initial_3": "8604f4ed3732ae5ccd293e69030e1cfaa4577f7e6bfd5cb40f4bd678d5a95391",
+    "initial_global_3": "b189addc468ce3ba712f7dc1b5c8088aa247f8c20f07d411e1602b54aab3dc98"
+  },
+  "partition_provenance": {
+    "version": "locked_natural_group_partition_v1",
+    "dataset": "churn",
+    "seed": 42,
+    "order": "grouped",
+    "manifest_path": "./results/review_revision/learned_merge_confirmation_candidates.json",
+    "manifest_sha256": "b646bf549d3f6a6ce83184e4ac3a65cdeceae994f10f97c2d056711e9952ff87",
+    "source_cache_path": "./results/review_revision/cache/tabarena_classification/train_only_frames_v1_b38ad8a85e6be606/churn.pkl",
+    "source_cache_sha256": "9c2d2fb828a98a169f528ea4f12b49f5fc02ccf6c42f55426fb4a8910431e24f",
+    "raw_fingerprints": {
+      "raw_X_train": "4e5a774143eef1269a5ad68311913cef8c51ccb9547475ed78b0f4953a4bf395",
+      "raw_X_test": "4892bda1006d32c2127ae4b9fdee7c221f4bfac63a45a372bf03689b5a08b869",
+      "y_train": "6d25135ec8a534f8019c1c0922eaf81e58ea3784409d96c80029bf32cbabadef"
+    },
+    "field_metadata": {
+      "field": "state",
+      "openml_dataset_id": 46915,
+      "features_path": "./.cache/openml/org/openml/www/datasets/46915/features.xml",
+      "features_sha256": "89e7dfbbd1094e2d624060de0fd0f71decb58888a1b6139a402f44de0cec2aa1",
+      "description_path": "./.cache/openml/org/openml/www/datasets/46915/description.xml",
+      "description_sha256": "b58c684e28282f8d1b90e87033905acaceceade5bd8dc31a18ac5e1ee5d2c74f",
+      "feature_record": {
+        "index": "0",
+        "name": "state",
+        "data_type": "nominal",
+        "nominal_value": "9",
+        "is_target": "false",
+        "is_ignore": "false",
+        "is_row_identifier": "false",
+        "number_of_missing_values": "0"
+      },
+      "interpretation": "Retained natural group field; block aggregation does not create actual clients or chronology."
+    },
+    "class_vocabulary": [
+      0,
+      1
+    ],
+    "calibration_positions_sha256": "ba0028d804cacc9dab008dd75206d4f2eb8527f71db247c3d53ff39bd3818fb8",
+    "calibration_rows": 512,
+    "quarantine_rows": 0,
+    "quarantine_positions_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "retained_pool_positions_sha256": "7cd4978a41b70c752673d0daa61a19f73768cce983247259931d674f0307565f",
+    "reference_block_order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "reference_block_sizes": [
+      669,
+      722,
+      721,
+      709
+    ],
+    "block_sizes": [
+      709,
+      721,
+      722,
+      669
+    ],
+    "block_position_sha256": [
+      "dfe0695c302b049c677866b2a63b230d6096740a00eb327bdbfe790b73108b4f",
+      "a98a7534ff1d0104e20c5518919c133cd4dc6573d017b1c5b635b35711ea7ad3",
+      "ae08e8427909463b6a2d8206523d6fd82792607500e132ab37fa4ad221254f8d",
+      "29c8dc1f45793fc8a747d4176a9364153136dd1b041c729f040f2d4140e20783"
+    ],
+    "grouped_reference_position_sha256": [
+      "dfe0695c302b049c677866b2a63b230d6096740a00eb327bdbfe790b73108b4f",
+      "a98a7534ff1d0104e20c5518919c133cd4dc6573d017b1c5b635b35711ea7ad3",
+      "ae08e8427909463b6a2d8206523d6fd82792607500e132ab37fa4ad221254f8d",
+      "29c8dc1f45793fc8a747d4176a9364153136dd1b041c729f040f2d4140e20783"
+    ],
+    "groups_intact_across_blocks": true,
+    "test_labels_accessed": false,
+    "test_rows_used_for_fitting": false,
+    "fit_or_model_inference_performed": false,
+    "test_scope": "Only raw test-frame identity is checked. No test labels are read and no train/test data are fitted.",
+    "workload_scope": "Constructed arrival blocks of real groups; historical static exposure; no unseen-client or chronology claim.",
+    "rng_rule": "default_rng(seed): first permutation(4); IID then permutation(sorted retained positions); split at grouped block sizes."
+  },
+  "source_row_position_scope": "positions address the exact pinned capped raw training/test frames",
+  "original_surviving_initial_labels_exact": true
+}

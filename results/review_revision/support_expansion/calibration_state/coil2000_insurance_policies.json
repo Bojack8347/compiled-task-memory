@@ -1,0 +1,453 @@
+{
+  "max_features": 128,
+  "clip_sigma": 8.0,
+  "frame": {
+    "columns": [
+      "customerSubtype",
+      "numberOfHouses",
+      "avgSizeHousehold",
+      "avgAge",
+      "customerMainType",
+      "romanCatholic",
+      "protestant",
+      "otherReligion",
+      "noReligion",
+      "married",
+      "livingTogether",
+      "otherRelation",
+      "singles",
+      "householdWithoutChildren",
+      "householdWithChildren",
+      "highLevelEducation",
+      "mediumLevelEducation",
+      "lowerLevelEducation",
+      "highStatus",
+      "entrepreneur",
+      "farmer",
+      "middleManagement",
+      "skilledLabourers",
+      "unskilledLabourers",
+      "socialClassA",
+      "socialClassB1",
+      "socialClassB2",
+      "socialClassC",
+      "socialClassD",
+      "rentedHouse",
+      "homeOwners",
+      "oneCar",
+      "twoCars",
+      "noCar",
+      "nationalHealthService",
+      "privateHealthInsurance",
+      "incomeLessThan30k",
+      "income30To45k",
+      "income45To75k",
+      "income75To122k",
+      "incomeAbove123k",
+      "averageIncome",
+      "purchasingPowerClass",
+      "contributionPrivateThirdPartyInsurance",
+      "contributionThirdPartyInsuranceFirms",
+      "contributionThirdPartyInsuranceAgriculture",
+      "contributionCarPolicies",
+      "contributionDeliveryVanPolicies",
+      "contributionMotorcycleScooterPolicies",
+      "contributionLorryPolicies",
+      "contributionTrailerPolicies",
+      "contributionTractorPolicies",
+      "contributionAgriculturalMachinesPolicies",
+      "contributionMopedPolicies",
+      "contributionLifeInsurances",
+      "contributionPrivateAccidentInsurancePolicies",
+      "contributionFamilyAccidentsInsurancePolicies",
+      "contributionDisabilityInsurancePolicies",
+      "contributionFirePolicies",
+      "contributionSurfboardPolicies",
+      "contributionBoatPolicies",
+      "contributionBicyclePolicies",
+      "contributionPropertyInsurancePolicies",
+      "contributionSocialSecurityInsurancePolicies",
+      "numberOfPrivateThirdPartyInsurance",
+      "numberOfThirdPartyInsuranceFirms",
+      "numberOfThirdPartyInsuranceAgriculture",
+      "numberOfCarPolicies",
+      "numberOfDeliveryVanPolicies",
+      "numberOfMotorcycleScooterPolicies",
+      "numberOfLorryPolicies",
+      "numberOfTrailerPolicies",
+      "numberOfTractorPolicies",
+      "numberOfAgriculturalMachinesPolicies",
+      "numberOfMopedPolicies",
+      "numberOfLifeInsurances",
+      "numberOfPrivateAccidentInsurancePolicies",
+      "numberOfFamilyAccidentsInsurancePolicies",
+      "numberOfDisabilityInsurancePolicies",
+      "numberOfFirePolicies",
+      "numberOfSurfboardPolicies",
+      "numberOfBoatPolicies",
+      "numberOfBicyclePolicies",
+      "numberOfPropertyInsurancePolicies",
+      "numberOfSocialSecurityInsurancePolicies"
+    ],
+    "raw_feature_count": 85,
+    "feature_count": 85,
+    "max_features": 128,
+    "random_state": 2027,
+    "version": "train_only_frames_v1",
+    "category_maps": {
+      "customerSubtype": [
+        [
+          "Large family farms",
+          0
+        ],
+        [
+          "Stable family",
+          1
+        ],
+        [
+          "Village families",
+          2
+        ],
+        [
+          "Mixed seniors",
+          3
+        ],
+        [
+          "Large family, employed child",
+          4
+        ],
+        [
+          "Modern, complete families",
+          5
+        ],
+        [
+          "Young, low educated",
+          6
+        ],
+        [
+          "Lower class large families",
+          7
+        ],
+        [
+          "Porchless seniors: no front yard",
+          8
+        ],
+        [
+          "Traditional families",
+          9
+        ],
+        [
+          "High status seniors",
+          10
+        ],
+        [
+          "Middle class families",
+          11
+        ],
+        [
+          "Career and childcare",
+          12
+        ],
+        [
+          "Large religous families",
+          13
+        ],
+        [
+          "Young all american family",
+          14
+        ],
+        [
+          "Single youth",
+          15
+        ],
+        [
+          "Residential elderly",
+          16
+        ],
+        [
+          "Religious elderly singles",
+          17
+        ],
+        [
+          "Young and rising",
+          18
+        ],
+        [
+          "Couples with teens 'Married with children'",
+          19
+        ],
+        [
+          "Affluent senior apartments",
+          20
+        ],
+        [
+          "Mixed rurals",
+          21
+        ],
+        [
+          "Mixed small town dwellers",
+          22
+        ],
+        [
+          "Mixed apartment dwellers",
+          23
+        ],
+        [
+          "Young seniors in the city",
+          24
+        ],
+        [
+          "Etnically diverse",
+          25
+        ],
+        [
+          "Own home elderly",
+          26
+        ],
+        [
+          "Low income catholics",
+          27
+        ],
+        [
+          "Affluent young families",
+          28
+        ],
+        [
+          "Family starters",
+          29
+        ],
+        [
+          "Seniors in apartments",
+          30
+        ],
+        [
+          "High Income, expensive child",
+          31
+        ],
+        [
+          "Very Important Provincials",
+          32
+        ],
+        [
+          "Young urban have-nots",
+          33
+        ],
+        [
+          "Dinki's (double income no kids)",
+          34
+        ],
+        [
+          "Students in apartments",
+          35
+        ],
+        [
+          "Senior cosmopolitans",
+          36
+        ]
+      ],
+      "avgAge": [
+        [
+          "40-50 years",
+          0
+        ],
+        [
+          "30-40 years",
+          1
+        ],
+        [
+          "50-60 years",
+          2
+        ],
+        [
+          "70-80 years",
+          3
+        ],
+        [
+          "20-30 years",
+          4
+        ],
+        [
+          "60-70 years",
+          5
+        ]
+      ],
+      "customerMainType": [
+        [
+          "Farmers",
+          0
+        ],
+        [
+          "Average Family",
+          1
+        ],
+        [
+          "Family with grown ups",
+          2
+        ],
+        [
+          "Retired and Religeous",
+          3
+        ],
+        [
+          "Living well",
+          4
+        ],
+        [
+          "Conservative families",
+          5
+        ],
+        [
+          "Successful hedonists",
+          6
+        ],
+        [
+          "Driven Growers",
+          7
+        ],
+        [
+          "Career Loners",
+          8
+        ],
+        [
+          "Cruising Seniors",
+          9
+        ]
+      ],
+      "romanCatholic": [
+        [
+          "0%",
+          0
+        ],
+        [
+          "11 - 23%",
+          1
+        ],
+        [
+          "24 - 36%",
+          2
+        ],
+        [
+          "1 - 10%",
+          3
+        ],
+        [
+          "37 - 49%",
+          4
+        ],
+        [
+          "76 - 88%",
+          5
+        ],
+        [
+          "50 - 62%",
+          6
+        ],
+        [
+          "63 - 75%",
+          7
+        ]
+      ],
+      "contributionPrivateThirdPartyInsurance": [
+        [
+          "f 0",
+          0
+        ],
+        [
+          "f 50 - 99",
+          1
+        ],
+        [
+          "f 1 - 49",
+          2
+        ],
+        [
+          "f 100 - 199",
+          3
+        ]
+      ]
+    },
+    "medians": {
+      "numberOfHouses": 1.0,
+      "avgSizeHousehold": 3.0,
+      "protestant": 4.0,
+      "otherReligion": 1.0,
+      "noReligion": 3.0,
+      "married": 6.0,
+      "livingTogether": 1.0,
+      "otherRelation": 2.0,
+      "singles": 2.0,
+      "householdWithoutChildren": 3.0,
+      "householdWithChildren": 4.0,
+      "highLevelEducation": 1.0,
+      "mediumLevelEducation": 3.0,
+      "lowerLevelEducation": 5.0,
+      "highStatus": 1.0,
+      "entrepreneur": 0.0,
+      "farmer": 0.0,
+      "middleManagement": 3.0,
+      "skilledLabourers": 2.0,
+      "unskilledLabourers": 2.0,
+      "socialClassA": 1.0,
+      "socialClassB1": 2.0,
+      "socialClassB2": 2.0,
+      "socialClassC": 4.0,
+      "socialClassD": 1.0,
+      "rentedHouse": 4.0,
+      "homeOwners": 5.0,
+      "oneCar": 6.0,
+      "twoCars": 1.0,
+      "noCar": 2.0,
+      "nationalHealthService": 7.0,
+      "privateHealthInsurance": 2.0,
+      "incomeLessThan30k": 2.0,
+      "income30To45k": 4.0,
+      "income45To75k": 3.0,
+      "income75To122k": 0.0,
+      "incomeAbove123k": 0.0,
+      "averageIncome": 4.0,
+      "purchasingPowerClass": 4.0,
+      "contributionThirdPartyInsuranceFirms": 0.0,
+      "contributionThirdPartyInsuranceAgriculture": 0.0,
+      "contributionCarPolicies": 0.0,
+      "contributionDeliveryVanPolicies": 0.0,
+      "contributionMotorcycleScooterPolicies": 0.0,
+      "contributionLorryPolicies": 0.0,
+      "contributionTrailerPolicies": 0.0,
+      "contributionTractorPolicies": 0.0,
+      "contributionAgriculturalMachinesPolicies": 0.0,
+      "contributionMopedPolicies": 0.0,
+      "contributionLifeInsurances": 0.0,
+      "contributionPrivateAccidentInsurancePolicies": 0.0,
+      "contributionFamilyAccidentsInsurancePolicies": 0.0,
+      "contributionDisabilityInsurancePolicies": 0.0,
+      "contributionFirePolicies": 2.0,
+      "contributionSurfboardPolicies": 0.0,
+      "contributionBoatPolicies": 0.0,
+      "contributionBicyclePolicies": 0.0,
+      "contributionPropertyInsurancePolicies": 0.0,
+      "contributionSocialSecurityInsurancePolicies": 0.0,
+      "numberOfPrivateThirdPartyInsurance": 0.0,
+      "numberOfThirdPartyInsuranceFirms": 0.0,
+      "numberOfThirdPartyInsuranceAgriculture": 0.0,
+      "numberOfCarPolicies": 0.0,
+      "numberOfDeliveryVanPolicies": 0.0,
+      "numberOfMotorcycleScooterPolicies": 0.0,
+      "numberOfLorryPolicies": 0.0,
+      "numberOfTrailerPolicies": 0.0,
+      "numberOfTractorPolicies": 0.0,
+      "numberOfAgriculturalMachinesPolicies": 0.0,
+      "numberOfMopedPolicies": 0.0,
+      "numberOfLifeInsurances": 0.0,
+      "numberOfPrivateAccidentInsurancePolicies": 0.0,
+      "numberOfFamilyAccidentsInsurancePolicies": 0.0,
+      "numberOfDisabilityInsurancePolicies": 0.0,
+      "numberOfFirePolicies": 1.0,
+      "numberOfSurfboardPolicies": 0.0,
+      "numberOfBoatPolicies": 0.0,
+      "numberOfBicyclePolicies": 0.0,
+      "numberOfPropertyInsurancePolicies": 0.0,
+      "numberOfSocialSecurityInsurancePolicies": 0.0
+    },
+    "has_pca": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "openml_id": 1120,
+  "name": "MagicTelescope",
+  "source_parquet_sha256": "2f697b3e6b4ebd90db3c3f242da1cc434918686999e8e5a705138ecbd68ba5a7",
+  "source_parquet": "results/review_revision/mechanism_confirmation/raw/openml_1120.parquet",
+  "official_ignored_features": [
+    "ID"
+  ],
+  "feature_names": [
+    "fLength:",
+    "fWidth:",
+    "fSize:",
+    "fConc:",
+    "fConc1:",
+    "fAsym:",
+    "fM3Long:",
+    "fM3Trans:",
+    "fAlpha:",
+    "fDist:"
+  ],
+  "raw_rows": 19020,
+  "missing_target_rows_removed": 0,
+  "train_rows": 15216,
+  "test_rows": 2000,
+  "label_mapping": {
+    "g": 0,
+    "h": 1
+  },
+  "training_class_counts": [
+    9866,
+    5350
+  ],
+  "split_seed": 2027,
+  "train_cap": 16000,
+  "test_cap": 2000,
+  "training_positions_sha256": "47f94fe32d9aab9c14f4b9c6fff0d90665dbb31b8aee915247ff39e358134ce4",
+  "test_positions_sha256": "31069914729a1596555c20712b64d98004cad1611fb29fd63c9a1ad05b93a8a9",
+  "mapping_rule": "Majority class in fixed capped training pool maps to0; lexical tie break."
+}
