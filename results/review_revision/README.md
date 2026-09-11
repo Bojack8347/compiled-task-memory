@@ -1,6 +1,6 @@
-# Numerical evidence for the current paper
+# Numerical experiment evidence
 
-This directory contains the compact numerical-ledger export for the current three-contribution manuscript. Use the [experiment map](../../docs/EXPERIMENTS.md) and [reproduction guide](../../docs/REPRODUCING.md).
+This directory contains the compact numerical-ledger export for the reported experiments. Use the [experiment map](../../docs/EXPERIMENTS.md) and [reproduction guide](../../docs/REPRODUCING.md).
 
 Primary protocols remain separate. Model/data binaries, cached raw frames, saved context tensors, and per-example prediction arrays are omitted. Protocol/completion hashes refer to the original execution; the release manifest separately authenticates the exported files. Anonymized path fields do not change metric values.
 

@@ -1,5 +1,5 @@
 {
-  "scope": "Anonymous source and numeric-ledger export; original audit hashes are historical identities, not rewritten certificates for modified release files.",
+  "scope": "Original source/ledger hashes and current exported hashes; original_path records relocation. Historical execution certificates are not rewritten. Manuscript/publishing files are excluded.",
   "files": [
     {
       "path": "analyze_composition_variant_revision.py",
@@ -18,9 +18,9 @@
     {
       "path": "analyze_label_smoothing_revision.py",
       "original_sha256": "baa96c90bd534ea1ca82bb5733b3ad020211fe5ce486516bbabf4eb4aed481c0",
-      "release_sha256": "baa96c90bd534ea1ca82bb5733b3ad020211fe5ce486516bbabf4eb4aed481c0",
+      "release_sha256": "da39b8db90b1b96d51fa5a3e677e26a7130344526e60a15ac40ac17f5fcd3a53",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true
     },
     {
       "path": "analyze_learned_merge_revision.py",
@@ -109,16 +109,16 @@
     {
       "path": "benchmark_encoded_selection_revision.py",
       "original_sha256": "7239d02384a3dde6babf4bd4b13a3b468d88b003f83e7f63a19418b8590ad3d0",
-      "release_sha256": "7239d02384a3dde6babf4bd4b13a3b468d88b003f83e7f63a19418b8590ad3d0",
+      "release_sha256": "ad905d6f0bc085f47138c6fb3e62b0caed2bab3c2d05966977641351580ae8d4",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true
     },
     {
       "path": "benchmark_failure_mechanism.py",
       "original_sha256": "808b44007d9c1fd7306c8d0215b5d9a9a78fb9aa77262650039ae9fd82f2cf30",
-      "release_sha256": "808b44007d9c1fd7306c8d0215b5d9a9a78fb9aa77262650039ae9fd82f2cf30",
+      "release_sha256": "b60c744d2d70b1d7496398e2552c0f80f506a5d50c3294fedb98f4f024702347",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true
     },
     {
       "path": "benchmark_label_smoothing_revision.py",
@@ -158,9 +158,9 @@
     {
       "path": "benchmark_mechanism_confirmation.py",
       "original_sha256": "f4104b0e532d00fb82dc17c9bdfeca62c5e0b98e684da1a22277908f78fc6fe3",
-      "release_sha256": "f4104b0e532d00fb82dc17c9bdfeca62c5e0b98e684da1a22277908f78fc6fe3",
+      "release_sha256": "4db6ebac033bdcea57523d9fb4ee9039cbf8dec90e8846f2f3847622546420bc",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true
     },
     {
       "path": "benchmark_merge_diagnostic_revision.py",
@@ -214,21 +214,14 @@
     {
       "path": "encoded_selection_revision.py",
       "original_sha256": "5fc931331c040acd308b8fcf6524afb737a880cb90359d8df2f2dc1ce089fc43",
-      "release_sha256": "5fc931331c040acd308b8fcf6524afb737a880cb90359d8df2f2dc1ce089fc43",
+      "release_sha256": "dc4d4941a6a0d8f0abe4f4df1d10a3d6cca4ca20d0b14bb5f6b223e5b55dbd3b",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true
     },
     {
       "path": "frame_preprocessing.py",
       "original_sha256": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
       "release_sha256": "919b295b46d818e39f25e0ea71b6f6a57ab9a9ebe786f6206e4ce0041aada835",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "generate_learned_pilot_tables.py",
-      "original_sha256": "2b47118edb56aa65de9c149ce8f435b8942f6f430624a3f2cb87ee448ede82ff",
-      "release_sha256": "2b47118edb56aa65de9c149ce8f435b8942f6f430624a3f2cb87ee448ede82ff",
       "anonymized": false,
       "modified_for_release": false
     },
@@ -268,627 +261,526 @@
       "modified_for_release": false
     },
     {
-      "path": "make_confirmatory_dataset_tables.py",
+      "path": "quality_result_validation.py",
       "original_sha256": "af3860ac2bb17b34c890498fd84992a5347ed96aeac492673477d91241bd86cb",
-      "release_sha256": "af3860ac2bb17b34c890498fd84992a5347ed96aeac492673477d91241bd86cb",
+      "release_sha256": "397eb095b1401a2ddc84cb85a820ca16d3ac983cd1694ef6a30f39bb84a01605",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "make_confirmatory_dataset_tables.py",
+      "relocated_for_release": true
     },
     {
-      "path": "make_revision_paper_artifacts.py",
-      "original_sha256": "3cb170ecdbac54ab7321ef927bec9f42c1c45954695ca7f6a48a7f05845343d4",
-      "release_sha256": "3cb170ecdbac54ab7321ef927bec9f42c1c45954695ca7f6a48a7f05845343d4",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/INTERACTION_PROTOCOL.md",
+      "path": "experiments/failure_mechanism_2026_09_09/INTERACTION_PROTOCOL.md",
       "original_sha256": "86d199aecfc68a779af1188e1c8b4f78b99768dfcfa9e3a06e70e7045a5d9bac",
       "release_sha256": "86d199aecfc68a779af1188e1c8b4f78b99768dfcfa9e3a06e70e7045a5d9bac",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/INTERACTION_PROTOCOL.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/PROTOCOL.md",
+      "path": "experiments/failure_mechanism_2026_09_09/PROTOCOL.md",
       "original_sha256": "34fb108a79d062dc48d4a81d2df7c1d918f5ef0518f32ce9fe43b0ca65cc1596",
       "release_sha256": "34fb108a79d062dc48d4a81d2df7c1d918f5ef0518f32ce9fe43b0ca65cc1596",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/PROTOCOL.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/analyze_primary_findings.py",
+      "path": "experiments/failure_mechanism_2026_09_09/analyze_primary_findings.py",
       "original_sha256": "e964451764c8b8f8bb26a55a52f2aa5fb68a2f7be77ea41460ebbf383df0163e",
-      "release_sha256": "e964451764c8b8f8bb26a55a52f2aa5fb68a2f7be77ea41460ebbf383df0163e",
+      "release_sha256": "24df3b6891b987bda20ddd6b637a1065e46dec463e7eb63c3e4630f646a5ee17",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/failure_mechanism_2026_09_09/analyze_primary_findings.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/audit_coverage.py",
+      "path": "experiments/failure_mechanism_2026_09_09/audit_coverage.py",
       "original_sha256": "18b0bc8fe8c16dc4ec804bb5405d3e479d724b40bd129082147f073622164486",
       "release_sha256": "18b0bc8fe8c16dc4ec804bb5405d3e479d724b40bd129082147f073622164486",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/audit_coverage.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/audit_interactions.py",
+      "path": "experiments/failure_mechanism_2026_09_09/audit_interactions.py",
       "original_sha256": "020f84ca5f94f58fed33481fd8d21112d9a24da2c3db4247cae1ce2897d5243c",
       "release_sha256": "020f84ca5f94f58fed33481fd8d21112d9a24da2c3db4247cae1ce2897d5243c",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/audit_interactions.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/audit_mechanism.py",
+      "path": "experiments/failure_mechanism_2026_09_09/audit_mechanism.py",
       "original_sha256": "ccf2f133508e6cb2bd682137d7fdb9efaf21cd71158bbe5723ce6039da7f4bf8",
       "release_sha256": "ccf2f133508e6cb2bd682137d7fdb9efaf21cd71158bbe5723ce6039da7f4bf8",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/audit_mechanism.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/build_report.py",
-      "original_sha256": "887ef06f43f57f0839af922bdac254d35a66d87516b15a246622f3d8cca901f6",
-      "release_sha256": "887ef06f43f57f0839af922bdac254d35a66d87516b15a246622f3d8cca901f6",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/coverage_intervention.py",
+      "path": "experiments/failure_mechanism_2026_09_09/coverage_intervention.py",
       "original_sha256": "ff8634296d934374807928e4fc53b18bfad6cf3beee3a8577abadfb8fc4f01a3",
-      "release_sha256": "ff8634296d934374807928e4fc53b18bfad6cf3beee3a8577abadfb8fc4f01a3",
+      "release_sha256": "068b5a5913c3b08d055ec4442e29ae8307194ee0a754a14c405f4effaadf346a",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/failure_mechanism_2026_09_09/coverage_intervention.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/coverage_intervention_protocol.md",
+      "path": "experiments/failure_mechanism_2026_09_09/coverage_intervention_protocol.md",
       "original_sha256": "a2c5b88f1c36be51128a9310d5a6d6135d1bc30cbda723381836cf4c47bbc2a7",
       "release_sha256": "a2c5b88f1c36be51128a9310d5a6d6135d1bc30cbda723381836cf4c47bbc2a7",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/coverage_intervention_protocol.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/evaluate_interactions.py",
+      "path": "experiments/failure_mechanism_2026_09_09/evaluate_interactions.py",
       "original_sha256": "3c1d1d66df8912e6a35575274ad658b13d1e21da909c45072fa78f29d732ca1f",
-      "release_sha256": "3c1d1d66df8912e6a35575274ad658b13d1e21da909c45072fa78f29d732ca1f",
+      "release_sha256": "5ed23ad3a4afd2498223e79e30266c028b3a9d7312dfd595acf441029cbd52b1",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/failure_mechanism_2026_09_09/evaluate_interactions.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/evidence_manifest.json",
-      "original_sha256": "48fbb9dec5d1f637ae475b00695cd82d4a000836a8a2098b3c3be52dbd5b0235",
-      "release_sha256": "48fbb9dec5d1f637ae475b00695cd82d4a000836a8a2098b3c3be52dbd5b0235",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/paper_findings_evidence.json",
-      "original_sha256": "0fd0dd7612ba29844980d42c80991c50f0a88ecf093c619abacef4b7466b0bfe",
-      "release_sha256": "0fd0dd7612ba29844980d42c80991c50f0a88ecf093c619abacef4b7466b0bfe",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/prepare_fixtures.py",
+      "path": "experiments/failure_mechanism_2026_09_09/prepare_fixtures.py",
       "original_sha256": "c1cea6d39e7f7a6e1c29ed06ca9150bf2ef572c7ae1f2635068251efb699cfdf",
       "release_sha256": "c1cea6d39e7f7a6e1c29ed06ca9150bf2ef572c7ae1f2635068251efb699cfdf",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/prepare_fixtures.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/primary_findings_evidence.json",
+      "path": "experiments/failure_mechanism_2026_09_09/primary_findings_evidence.json",
       "original_sha256": "5354752ba7a99791fba837581675a0cd53822210093b90b44a6dd0c62fb92f5c",
       "release_sha256": "5354752ba7a99791fba837581675a0cd53822210093b90b44a6dd0c62fb92f5c",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/primary_findings_evidence.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/primary_teacher_gradient_diagnostics.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/primary_teacher_gradient_diagnostics.csv",
       "original_sha256": "e5c3eb969abde5af33d1319e78e5111f44d71adccc58ecaf10e2e22cc5f00944",
       "release_sha256": "e5c3eb969abde5af33d1319e78e5111f44d71adccc58ecaf10e2e22cc5f00944",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/primary_teacher_gradient_diagnostics.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/render_coverage.py",
-      "original_sha256": "2d24bfc56a506d8c132291f02d4bfe90c6dec1b6687d448c38aa3925154bdede",
-      "release_sha256": "2d24bfc56a506d8c132291f02d4bfe90c6dec1b6687d448c38aa3925154bdede",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/render_figures.py",
-      "original_sha256": "729463ffba4a520bd73f92340bad7c77fe7abd438a420058413621fb073594a0",
-      "release_sha256": "729463ffba4a520bd73f92340bad7c77fe7abd438a420058413621fb073594a0",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/render_interactions.py",
-      "original_sha256": "72ea777901210d9e7bedeae5246e348af6452870edb14558c1f5f4eaa22f067d",
-      "release_sha256": "72ea777901210d9e7bedeae5246e348af6452870edb14558c1f5f4eaa22f067d",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/render_paper_findings.py",
-      "original_sha256": "88f9a4e78dfa8551adfdc5646791fcddea1bbfb243a7ad3eff893db8d6afdbbc",
-      "release_sha256": "88f9a4e78dfa8551adfdc5646791fcddea1bbfb243a7ad3eff893db8d6afdbbc",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/safe_legacy_loader.py",
+      "path": "experiments/failure_mechanism_2026_09_09/safe_legacy_loader.py",
       "original_sha256": "a4238ad9137fe210f0055dc4c1e8a62b508aa14677d54290dc0eafde727fd712",
       "release_sha256": "a4238ad9137fe210f0055dc4c1e8a62b508aa14677d54290dc0eafde727fd712",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/safe_legacy_loader.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/verify_optimizer_identity.py",
+      "path": "experiments/failure_mechanism_2026_09_09/verify_optimizer_identity.py",
       "original_sha256": "fa405da3dcc7b98892242efe9ee3811a6f2f6de5ed03de0a7c33537f48e2b20f",
       "release_sha256": "fa405da3dcc7b98892242efe9ee3811a6f2f6de5ed03de0a7c33537f48e2b20f",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/verify_optimizer_identity.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/DATASET_FEASIBILITY.md",
+      "path": "experiments/regression_support_2026_09_10/DATASET_FEASIBILITY.md",
       "original_sha256": "27087995d16230ff831828ce6a589a32ab7c4cf0bf5a84cc5953e869010e829e",
       "release_sha256": "27087995d16230ff831828ce6a589a32ab7c4cf0bf5a84cc5953e869010e829e",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/DATASET_FEASIBILITY.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/EXPERIMENT_REPORT.md",
+      "path": "experiments/regression_support_2026_09_10/EXPERIMENT_REPORT.md",
       "original_sha256": "f45a02a25c8f8a0f1c1d558b3708e8fc80136df836641210887c652acdb768f0",
-      "release_sha256": "f45a02a25c8f8a0f1c1d558b3708e8fc80136df836641210887c652acdb768f0",
+      "release_sha256": "2a17c1710b575752a80c66fc92ff4ad1a612ea5d838cdce5d7d2f0c62ab9b234",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/regression_support_2026_09_10/EXPERIMENT_REPORT.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/PREFLIGHT_PROTOCOL.md",
+      "path": "experiments/regression_support_2026_09_10/PREFLIGHT_PROTOCOL.md",
       "original_sha256": "e254f01bdc736662c2b79f652145f530bf32a598d4e1f771afcc35146768042c",
       "release_sha256": "e254f01bdc736662c2b79f652145f530bf32a598d4e1f771afcc35146768042c",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/PREFLIGHT_PROTOCOL.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/PRIMARY_PROTOCOL.md",
+      "path": "experiments/regression_support_2026_09_10/PRIMARY_PROTOCOL.md",
       "original_sha256": "7613cddd2dc562537abe8343e392d36e11798dcb0cc0464c94bc90f1463536e6",
       "release_sha256": "7613cddd2dc562537abe8343e392d36e11798dcb0cc0464c94bc90f1463536e6",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/PRIMARY_PROTOCOL.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/PROTOCOL_ADVICE.md",
-      "original_sha256": "71420649a327206aa8d1f6835182f08c6fc03d55268d67bfaec4da782cad483f",
-      "release_sha256": "71420649a327206aa8d1f6835182f08c6fc03d55268d67bfaec4da782cad483f",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/regression_support_2026_09_10/analyze_primary.py",
+      "path": "experiments/regression_support_2026_09_10/analyze_primary.py",
       "original_sha256": "89a66734eb51867f02218845b89d0f3a9192da0a681064896ed9967ecd95c303",
       "release_sha256": "89a66734eb51867f02218845b89d0f3a9192da0a681064896ed9967ecd95c303",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/analyze_primary.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/audit_primary.py",
+      "path": "experiments/regression_support_2026_09_10/audit_primary.py",
       "original_sha256": "e49d122931ec7e68b6cef00913c3086994c10d2b70590e7e633280fb36a7cb1a",
       "release_sha256": "e49d122931ec7e68b6cef00913c3086994c10d2b70590e7e633280fb36a7cb1a",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/audit_primary.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/audit_regression.py",
+      "path": "experiments/regression_support_2026_09_10/audit_regression.py",
       "original_sha256": "67ee9f3646df937cade6c8c886b15a133f197555e1b2fcfba33043d435a88a1e",
       "release_sha256": "67ee9f3646df937cade6c8c886b15a133f197555e1b2fcfba33043d435a88a1e",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/audit_regression.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/dataset_feasibility_metadata.json",
+      "path": "experiments/regression_support_2026_09_10/dataset_feasibility_metadata.json",
       "original_sha256": "2254a5ff6b4fbe26c2bd73c88ee7a4a41f5944babb939df477cb5ec2e6b9b9b6",
       "release_sha256": "2254a5ff6b4fbe26c2bd73c88ee7a4a41f5944babb939df477cb5ec2e6b9b9b6",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/dataset_feasibility_metadata.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/diagnose_precision.py",
+      "path": "experiments/regression_support_2026_09_10/diagnose_precision.py",
       "original_sha256": "c4d699da0ba7ec00c7aab57e280a2a423adef63a14f8a3b8eecdae8fe902e709",
       "release_sha256": "c4d699da0ba7ec00c7aab57e280a2a423adef63a14f8a3b8eecdae8fe902e709",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/diagnose_precision.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/figure_provenance.json",
-      "original_sha256": "9c1eacdb0daaa2f3a85ed1f76c16ca65c3076c74be25f81c811e04fdb9a5f598",
-      "release_sha256": "9c1eacdb0daaa2f3a85ed1f76c16ca65c3076c74be25f81c811e04fdb9a5f598",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/regression_support_2026_09_10/paper_numeric_audit.json",
-      "original_sha256": "d75b7a446721d4e7885f7a46e873e90cb4e2e6447592ca5e4ab4effd94f7ecfa",
-      "release_sha256": "d75b7a446721d4e7885f7a46e873e90cb4e2e6447592ca5e4ab4effd94f7ecfa",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/regression_support_2026_09_10/prepare_regression.py",
+      "path": "experiments/regression_support_2026_09_10/prepare_regression.py",
       "original_sha256": "9746970862cde54950424d7d7f11b3a2d7a0c0073b92deb2bd42aa5248e75cf0",
-      "release_sha256": "9746970862cde54950424d7d7f11b3a2d7a0c0073b92deb2bd42aa5248e75cf0",
+      "release_sha256": "36db0a8415a99dc94370dab4f309db8968193af2d053b51a5f24c1490141852f",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/regression_support_2026_09_10/prepare_regression.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/regression_fit.py",
+      "path": "experiments/regression_support_2026_09_10/regression_fit.py",
       "original_sha256": "185fdf044e6bd899a61d38ea604e1ae7acf01283557fc3ce7a261a9ab292bb1f",
       "release_sha256": "185fdf044e6bd899a61d38ea604e1ae7acf01283557fc3ce7a261a9ab292bb1f",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/regression_fit.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/regression_runtime.py",
+      "path": "experiments/regression_support_2026_09_10/regression_runtime.py",
       "original_sha256": "ad38f813a02f2c24cdb0b458a60217cee190b781eec7c53d257996af917dff46",
       "release_sha256": "ad38f813a02f2c24cdb0b458a60217cee190b781eec7c53d257996af917dff46",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/regression_runtime.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/render_primary.py",
-      "original_sha256": "bd2cc4d7f908160326b2da74ad2b2215ea7cf9506cf16493ac1466581de6d7ce",
-      "release_sha256": "bd2cc4d7f908160326b2da74ad2b2215ea7cf9506cf16493ac1466581de6d7ce",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/regression_support_2026_09_10/report_primary.py",
+      "path": "experiments/regression_support_2026_09_10/report_primary.py",
       "original_sha256": "d9997d7cbbd2573663956b51d7a290529acc4e2a7a922389f0606203099b1fe7",
-      "release_sha256": "d9997d7cbbd2573663956b51d7a290529acc4e2a7a922389f0606203099b1fe7",
+      "release_sha256": "89bb37b7a5c4c0636e76ef0508183e3db5be00b7ddb6085564e3e4b98afaa616",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/regression_support_2026_09_10/report_primary.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/run_preflight.py",
+      "path": "experiments/regression_support_2026_09_10/run_preflight.py",
       "original_sha256": "042b6fcaaea02b7918004250a678a22895643091be70530472473f16d41b9be5",
       "release_sha256": "042b6fcaaea02b7918004250a678a22895643091be70530472473f16d41b9be5",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/run_preflight.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/run_primary.py",
+      "path": "experiments/regression_support_2026_09_10/run_primary.py",
       "original_sha256": "1968c7274d8f0205515fc3c253eab94bd51e6058278f5c7905483f19fadcd814",
       "release_sha256": "1968c7274d8f0205515fc3c253eab94bd51e6058278f5c7905483f19fadcd814",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/run_primary.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/verify_analysis.py",
+      "path": "experiments/regression_support_2026_09_10/verify_analysis.py",
       "original_sha256": "2a0c671a2f2d885d798a0fc211100408c5211e34d8bf5ffc24b9cd0124e8a897",
       "release_sha256": "2a0c671a2f2d885d798a0fc211100408c5211e34d8bf5ffc24b9cd0124e8a897",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/verify_analysis.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/verify_native_parity.py",
+      "path": "experiments/regression_support_2026_09_10/verify_native_parity.py",
       "original_sha256": "fd1bcd1366429d45c63073b04a2abb566da47d9f67caf81fd87ee0146776aeb4",
       "release_sha256": "fd1bcd1366429d45c63073b04a2abb566da47d9f67caf81fd87ee0146776aeb4",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/verify_native_parity.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/regression_support_2026_09_10/verify_native_parity_v2.py",
+      "path": "experiments/regression_support_2026_09_10/verify_native_parity_v2.py",
       "original_sha256": "fd1bcd1366429d45c63073b04a2abb566da47d9f67caf81fd87ee0146776aeb4",
       "release_sha256": "fd1bcd1366429d45c63073b04a2abb566da47d9f67caf81fd87ee0146776aeb4",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/regression_support_2026_09_10/verify_native_parity_v2.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/COMPLETION_SCRIPT_IMMUTABILITY_AUDIT.json",
-      "original_sha256": "a4dfe0eb6f50bbff5ba326b3ef7e18422de335a4cd04ab0a3a3afdc0fffa78ee",
-      "release_sha256": "a4dfe0eb6f50bbff5ba326b3ef7e18422de335a4cd04ab0a3a3afdc0fffa78ee",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/revision_2026_09_08_comments/COMPLETION_SCRIPT_SYNTHETIC_CHECKS.json",
-      "original_sha256": "f6bccc2c9ebcf042a30cb5bf289d68af1174f120b87e4e0e0c4f810e30a5dc40",
-      "release_sha256": "f6bccc2c9ebcf042a30cb5bf289d68af1174f120b87e4e0e0c4f810e30a5dc40",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/revision_2026_09_08_comments/FINAL_SCIENTIFIC_CHECK_DATA.json",
-      "original_sha256": "b3eb41a6092d4390643f6ad9f831da2103c8117acd4c9e6a1560ac7626e6cc00",
-      "release_sha256": "b3eb41a6092d4390643f6ad9f831da2103c8117acd4c9e6a1560ac7626e6cc00",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/revision_2026_09_08_comments/ROOT_UNION_PROTOCOL.md",
+      "path": "experiments/revision_2026_09_08_comments/ROOT_UNION_PROTOCOL.md",
       "original_sha256": "85beaa553d796f95fde3ecc33c8466fc2cc3d0575d6b24efb42de17da763ca11",
       "release_sha256": "85beaa553d796f95fde3ecc33c8466fc2cc3d0575d6b24efb42de17da763ca11",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/ROOT_UNION_PROTOCOL.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/STATUS.json",
-      "original_sha256": "03aeef14610e617cc59759ea76f9adf04b8eace33bba7a74479128fc5ef8de59",
-      "release_sha256": "03aeef14610e617cc59759ea76f9adf04b8eace33bba7a74479128fc5ef8de59",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/revision_2026_09_08_comments/audit_root_union_tradeoff.py",
+      "path": "experiments/revision_2026_09_08_comments/audit_root_union_tradeoff.py",
       "original_sha256": "40ff99e3b844ac8058e09781415838505ee9cafa417b19a958d35dc358d7ffa8",
-      "release_sha256": "40ff99e3b844ac8058e09781415838505ee9cafa417b19a958d35dc358d7ffa8",
+      "release_sha256": "5aa8e0d860ba84f711295a08ab8e7b80d4c257fa6ff60444ce77b924dc1560c9",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/revision_2026_09_08_comments/audit_root_union_tradeoff.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/audit_smoothing_extension.py",
+      "path": "experiments/revision_2026_09_08_comments/audit_smoothing_extension.py",
       "original_sha256": "636f1e122e183d91837f9d7d51dd0a5882dc7bc49ae7c1be8a0d37124f51149c",
       "release_sha256": "636f1e122e183d91837f9d7d51dd0a5882dc7bc49ae7c1be8a0d37124f51149c",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/audit_smoothing_extension.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/finalize_revision.py",
-      "original_sha256": "730997b6c6ead3f3898c3ae6b785bf809fb94d57f3b500713dac5b8de2aeec1d",
-      "release_sha256": "730997b6c6ead3f3898c3ae6b785bf809fb94d57f3b500713dac5b8de2aeec1d",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/revision_2026_09_08_comments/measure_root_union_tradeoff.py",
+      "path": "experiments/revision_2026_09_08_comments/measure_root_union_tradeoff.py",
       "original_sha256": "91119ed09100d755ca9ffc5d3fd9c249b20bf3529cd07c2feeaf6419751a64ec",
-      "release_sha256": "91119ed09100d755ca9ffc5d3fd9c249b20bf3529cd07c2feeaf6419751a64ec",
+      "release_sha256": "0f235ca76c9e4fda632d73b3839f45646ca854298f0277b298b325c8632fd88c",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/revision_2026_09_08_comments/measure_root_union_tradeoff.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/render_smoothing_appendix.py",
-      "original_sha256": "4ca7d799feff1878d61989615e0f1359e47dffe0cdf0a79c53b31da403c0efbe",
-      "release_sha256": "4ca7d799feff1878d61989615e0f1359e47dffe0cdf0a79c53b31da403c0efbe",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/revision_2026_09_08_comments/root_union_memory.py",
+      "path": "experiments/revision_2026_09_08_comments/root_union_memory.py",
       "original_sha256": "a913ebdbcd7044dcfa9f0fae82bc77554761aae93d07eb69eab3d4a7170caf63",
       "release_sha256": "a913ebdbcd7044dcfa9f0fae82bc77554761aae93d07eb69eab3d4a7170caf63",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/root_union_memory.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/smoothing_independent_audit.json",
+      "path": "experiments/revision_2026_09_08_comments/smoothing_independent_audit.json",
       "original_sha256": "a1fea21137aa28678fe32c53ed623e4528f8608bf130250fc355e015c81615cd",
       "release_sha256": "a1fea21137aa28678fe32c53ed623e4528f8608bf130250fc355e015c81615cd",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/smoothing_independent_audit.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/smoothing_partial_audit.json",
+      "path": "experiments/revision_2026_09_08_comments/smoothing_partial_audit.json",
       "original_sha256": "9a87c593793bd0f1f8183d67ba2d2886969feee7c1dc1733594418d1b0a5f943",
       "release_sha256": "9a87c593793bd0f1f8183d67ba2d2886969feee7c1dc1733594418d1b0a5f943",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/smoothing_partial_audit.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_encoded_selection_2026_09_09/PROTOCOL.md",
+      "path": "experiments/revision_encoded_selection_2026_09_09/PROTOCOL.md",
       "original_sha256": "e65c957ed8ca1cb1c0239b01b2839bfd49da79becc38aa97469cac54949fa51e",
       "release_sha256": "e65c957ed8ca1cb1c0239b01b2839bfd49da79becc38aa97469cac54949fa51e",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_encoded_selection_2026_09_09/PROTOCOL.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_encoded_selection_2026_09_09/REPRODUCE.md",
+      "path": "experiments/revision_encoded_selection_2026_09_09/REPRODUCE.md",
       "original_sha256": "c55762d908b841755d39f5da96349dc52e54c929276512269063e8df5bbbcc74",
-      "release_sha256": "435781a2e75b891907dfa8cbf649e354fa2e1777c545aa659e951cf438d7b3d0",
+      "release_sha256": "eeccff80df7fc308d0984e88623592838bd258ac461599a5c4d373a2a5eb1b6d",
       "anonymized": true,
-      "modified_for_release": true
+      "modified_for_release": true,
+      "original_path": "paper/revision_encoded_selection_2026_09_09/REPRODUCE.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_encoded_selection_2026_09_09/analyze_encoded_selection.py",
+      "path": "experiments/revision_encoded_selection_2026_09_09/analyze_encoded_selection.py",
       "original_sha256": "cd1f0e098eedeb01fd91daafb99915a258815175cf6463b0294660502d5730ad",
       "release_sha256": "cd1f0e098eedeb01fd91daafb99915a258815175cf6463b0294660502d5730ad",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_encoded_selection_2026_09_09/analyze_encoded_selection.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_encoded_selection_2026_09_09/audit_encoded_selection.py",
+      "path": "experiments/revision_encoded_selection_2026_09_09/audit_encoded_selection.py",
       "original_sha256": "9923115da8f0e51e9d93b9e893b281585b16be4b7d9e433425218823d6bf5e06",
       "release_sha256": "9923115da8f0e51e9d93b9e893b281585b16be4b7d9e433425218823d6bf5e06",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_encoded_selection_2026_09_09/audit_encoded_selection.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_encoded_selection_2026_09_09/audit_encoded_selection_reports.py",
+      "path": "experiments/revision_encoded_selection_2026_09_09/audit_encoded_selection_reports.py",
       "original_sha256": "6023978ec87e9c52ab1f13e77be96268d946ec3573b5e3670483339c680aeab6",
       "release_sha256": "6023978ec87e9c52ab1f13e77be96268d946ec3573b5e3670483339c680aeab6",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_encoded_selection_2026_09_09/audit_encoded_selection_reports.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_encoded_selection_2026_09_09/measure_encoded_selection.py",
+      "path": "experiments/revision_encoded_selection_2026_09_09/measure_encoded_selection.py",
       "original_sha256": "77a8a0ee6f1967d6b70af296701d2734a4a6d2c1ea4e96c0a31092a03df3784b",
-      "release_sha256": "77a8a0ee6f1967d6b70af296701d2734a4a6d2c1ea4e96c0a31092a03df3784b",
+      "release_sha256": "96b0ffe422cd251e9b54dacb37650554111df43e52acb1a114842decde846898",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/revision_encoded_selection_2026_09_09/measure_encoded_selection.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_encoded_selection_2026_09_09/render_encoded_selection_tables.py",
-      "original_sha256": "88f9ada6582c8e9f89b21a5cde44037bbfcd56572e64f38bb14fbf3644fa96d0",
-      "release_sha256": "88f9ada6582c8e9f89b21a5cde44037bbfcd56572e64f38bb14fbf3644fa96d0",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/revision_mechanism_2026_09_09/CONFIRMATION_PROTOCOL.md",
+      "path": "experiments/revision_mechanism_2026_09_09/CONFIRMATION_PROTOCOL.md",
       "original_sha256": "2cbf0c127920afcc105373013920736208dd64afeeb23e69d9b50fc94472ca5d",
       "release_sha256": "2cbf0c127920afcc105373013920736208dd64afeeb23e69d9b50fc94472ca5d",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_mechanism_2026_09_09/CONFIRMATION_PROTOCOL.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_mechanism_2026_09_09/DATA_PREPARATION.md",
+      "path": "experiments/revision_mechanism_2026_09_09/DATA_PREPARATION.md",
       "original_sha256": "9bd144b68ff108843bfab4ad3b3c46f27c7e99ff239146a3fdfa08da2f156596",
       "release_sha256": "9bd144b68ff108843bfab4ad3b3c46f27c7e99ff239146a3fdfa08da2f156596",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_mechanism_2026_09_09/DATA_PREPARATION.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_mechanism_2026_09_09/analyze_confirmation.py",
+      "path": "experiments/revision_mechanism_2026_09_09/analyze_confirmation.py",
       "original_sha256": "967e6e1287b0afcddb4a937631ec07aeb58e77db4b56c1e03e2b4a13fd9d889d",
       "release_sha256": "967e6e1287b0afcddb4a937631ec07aeb58e77db4b56c1e03e2b4a13fd9d889d",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_mechanism_2026_09_09/analyze_confirmation.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_mechanism_2026_09_09/audit_confirmation.py",
+      "path": "experiments/revision_mechanism_2026_09_09/audit_confirmation.py",
       "original_sha256": "1f2702a02ed7874902d30d571588f8d8d99483c84698ae1f5c456a2ed4656254",
-      "release_sha256": "1f2702a02ed7874902d30d571588f8d8d99483c84698ae1f5c456a2ed4656254",
+      "release_sha256": "ce7e7b072ef15af5aa1db90127e9d9a0e457a2d62f4c9b915ccdebf11b61b1f3",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/revision_mechanism_2026_09_09/audit_confirmation.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_mechanism_2026_09_09/prepare_confirmation.py",
+      "path": "experiments/revision_mechanism_2026_09_09/prepare_confirmation.py",
       "original_sha256": "98d2a148656416438b968516a4caa89bb5e2b1eab1614ad7888e36c079c01510",
       "release_sha256": "98d2a148656416438b968516a4caa89bb5e2b1eab1614ad7888e36c079c01510",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_mechanism_2026_09_09/prepare_confirmation.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_mechanism_2026_09_09/render_confirmation.py",
-      "original_sha256": "7ac8678927fed9c5b5c10c262acb090c20ab26fdf20f89567a1234afcd936c64",
-      "release_sha256": "7ac8678927fed9c5b5c10c262acb090c20ab26fdf20f89567a1234afcd936c64",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/support_expansion_2026_09_10/DATASET_ELIGIBILITY.md",
+      "path": "experiments/support_expansion_2026_09_10/DATASET_ELIGIBILITY.md",
       "original_sha256": "102801710e95acbd9c5814b9b7840765184029ab8ce99bfca32f9ebd344ce5c3",
       "release_sha256": "102801710e95acbd9c5814b9b7840765184029ab8ce99bfca32f9ebd344ce5c3",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/support_expansion_2026_09_10/DATASET_ELIGIBILITY.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/support_expansion_2026_09_10/EXPANSION_PROTOCOL.md",
+      "path": "experiments/support_expansion_2026_09_10/EXPANSION_PROTOCOL.md",
       "original_sha256": "b0ce98ef27a15268a7b542f0152f7ca4c4cdc7c8d4b817fa625f485d4db8f30c",
       "release_sha256": "b0ce98ef27a15268a7b542f0152f7ca4c4cdc7c8d4b817fa625f485d4db8f30c",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/support_expansion_2026_09_10/EXPANSION_PROTOCOL.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/support_expansion_2026_09_10/EXPERIMENT_REPORT.md",
+      "path": "experiments/support_expansion_2026_09_10/EXPERIMENT_REPORT.md",
       "original_sha256": "ed772d774fb7815731ac0388a94eeb8bb3b2776db302a85dfd05ffe9d377beab",
-      "release_sha256": "ed772d774fb7815731ac0388a94eeb8bb3b2776db302a85dfd05ffe9d377beab",
+      "release_sha256": "893bf0a8b9fa896738887179eb8cd9412838622d512b3bbc48dd9330023f26d0",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/support_expansion_2026_09_10/EXPERIMENT_REPORT.md",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/support_expansion_2026_09_10/PROTOCOL_REVIEW.md",
-      "original_sha256": "c420da8c3bcc3793662a997e0dbe4919318e11ecd2a433a5c0bc43c12dbec6e7",
-      "release_sha256": "c420da8c3bcc3793662a997e0dbe4919318e11ecd2a433a5c0bc43c12dbec6e7",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/support_expansion_2026_09_10/audit_expansion.py",
+      "path": "experiments/support_expansion_2026_09_10/audit_expansion.py",
       "original_sha256": "3fc9ecf0edf856dd767233711cba79d0d91549fb21c98f34f857a19a5e33faf8",
-      "release_sha256": "3fc9ecf0edf856dd767233711cba79d0d91549fb21c98f34f857a19a5e33faf8",
+      "release_sha256": "cdece2d1f4d03ff1c164b4c04a5f1ee5d985bdbfc2208a0a1c748022a4fbdaa8",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/support_expansion_2026_09_10/audit_expansion.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/support_expansion_2026_09_10/figure_provenance.json",
-      "original_sha256": "9487e776b7dee73871a1629d6251d414ffbb27c5164078d696a971f2539ce41d",
-      "release_sha256": "9487e776b7dee73871a1629d6251d414ffbb27c5164078d696a971f2539ce41d",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/support_expansion_2026_09_10/prepare_expansion.py",
+      "path": "experiments/support_expansion_2026_09_10/prepare_expansion.py",
       "original_sha256": "a7aefbca0ee63b7168ba9f701eaf91a2ee82025d6c0c3d705fb02e85376f606c",
-      "release_sha256": "a7aefbca0ee63b7168ba9f701eaf91a2ee82025d6c0c3d705fb02e85376f606c",
+      "release_sha256": "a635fe3bfb8e45e4dd802336de6d03182610515317f8da8a35d4aea24161434c",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": true,
+      "original_path": "paper/support_expansion_2026_09_10/prepare_expansion.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/support_expansion_2026_09_10/render_expansion.py",
-      "original_sha256": "3f6ec0b06a04c7c6b52490e5b031ae339a052cc015c62cab1cadfaee52138a1d",
-      "release_sha256": "3f6ec0b06a04c7c6b52490e5b031ae339a052cc015c62cab1cadfaee52138a1d",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/support_expansion_2026_09_10/run_expansion.py",
+      "path": "experiments/support_expansion_2026_09_10/run_expansion.py",
       "original_sha256": "2de274b7d2afb36a2248b27341f8fb5d9240273d3d4535819f5572a5cc90e7d0",
       "release_sha256": "2de274b7d2afb36a2248b27341f8fb5d9240273d3d4535819f5572a5cc90e7d0",
       "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/support_expansion_2026_09_10/run_expansion.py",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/support_expansion_2026_09_10/stable_references.json",
+      "path": "experiments/support_expansion_2026_09_10/stable_references.json",
       "original_sha256": "d295df4c29a0ebe23171621635d5afe27d9418430de8ce1349aa1eacfc070a4d",
       "release_sha256": "d295df4c29a0ebe23171621635d5afe27d9418430de8ce1349aa1eacfc070a4d",
       "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/visualization_revision_2026_09_09/deployment_figure_data.json",
-      "original_sha256": "4e04d237c1d27b52d52664ec1ff9b0adb27b437437ff7e7993439964f1927a0c",
-      "release_sha256": "4e04d237c1d27b52d52664ec1ff9b0adb27b437437ff7e7993439964f1927a0c",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/visualization_revision_2026_09_09/independent_figure_audit.json",
-      "original_sha256": "28cb45ee29afd3c922ffde0aa87348d46890397dfee52005985930ed569adbe3",
-      "release_sha256": "28cb45ee29afd3c922ffde0aa87348d46890397dfee52005985930ed569adbe3",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/visualization_revision_2026_09_09/independent_figure_audit.py",
-      "original_sha256": "169150e2b216af09db9a341699dc0ecae59c98e48065475c2c75cf8256877c8b",
-      "release_sha256": "169150e2b216af09db9a341699dc0ecae59c98e48065475c2c75cf8256877c8b",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/visualization_revision_2026_09_09/quality_provenance.json",
-      "original_sha256": "e042ea2c2f8f571ec30ef45e2e0434c2d7a5c39a8adf0b658167f9d1b1032816",
-      "release_sha256": "e042ea2c2f8f571ec30ef45e2e0434c2d7a5c39a8adf0b658167f9d1b1032816",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/visualization_revision_2026_09_09/render_deployment.py",
-      "original_sha256": "115fbf36f946d152ddf841b8f6d5fe86958c533e508e9290f020b25803a3e87b",
-      "release_sha256": "115fbf36f946d152ddf841b8f6d5fe86958c533e508e9290f020b25803a3e87b",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/visualization_revision_2026_09_09/render_quality.py",
-      "original_sha256": "7b4026fe8f577b2c814fb2d94ff406df24d07d8830b2a4eb8bd17334af61b66b",
-      "release_sha256": "7b4026fe8f577b2c814fb2d94ff406df24d07d8830b2a4eb8bd17334af61b66b",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/visualization_revision_2026_09_09/render_support.py",
-      "original_sha256": "da57a80629ec63ef1c2ac2bda180f41920ffc25ab00a6706845561efb13a618d",
-      "release_sha256": "da57a80629ec63ef1c2ac2bda180f41920ffc25ab00a6706845561efb13a618d",
-      "anonymized": false,
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/visualization_revision_2026_09_09/support_provenance.json",
-      "original_sha256": "75d11e279f1d72c14ce20000297c40d58613cc6b8460e224de0c2d0b7131c695",
-      "release_sha256": "75d11e279f1d72c14ce20000297c40d58613cc6b8460e224de0c2d0b7131c695",
-      "anonymized": false,
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/support_expansion_2026_09_10/stable_references.json",
+      "relocated_for_release": true
     },
     {
       "path": "rescore_label_smoothing_v1_revision.py",
@@ -8794,190 +8686,236 @@
       "modified_for_release": false
     },
     {
-      "path": "paper/revision_2026_09_08_comments/root_union_serving/run_info.json",
+      "path": "experiments/revision_2026_09_08_comments/root_union_serving/run_info.json",
       "original_sha256": "6147acf1b7f453f70e5f0878eae3f7cfc826164f4b63a18fcded0d06afaa32ad",
       "release_sha256": "6147acf1b7f453f70e5f0878eae3f7cfc826164f4b63a18fcded0d06afaa32ad",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/root_union_serving/run_info.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/root_union_serving/summary.csv",
+      "path": "experiments/revision_2026_09_08_comments/root_union_serving/summary.csv",
       "original_sha256": "ef1fe0b219542d610554c91376e731a5123b7037ba9102a005668902708e3935",
       "release_sha256": "ef1fe0b219542d610554c91376e731a5123b7037ba9102a005668902708e3935",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/root_union_serving/summary.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/root_union_serving/summary.json",
+      "path": "experiments/revision_2026_09_08_comments/root_union_serving/summary.json",
       "original_sha256": "0954529d60240c2818662ccb1e3eaec69e757c504bd0bbb7dd60bbe0767d9b3f",
       "release_sha256": "0954529d60240c2818662ccb1e3eaec69e757c504bd0bbb7dd60bbe0767d9b3f",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/root_union_serving/summary.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/root_union_serving/independent_audit.json",
+      "path": "experiments/revision_2026_09_08_comments/root_union_serving/independent_audit.json",
       "original_sha256": "ca0d98344e90238442870c2f3fb0397efd90537292f6ba613c3f14863b05f6fb",
       "release_sha256": "ca0d98344e90238442870c2f3fb0397efd90537292f6ba613c3f14863b05f6fb",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/root_union_serving/independent_audit.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/root_union_serving/protocol.json",
+      "path": "experiments/revision_2026_09_08_comments/root_union_serving/protocol.json",
       "original_sha256": "9dc8c112e839bb622ca89818a84339ea92e1fee71b6a8ec8ce045e1fbba1cb00",
       "release_sha256": "9dc8c112e839bb622ca89818a84339ea92e1fee71b6a8ec8ce045e1fbba1cb00",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/root_union_serving/protocol.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/root_union_serving/protocol_preflight_pickle_identity.json",
+      "path": "experiments/revision_2026_09_08_comments/root_union_serving/protocol_preflight_pickle_identity.json",
       "original_sha256": "df74d0439075ec7eef40015b9a3c1bfdef74ac34806f20f9956cb46ad63d7ecf",
       "release_sha256": "df74d0439075ec7eef40015b9a3c1bfdef74ac34806f20f9956cb46ad63d7ecf",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/root_union_serving/protocol_preflight_pickle_identity.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/root_union_serving/timing_raw.csv",
+      "path": "experiments/revision_2026_09_08_comments/root_union_serving/timing_raw.csv",
       "original_sha256": "cd257abdcb9df3c5cff4f00d7497e70eb74533a733dba9b6b1dcef83d8147874",
       "release_sha256": "cd257abdcb9df3c5cff4f00d7497e70eb74533a733dba9b6b1dcef83d8147874",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/root_union_serving/timing_raw.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/revision_2026_09_08_comments/root_union_serving/source_snapshot_manifest.json",
+      "path": "experiments/revision_2026_09_08_comments/root_union_serving/source_snapshot_manifest.json",
       "original_sha256": "f84f39ec12d0e67138fd1c18b6ecae80b45cbd811dff9deb9e6057f020652171",
       "release_sha256": "f84f39ec12d0e67138fd1c18b6ecae80b45cbd811dff9deb9e6057f020652171",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/revision_2026_09_08_comments/root_union_serving/source_snapshot_manifest.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_manifest.json",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_manifest.json",
       "original_sha256": "df2c889664c88ddfed31797859ae1bf95efb85114c66eaee9b57e0fe289a0d13",
       "release_sha256": "df2c889664c88ddfed31797859ae1bf95efb85114c66eaee9b57e0fe289a0d13",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_manifest.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement.csv",
       "original_sha256": "208bef0e9891f4828c12d89832ea340767d956562b9872916fbd58401ccd0f89",
       "release_sha256": "208bef0e9891f4828c12d89832ea340767d956562b9872916fbd58401ccd0f89",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_condition_means.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_condition_means.csv",
       "original_sha256": "bad37a0be4569e19f5a57d1539a24adcc5d8c6806ae66216bf0220b675be5799",
       "release_sha256": "bad37a0be4569e19f5a57d1539a24adcc5d8c6806ae66216bf0220b675be5799",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_condition_means.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/additional_summary.json",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/additional_summary.json",
       "original_sha256": "a09914c35a8c71072c592bba0326cbf53763e46a557cfbf89b1c0d08c74d277e",
       "release_sha256": "a09914c35a8c71072c592bba0326cbf53763e46a557cfbf89b1c0d08c74d277e",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/additional_summary.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/prediction_diagnostics.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/prediction_diagnostics.csv",
       "original_sha256": "2040f8bedbcfd77958a90ed5c6e4f4fa2f5ae0b7a0a2a6d6a5473057b38a1118",
       "release_sha256": "2040f8bedbcfd77958a90ed5c6e4f4fa2f5ae0b7a0a2a6d6a5473057b38a1118",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/prediction_diagnostics.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/summary.json",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/summary.json",
       "original_sha256": "ff53e77e75d6027da51e178f921a0cd1dfb867bc42582fddd8bde33ac8aea00e",
       "release_sha256": "ff53e77e75d6027da51e178f921a0cd1dfb867bc42582fddd8bde33ac8aea00e",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/summary.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/dataset_paired_means.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/dataset_paired_means.csv",
       "original_sha256": "3e24bc768d6b8055122290bd6898d98494950fcb5a8bb3619f299f4bdca03b90",
       "release_sha256": "3e24bc768d6b8055122290bd6898d98494950fcb5a8bb3619f299f4bdca03b90",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/dataset_paired_means.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/first_leaf_displacement_quality.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/first_leaf_displacement_quality.csv",
       "original_sha256": "78c35c90a35400b21cd91c000182571bbd50c08595c5678b38482c9d30dc870e",
       "release_sha256": "78c35c90a35400b21cd91c000182571bbd50c08595c5678b38482c9d30dc870e",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/first_leaf_displacement_quality.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/first_leaf_rank_pairs.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/first_leaf_rank_pairs.csv",
       "original_sha256": "e81a275bdaef4abd7f9a1b3e3171b9c82230d24b92bfb400caa4ce959a870eb9",
       "release_sha256": "e81a275bdaef4abd7f9a1b3e3171b9c82230d24b92bfb400caa4ce959a870eb9",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/first_leaf_rank_pairs.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/manifest.json",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/manifest.json",
       "original_sha256": "d4f6d490eacaeea1be474078ece97710aa71015b5017a01eff6680d0a8bff45c",
       "release_sha256": "d4f6d490eacaeea1be474078ece97710aa71015b5017a01eff6680d0a8bff45c",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/manifest.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/natural_coverage_manifest.json",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/natural_coverage_manifest.json",
       "original_sha256": "7563c7318abb9e3b73bcdea5c6ed3cb27a620baba86f07e803fb715eb26c9d66",
       "release_sha256": "7563c7318abb9e3b73bcdea5c6ed3cb27a620baba86f07e803fb715eb26c9d66",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/natural_coverage_manifest.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/leaf_class_coverage.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/leaf_class_coverage.csv",
       "original_sha256": "c0da8d24dc81da0180d8b25ddc913d1f6e83413c66e55478d13a726ce2bd066d",
       "release_sha256": "c0da8d24dc81da0180d8b25ddc913d1f6e83413c66e55478d13a726ce2bd066d",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/leaf_class_coverage.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/first_leaf_rank_pairs_summary.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/first_leaf_rank_pairs_summary.csv",
       "original_sha256": "307d7b2c3d2f53547e8d7dafa2adb4324e866017049029de9ce1bc4e92f5f569",
       "release_sha256": "307d7b2c3d2f53547e8d7dafa2adb4324e866017049029de9ce1bc4e92f5f569",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/first_leaf_rank_pairs_summary.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_correlations.json",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_correlations.json",
       "original_sha256": "42925521c48b35186cf54aa913f66b76f015017aa7e3cc4c223b56d1ffa392f3",
       "release_sha256": "42925521c48b35186cf54aa913f66b76f015017aa7e3cc4c223b56d1ffa392f3",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_correlations.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_summary.json",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_summary.json",
       "original_sha256": "bb47d3cdf4608a9f91165c45ffe91d6a74787385eaac12fa48cdb010ca6a8736",
       "release_sha256": "bb47d3cdf4608a9f91165c45ffe91d6a74787385eaac12fa48cdb010ca6a8736",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_summary.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_dataset_means.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_dataset_means.csv",
       "original_sha256": "33f98c900d830996e98ad3f772275879cbb40213239ab4bc065f15cad83a2a54",
       "release_sha256": "33f98c900d830996e98ad3f772275879cbb40213239ab4bc065f15cad83a2a54",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/token_displacement_dataset_means.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/prefix_displacement_ratios.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/prefix_displacement_ratios.csv",
       "original_sha256": "0a3c05b38c801e3325cdc6660ccfe9f64b41302137096ea2389f197bddc919a6",
       "release_sha256": "0a3c05b38c801e3325cdc6660ccfe9f64b41302137096ea2389f197bddc919a6",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/prefix_displacement_ratios.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/natural_coverage_summary.json",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/natural_coverage_summary.json",
       "original_sha256": "dfb019510c853ea9c45f5c37640ca3221a69592cde51e77489ccc177a2819b3c",
       "release_sha256": "dfb019510c853ea9c45f5c37640ca3221a69592cde51e77489ccc177a2819b3c",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/natural_coverage_summary.json",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/natural_leaf_class_coverage.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/natural_leaf_class_coverage.csv",
       "original_sha256": "27b70a92b926f8eb7548b2d0073ad965b48556df1d654f2ac43766fddcfdf752",
       "release_sha256": "27b70a92b926f8eb7548b2d0073ad965b48556df1d654f2ac43766fddcfdf752",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/natural_leaf_class_coverage.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/class_centroid_displacement.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/class_centroid_displacement.csv",
       "original_sha256": "61c9f829955c2e4085bab68d6db8f0c59d107ded84d7581ce0c4745b58de27ca",
       "release_sha256": "61c9f829955c2e4085bab68d6db8f0c59d107ded84d7581ce0c4745b58de27ca",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/class_centroid_displacement.csv",
+      "relocated_for_release": true
     },
     {
-      "path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/paired_diagnostics.csv",
+      "path": "experiments/failure_mechanism_2026_09_09/artifact_diagnosis/paired_diagnostics.csv",
       "original_sha256": "8f01d98715a97105fbc4ecf44c48111a64b8c8f5a010f9bcc39e78a15ef1a571",
       "release_sha256": "8f01d98715a97105fbc4ecf44c48111a64b8c8f5a010f9bcc39e78a15ef1a571",
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/figures/manifest.json",
-      "original_sha256": "a5a6dee117b18c3fc0e6b1302950f77ed4a3d73b7e81ecd688116fed28a6330b",
-      "release_sha256": "a5a6dee117b18c3fc0e6b1302950f77ed4a3d73b7e81ecd688116fed28a6330b",
-      "modified_for_release": false
-    },
-    {
-      "path": "paper/failure_mechanism_2026_09_09/figures/first_leaf_trajectory_data.csv",
-      "original_sha256": "8367a7945d23bcb48c1f7be0c8f2a6870921ee13dcb167cb37a6c6871c38f17a",
-      "release_sha256": "8367a7945d23bcb48c1f7be0c8f2a6870921ee13dcb167cb37a6c6871c38f17a",
-      "modified_for_release": false
+      "modified_for_release": false,
+      "original_path": "paper/failure_mechanism_2026_09_09/artifact_diagnosis/paired_diagnostics.csv",
+      "relocated_for_release": true
     }
   ]
 }

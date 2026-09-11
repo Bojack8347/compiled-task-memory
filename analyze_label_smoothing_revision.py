@@ -15,7 +15,7 @@ import pandas as pd
 from analyze_review_revision import DATASETS35, audit_grid
 from dataset_statistics import bootstrap_delta
 from teacher_uniform_rescoring_analysis import audit_uniform_rescoring, corrected_primary_v1
-from make_confirmatory_dataset_tables import dataset_label, tex_escape, validate_inputs
+from quality_result_validation import dataset_label, tex_escape, validate_inputs
 
 ROOT = Path(__file__).resolve().parent
 FAMILIES = ['v1_feature', 'v1_embedding', 'tabdpt', 'tabicl']
@@ -532,7 +532,7 @@ def analyze(path):
         return result
     result['analysis_source_sha256'] = {name:sha(ROOT/name) for name in [
         'analyze_label_smoothing_revision.py', 'dataset_statistics.py',
-        'make_confirmatory_dataset_tables.py', 'analyze_review_revision.py', 'teacher_uniform_rescoring_analysis.py']}
+        'quality_result_validation.py', 'analyze_review_revision.py', 'teacher_uniform_rescoring_analysis.py']}
     result['rows'] = summarize(joined)
     result['native_sensitivity'] = summarize_native_sensitivity(
         native_frame_for_convention(uniform_frame, 'raw_fp32'), joined)
@@ -814,16 +814,17 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--control', type=Path, required=True)
     p.add_argument('--output-dir', type=Path, default=ROOT/'results/review_revision/teacher_control_analysis')
-    p.add_argument('--paper-output', type=Path, default=ROOT/'paper/followup_teacher_results.tex')
-    p.add_argument('--paper-dataset-output', type=Path, default=ROOT/'paper/followup_teacher_per_dataset.tex')
+    p.add_argument('--paper-output', type=Path, default=None, help='Optional LaTeX summary export')
+    p.add_argument('--paper-dataset-output', type=Path, default=None, help='Optional LaTeX dataset-table export')
     args = p.parse_args()
     report = analyze(args.control)
     args.output_dir.mkdir(parents=True, exist_ok=True)
     (args.output_dir/'teacher_control_summary.json').write_text(json.dumps(report, indent=2)+'\n')
     (args.output_dir/'teacher_control_summary.md').write_text(markdown(report))
-    if report['status'] == 'complete':
+    if report['status'] == 'complete' and args.paper_output is not None:
         args.paper_output.parent.mkdir(parents=True, exist_ok=True)
         args.paper_output.write_text(paper_text(report))
+    if report['status'] == 'complete' and args.paper_dataset_output is not None:
         args.paper_dataset_output.parent.mkdir(parents=True, exist_ok=True)
         args.paper_dataset_output.write_text(paper_dataset_text(report))
     print(json.dumps({'status':report['status'], 'grid_audit':report['grid_audit'],

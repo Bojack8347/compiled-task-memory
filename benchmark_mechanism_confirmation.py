@@ -11,7 +11,7 @@ from encoded_selection_revision import load_pinned_runtime
 ROOT=Path(__file__).resolve().parent
 BASE=ROOT/'results/review_revision/mechanism_confirmation'
 PREP=BASE/'prepared'
-DOC=ROOT/'paper/revision_mechanism_2026_09_09/CONFIRMATION_PROTOCOL.md'
+DOC=ROOT/'experiments/revision_mechanism_2026_09_09/CONFIRMATION_PROTOCOL.md'
 TAGS=['original_0','original_1','original_2','original_3','enrich05_sameinit','enrich05_newinit','original_0_replay']
 
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
@@ -26,7 +26,7 @@ def lock(smoke):
  records=sorted(prep['records'],key=lambda r:(int(r.get('openml_id',r.get('dataset_id',0))),r['dataset'],int(r['seed'])))
  assert len(records)==18 and len({r['dataset'] for r in records})==6
  if smoke:records=[next(r for r in records if int(r.get('openml_id',r.get('dataset_id',0)))==24 and int(r['seed'])==41)]
- source=[Path(__file__),DOC,ROOT/'benchmark_failure_mechanism.py',ROOT/'deployment_memory_revision.py',ROOT/'encoded_selection_revision.py',ROOT/'latent_context_runtime.py',ROOT/'frame_preprocessing.py',ROOT/'paper/revision_mechanism_2026_09_09/prepare_confirmation.py']
+ source=[Path(__file__),DOC,ROOT/'benchmark_failure_mechanism.py',ROOT/'deployment_memory_revision.py',ROOT/'encoded_selection_revision.py',ROOT/'latent_context_runtime.py',ROOT/'frame_preprocessing.py',ROOT/'experiments/revision_mechanism_2026_09_09/prepare_confirmation.py']
  # Bind the preparation protocol and every source it actually declared.
  prep_path=BASE/'preparation_protocol.json'
  assert sha(prep_path)==prep['preparation_protocol_sha256']

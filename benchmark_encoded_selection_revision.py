@@ -40,7 +40,7 @@ from grouped_merge_confirmation_partition import (
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT/'results/review_revision/encoded_selection'
-LOCK = ROOT/'paper/revision_encoded_selection_2026_09_09/PROTOCOL.md'
+LOCK = ROOT/'experiments/revision_encoded_selection_2026_09_09/PROTOCOL.md'
 SOURCES = {'original': ROOT/'results/review_revision/deployment_combined',
            'natural': ROOT/'results/review_revision/deployment_natural_groups'}
 OBJECTIVES = ['encoded_selected', 'compiled_kl']

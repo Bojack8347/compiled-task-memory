@@ -22,7 +22,7 @@ from deployment_memory_revision import (
 )
 
 ROOT = Path(__file__).resolve().parent
-UNION_SOURCE = ROOT/'paper/revision_2026_09_08_comments/root_union_memory.py'
+UNION_SOURCE = ROOT/'experiments/revision_2026_09_08_comments/root_union_memory.py'
 if 'root_union_memory' not in sys.modules:
     spec = importlib.util.spec_from_file_location('root_union_memory', UNION_SOURCE)
     module = importlib.util.module_from_spec(spec)

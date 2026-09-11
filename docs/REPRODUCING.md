@@ -4,7 +4,7 @@
 
 Follow the CPU instructions in the root README. `scripts/reproduce_headlines.py` reads the included condition-level score ledgers and reconstructs the reported headline contrasts. It averages paired seeds within datasets, weights datasets equally and uses the stated bootstrap/sign-test rules. The prospective tests remain unsuccessful; they are not replaced with tests of a different null hypothesis.
 
-The manuscript's primary sources are identified in [EXPERIMENTS.md](EXPERIMENTS.md). Files in historical or development records have their stated evidential status. A historical completion certificate is evidence about that original execution, not a new certificate for this release.
+The primary sources are identified in [EXPERIMENTS.md](EXPERIMENTS.md). Files in historical or development records have their stated evidential status. A historical completion certificate is evidence about that original execution, not a new certificate for this release.
 
 ## 2. Environment and fresh training
 
@@ -50,9 +50,11 @@ The one-step run checks installation only. The scientific factorial uses 100 ste
 
 Full original audits verify checkpoint bytes, raw splits, calibration, initializers, teachers, saved contexts and per-example prediction arrays. These large binary artifacts and data caches are **not** part of this compact repository. The audit code and historical reports are included, but those audits cannot be rerun solely from aggregate ledgers.
 
-For a fresh end-to-end experiment, obtain source data and model weights, run the preparation/fit stages named in the experiment map, and audit the newly generated artifacts under their new source/protocol identity. Some extension harnesses intentionally require the exact preceding campaign's artifacts and sealed hashes. Anonymizing machine paths and making the TuneTables adapter portable changes source bytes; the release preserves the original hashes and does not silently disable those checks. Reproducing the complete historical byte-identity chain requires the original binary artifacts; the supported self-contained path here is aggregate statistical reproduction.
+For a fresh end-to-end experiment, obtain source data and model weights, run the preparation/fit stages named in the experiment map, and audit the newly generated artifacts under their new source/protocol identity. Some extension harnesses intentionally require the exact preceding campaign's artifacts and sealed hashes. Anonymizing machine paths, moving campaign code from `paper/` to `experiments/`, and making the TuneTables adapter portable changes source bytes; the release preserves the original hashes and does not silently disable those checks. Reproducing the complete historical byte-identity chain requires the original binary artifacts; the supported self-contained path here is aggregate statistical reproduction.
 
 BF16 training may vary despite identical seeds. Fixed-artifact replay and independently recomputed statistics are separate from bitwise training repeatability. Regression uses its documented deterministic FP32 configuration.
+
+See [SCOPE.md](SCOPE.md) for the repository layout and historical-path mapping.
 
 ## 5. Existing checks
 

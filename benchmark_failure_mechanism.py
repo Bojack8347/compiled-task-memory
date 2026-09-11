@@ -13,7 +13,7 @@ ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'results/review_revision/failure_mechanism'
 PREP=OUT/'prepared'
 OLD=ROOT/'results/review_revision/encoded_selection/primary'
-DOC=ROOT/'paper/failure_mechanism_2026_09_09/PROTOCOL.md'
+DOC=ROOT/'experiments/failure_mechanism_2026_09_09/PROTOCOL.md'
 ARMS={'kl_nested':('kl',True,.03),'ce2_nested':('ce2',True,.03),
       'kl_fixed512':('kl',False,.03),'ce2_fixed512':('ce2',False,.03),
       'kl_nested_lr003':('kl',True,.003),'kl_nested_replay':('kl',True,.03)}
@@ -66,7 +66,7 @@ def resolve(f,*names):
 
 def lock(run,records,smoke):
     source_paths=[Path(__file__),DOC,ROOT/'deployment_memory_revision.py',ROOT/'latent_context_runtime.py',ROOT/'encoded_selection_revision.py']
-    prep_sources=[ROOT/'paper/failure_mechanism_2026_09_09/prepare_fixtures.py',ROOT/'paper/failure_mechanism_2026_09_09/safe_legacy_loader.py']
+    prep_sources=[ROOT/'experiments/failure_mechanism_2026_09_09/prepare_fixtures.py',ROOT/'experiments/failure_mechanism_2026_09_09/safe_legacy_loader.py']
     source_paths += [p for p in prep_sources if p.exists()]
     old=json.loads((OLD/'protocol.json').read_text())
     protocol={'created_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'smoke':smoke,'records':records,'arms':ARMS,'steps':3 if smoke else 100,
